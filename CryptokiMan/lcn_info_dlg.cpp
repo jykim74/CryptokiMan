@@ -99,7 +99,7 @@ void LCNInfoDlg::initialize()
 
     if( manApplet->isLicense() )
     {
-        ret = JS_LCN_IsValid( &sLicenseInfo, strEmail.toStdString().c_str(), JS_LCN_PRODUCT_CRYPTOKIMAN_NAME, SID_.toStdString().c_str(), time(NULL) );
+        ret = JS_LCN_IsValid( &sLicenseInfo, strEmail.toStdString().c_str(), JS_APP_NAME_CRYPTOKIMAN, SID_.toStdString().c_str(), time(NULL) );
         if( ret == JSR_VALID )
         {
             mCurGroup->setEnabled( true );
@@ -586,7 +586,7 @@ void LCNInfoDlg::clickGet()
         goto end;
     }
 
-    ret = JS_LCN_IsValid( &sInfo, sInfo.sUser, JS_LCN_PRODUCT_CRYPTOKIMAN_NAME, sInfo.sSID, time(NULL) );
+    ret = JS_LCN_IsValid( &sInfo, sInfo.sUser, JS_APP_NAME_CRYPTOKIMAN, sInfo.sSID, time(NULL) );
     if( ret != JSR_VALID )
     {
         strErr = tr("license is not valid [%1]").arg(ret);
