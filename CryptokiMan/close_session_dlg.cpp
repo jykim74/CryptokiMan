@@ -109,11 +109,11 @@ void CloseSessionDlg::accept()
     else {
         if( all_ )
         {
-            manApplet->warningBox( tr("CloseAllSessions(%1) failed [%2]").arg(strType).arg(rv), this );
+            manApplet->warningBox( tr("CloseAllSessions(%1) failed [%2]").arg(strType).arg(P11ERR(rv)), this );
         }
         else
         {
-            manApplet->warningBox( tr("CloseSession(%1) failed [%2]").arg(strType).arg(rv), this );
+            manApplet->warningBox( tr("CloseSession(%1) failed [%2]").arg(strType).arg(P11ERR(rv)), this );
         }
 
         return;

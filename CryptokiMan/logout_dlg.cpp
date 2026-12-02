@@ -72,7 +72,7 @@ void LogoutDlg::accept()
         QDialog::accept();
     }
     else {
-        manApplet->warningBox(tr("Logout failure [%1]").arg(rv), this );
+        manApplet->warningBox(tr("Logout failure [%1]").arg(P11ERR(rv)), this );
         QDialog::reject();
     }
 }

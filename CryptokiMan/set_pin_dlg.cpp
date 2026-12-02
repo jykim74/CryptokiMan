@@ -104,7 +104,7 @@ void SetPinDlg::accept()
 
     if( rv != CKR_OK )
     {
-        manApplet->warningBox( tr( "SetPIN execution failure [%1]").arg(rv), this );
+        manApplet->warningBox( tr( "SetPIN execution failure [%1]").arg(P11ERR(rv)), this );
         return;
     }
 

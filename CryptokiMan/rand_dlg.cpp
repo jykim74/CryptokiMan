@@ -97,7 +97,7 @@ void RandDlg::clickGenRand()
     if( rv != CKR_OK )
     {
         if( pRand ) JS_free( pRand );
-        manApplet->warningBox( tr( "GenerateRandom execution failure [%1]").arg(rv), this );
+        manApplet->warningBox( tr( "GenerateRandom execution failure [%1]").arg(JS_PKCS11_GetErrorMsg(rv)), this );
         return;
     }
 
@@ -139,7 +139,7 @@ void RandDlg::clickSeed()
 
     if( rv != CKR_OK )
     {
-        manApplet->warningBox( tr("SeedRandom execution failure [%1]").arg(rv), this );
+        manApplet->warningBox( tr("SeedRandom execution failure [%1]").arg(JS_PKCS11_GetErrorMsg(rv)), this );
         return;
     }
 
