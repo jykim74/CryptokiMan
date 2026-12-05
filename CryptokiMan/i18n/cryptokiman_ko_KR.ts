@@ -36,62 +36,54 @@
         <translation type="vanished">업데이트 체크</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="16"/>
+        <location filename="../about_dlg.cpp" line="18"/>
         <source>About %1</source>
         <translation>%1 에 대해서</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="23"/>
+        <location filename="../about_dlg.cpp" line="25"/>
         <source>%1 [Version %2]</source>
         <translation>%1 [버전 %2]</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="25"/>
+        <location filename="../about_dlg.cpp" line="27"/>
         <source>%1 [Unlicensed Version %2]</source>
         <translation>%1 [Unlicensed 버전 %2]</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="88"/>
         <source>This program is a freeware tool created using open source.If you do not use this for commercial purposes, you can use it freely </source>
-        <translation>본 프로그램은 오픈소스를 이용하여 제작된 프리웨어 도구입니다. 상업적인 목적으로 사용하지 않으시면 자유롭게 사용하셔도 됩니다.</translation>
+        <translation type="vanished">본 프로그램은 오픈소스를 이용하여 제작된 프리웨어 도구입니다. 상업적인 목적으로 사용하지 않으시면 자유롭게 사용하셔도 됩니다.</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="96"/>
         <source>All rights reserved.</source>
-        <translation>All rights reserved.</translation>
+        <translation type="vanished">All rights reserved.</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="99"/>
         <source> Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:</source>
-        <translation>다음 조건이 충족되는 경우 수정 여부에 관계없이 소스 및 바이너리 형식으로 재배포 및 사용이 허용됩니다 :</translation>
+        <translation type="vanished">다음 조건이 충족되는 경우 수정 여부에 관계없이 소스 및 바이너리 형식으로 재배포 및 사용이 허용됩니다 :</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="102"/>
         <source> - Redistributions of source code must retain the above copyright notice,this list of conditions and the following disclaimer.</source>
-        <translation>- 소스 코드를 재배포할 경우 위의 저작권 고지, 이 조건 목록 및 다음 면책 조항을 유지해야 합니다.</translation>
+        <translation type="vanished">- 소스 코드를 재배포할 경우 위의 저작권 고지, 이 조건 목록 및 다음 면책 조항을 유지해야 합니다.</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="105"/>
         <source> - Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.</source>
-        <translation>- 바이너리 형식으로 재배포하는 경우 배포와 함께 제공되는 문서 및/또는 기타 자료에 위의 저작권 고지, 이 조건 목록 및 다음 면책 조항을 재현해야 합니다.</translation>
+        <translation type="vanished">- 바이너리 형식으로 재배포하는 경우 배포와 함께 제공되는 문서 및/또는 기타 자료에 위의 저작권 고지, 이 조건 목록 및 다음 면책 조항을 재현해야 합니다.</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="108"/>
         <source> - Neither the name of the author nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.</source>
-        <translation>- 구체적인 사전 서면 승인 없이는 작성자의 이름이나 기여자의 이름을 이 소프트웨어에서 파생된 제품을 보증하거나 홍보하는 데 사용할 수 없습니다.</translation>
+        <translation type="vanished">- 구체적인 사전 서면 승인 없이는 작성자의 이름이나 기여자의 이름을 이 소프트웨어에서 파생된 제품을 보증하거나 홍보하는 데 사용할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="112"/>
         <source>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS &quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS  FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE  COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES  (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR  SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)  HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,  STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)  ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF  ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</source>
-        <translation>이 소프트웨어는 저작권 보유자 및 기여자에 의해 &quot;있는 그대로&quot; 제공되며, 상품성 및 특정 목적에의 적합성에 대한 묵시적인 보증을 포함하되 이에 국한되지 않는 모든 명시적 또는 묵시적 보증은 부인됩니다. 어떠한 경우에도 저작권 소유자나 기여자는 직접적, 간접적, 부수적, 특별, 예시적 또는 결과적 손해(대체 상품이나 서비스의 조달, 사용, 데이터 또는 이익의 손실을 포함하되 이에 국한되지 않음)에 대해 책임을 지지 않습니다. 또는 사업 중단), 계약상, 엄격 책임, 또는 이 소프트웨어의 사용으로 인해 발생하는 불법 행위(과실 또는 기타 포함) 등의 책임 이론에 따라, 그러한 손해의 가능성이 통보된 경우에도 마찬가지입니다.</translation>
+        <translation type="vanished">이 소프트웨어는 저작권 보유자 및 기여자에 의해 &quot;있는 그대로&quot; 제공되며, 상품성 및 특정 목적에의 적합성에 대한 묵시적인 보증을 포함하되 이에 국한되지 않는 모든 명시적 또는 묵시적 보증은 부인됩니다. 어떠한 경우에도 저작권 소유자나 기여자는 직접적, 간접적, 부수적, 특별, 예시적 또는 결과적 손해(대체 상품이나 서비스의 조달, 사용, 데이터 또는 이익의 손실을 포함하되 이에 국한되지 않음)에 대해 책임을 지지 않습니다. 또는 사업 중단), 계약상, 엄격 책임, 또는 이 소프트웨어의 사용으로 인해 발생하는 불법 행위(과실 또는 기타 포함) 등의 책임 이론에 따라, 그러한 손해의 가능성이 통보된 경우에도 마찬가지입니다.</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="126"/>
         <source>This program links to software with different licenses from: </source>
-        <translation>이 프로그램은 다음과 다른 라이센스를 가진 소프트웨어에 연결됩니다.</translation>
+        <translation type="vanished">이 프로그램은 다음과 다른 라이센스를 가진 소프트웨어에 연결됩니다.</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="152"/>
+        <location filename="../about_dlg.cpp" line="118"/>
         <source>Third party software that may be contained in this application.</source>
         <translation>이 애플리케이션에 포함될 수 있는 타사 소프트웨어.</translation>
     </message>
@@ -7760,7 +7752,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="424"/>
-        <location filename="../lcn_info_dlg.cpp" line="766"/>
+        <location filename="../lcn_info_dlg.cpp" line="769"/>
         <source>Get</source>
         <translation>가져오기</translation>
     </message>
@@ -7802,22 +7794,22 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">라이선스가 유효하지 않습니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="553"/>
+        <location filename="../lcn_info_dlg.cpp" line="556"/>
         <source>Please enter a email</source>
         <translation>이메일을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="560"/>
+        <location filename="../lcn_info_dlg.cpp" line="563"/>
         <source>Please enter a license key</source>
         <translation>라이센스 키를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="568"/>
+        <location filename="../lcn_info_dlg.cpp" line="571"/>
         <source>failed to get license %1 : %2</source>
         <translation>라이선스 가져오기 실패 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="702"/>
+        <location filename="../lcn_info_dlg.cpp" line="705"/>
         <source>failed to renew license %1 : %2</source>
         <translation>라이선스 갱신 실패 %1 : %2</translation>
     </message>
@@ -7841,39 +7833,39 @@ Do you want to delete the file and continue?</source>
         <translation>[라이선스 없음]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="220"/>
+        <location filename="../lcn_info_dlg.cpp" line="223"/>
         <source>Notice: </source>
         <translation>알림: </translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="580"/>
+        <location filename="../lcn_info_dlg.cpp" line="583"/>
         <source>failed to parse license [%1]</source>
         <translation>라이선스 파싱 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="589"/>
+        <location filename="../lcn_info_dlg.cpp" line="592"/>
         <source>license is not valid [%1]</source>
         <translation>라이선스가 유효하지 않습니다 [%1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="603"/>
-        <location filename="../lcn_info_dlg.cpp" line="713"/>
+        <location filename="../lcn_info_dlg.cpp" line="606"/>
+        <location filename="../lcn_info_dlg.cpp" line="716"/>
         <source>Your current license has a longer usage period.</source>
         <translation>현재 라이선스가 더 긴 기간의 라이선스입니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="622"/>
-        <location filename="../lcn_info_dlg.cpp" line="736"/>
+        <location filename="../lcn_info_dlg.cpp" line="625"/>
+        <location filename="../lcn_info_dlg.cpp" line="739"/>
         <source>You have changed license. Restart to apply it?</source>
         <translation>라이선스가 변경 되었습니다.적용을 위해 다시 시작 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="643"/>
+        <location filename="../lcn_info_dlg.cpp" line="646"/>
         <source>An email address is required to issue a free license.</source>
         <translation>무료 라이선스 발급을 위해서 이메일 주소가 필요합니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="648"/>
+        <location filename="../lcn_info_dlg.cpp" line="651"/>
         <source>Would you like to request a free license?</source>
         <translation>무료 라이선스를 요청하겠습니까?</translation>
     </message>
@@ -7882,22 +7874,22 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">이메일을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="654"/>
+        <location filename="../lcn_info_dlg.cpp" line="657"/>
         <source>failed to get free license %1 : %2</source>
         <translation>무료 라이선스 가져오기 실패 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="667"/>
+        <location filename="../lcn_info_dlg.cpp" line="670"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>무료 라이선스가 발급 되었습니다. 다시 시작 하겠습니까?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="690"/>
+        <location filename="../lcn_info_dlg.cpp" line="693"/>
         <source>There is currently no license</source>
         <translation>현재 라이선스가 없습니다</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="762"/>
+        <location filename="../lcn_info_dlg.cpp" line="765"/>
         <source>Find</source>
         <translation>찾기</translation>
     </message>
@@ -7906,17 +7898,17 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">라이선스 갱신 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="726"/>
+        <location filename="../lcn_info_dlg.cpp" line="729"/>
         <source>License is invalid : %1</source>
         <translation>라이선스가 유효하지 않습니다: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="745"/>
+        <location filename="../lcn_info_dlg.cpp" line="748"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>유효하지 않는 라이선스 정보를 제거 하겠습니까?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="752"/>
+        <location filename="../lcn_info_dlg.cpp" line="755"/>
         <source>Remove invalid license settings</source>
         <translation>유효하지 않는 라이선스 설정 제거</translation>
     </message>
@@ -7963,8 +7955,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">라이선스가 발급 되지 않았습니다.</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="454"/>
-        <location filename="../lcn_info_dlg.cpp" line="547"/>
+        <location filename="../lcn_info_dlg.cpp" line="457"/>
+        <location filename="../lcn_info_dlg.cpp" line="550"/>
         <source>This service is not yet supported.</source>
         <translation>아직 지원하지 않는 서비스 입니다</translation>
     </message>
@@ -9915,34 +9907,34 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">라이선스가 맞지 않습니다: %1</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="299"/>
+        <location filename="../man_applet.cpp" line="315"/>
         <source>There is an invalid format character: %1</source>
         <translation>잘못된 문자 형식이 있습니다: %1</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="334"/>
-        <location filename="../man_applet.cpp" line="349"/>
+        <location filename="../man_applet.cpp" line="350"/>
+        <location filename="../man_applet.cpp" line="365"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="359"/>
-        <location filename="../man_applet.cpp" line="373"/>
+        <location filename="../man_applet.cpp" line="375"/>
         <location filename="../man_applet.cpp" line="389"/>
-        <location filename="../man_applet.cpp" line="413"/>
+        <location filename="../man_applet.cpp" line="405"/>
+        <location filename="../man_applet.cpp" line="429"/>
         <source>Yes</source>
         <translation>예</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="360"/>
-        <location filename="../man_applet.cpp" line="390"/>
-        <location filename="../man_applet.cpp" line="414"/>
+        <location filename="../man_applet.cpp" line="376"/>
+        <location filename="../man_applet.cpp" line="406"/>
+        <location filename="../man_applet.cpp" line="430"/>
         <source>No</source>
         <translation>아니오</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="374"/>
-        <location filename="../man_applet.cpp" line="391"/>
+        <location filename="../man_applet.cpp" line="390"/>
+        <location filename="../man_applet.cpp" line="407"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
@@ -11021,106 +11013,106 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">모든 파일들(*.*)</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="430"/>
+        <location filename="../man_applet.cpp" line="446"/>
         <source>Cert Files</source>
         <translation>인증서 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="435"/>
+        <location filename="../man_applet.cpp" line="451"/>
         <source>CRL Files</source>
         <translation>CRL 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="440"/>
+        <location filename="../man_applet.cpp" line="456"/>
         <source>CSR Files</source>
         <translation>CSR 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="445"/>
-        <location filename="../man_applet.cpp" line="505"/>
+        <location filename="../man_applet.cpp" line="461"/>
+        <location filename="../man_applet.cpp" line="521"/>
         <source>PrivateKey Files</source>
         <translation>개인키 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="451"/>
+        <location filename="../man_applet.cpp" line="467"/>
         <source>DLL Files</source>
         <translation>DLL 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="454"/>
+        <location filename="../man_applet.cpp" line="470"/>
         <source>SO Files</source>
         <translation>SO 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="460"/>
+        <location filename="../man_applet.cpp" line="476"/>
         <source>Text Files</source>
         <translation>텍스트 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="465"/>
+        <location filename="../man_applet.cpp" line="481"/>
         <source>BER Files</source>
         <translation>BER 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="470"/>
+        <location filename="../man_applet.cpp" line="486"/>
         <source>Config Files</source>
         <translation>설정 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="475"/>
-        <location filename="../man_applet.cpp" line="513"/>
+        <location filename="../man_applet.cpp" line="491"/>
+        <location filename="../man_applet.cpp" line="529"/>
         <source>PFX Files</source>
         <translation>PFX 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="480"/>
+        <location filename="../man_applet.cpp" line="496"/>
         <source>Binary Files</source>
         <translation>바이너리 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="485"/>
+        <location filename="../man_applet.cpp" line="501"/>
         <source>PKCS7 Files</source>
         <translation>PKCS7 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="490"/>
+        <location filename="../man_applet.cpp" line="506"/>
         <source>JSON Files</source>
         <translation>JSON 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="495"/>
+        <location filename="../man_applet.cpp" line="511"/>
         <source>License Files</source>
         <translation>라이선스 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="500"/>
+        <location filename="../man_applet.cpp" line="516"/>
         <source>DH Parameter Files</source>
         <translation>DH 파라미터 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="509"/>
+        <location filename="../man_applet.cpp" line="525"/>
         <source>PKCS8 Files</source>
         <translation>PKCS7 파일들</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="518"/>
+        <location filename="../man_applet.cpp" line="534"/>
         <source>All Files (*.*)</source>
         <translation>모든 파일들(*.*)</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="614"/>
-        <location filename="../man_applet.cpp" line="639"/>
+        <location filename="../man_applet.cpp" line="630"/>
+        <location filename="../man_applet.cpp" line="655"/>
         <source>Open %1</source>
         <translation>%1 열기</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="664"/>
-        <location filename="../man_applet.cpp" line="694"/>
+        <location filename="../man_applet.cpp" line="680"/>
+        <location filename="../man_applet.cpp" line="710"/>
         <source>Save %1</source>
         <translation>%1 저장</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="715"/>
+        <location filename="../man_applet.cpp" line="731"/>
         <source>Open Directory</source>
         <translation>디렉토리 열기</translation>
     </message>

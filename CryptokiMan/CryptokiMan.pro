@@ -253,6 +253,7 @@ RESOURCES += \
     cryptokiman.qrc
 
 TRANSLATIONS += i18n/cryptokiman_ko_KR.ts
+TRANSLATIONS += i18n/cryptokiman_ja_JP.ts
 
 INCLUDEPATH += "../../PKILib"
 

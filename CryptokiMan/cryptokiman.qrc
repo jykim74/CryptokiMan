@@ -97,5 +97,7 @@
         <file>images/pqc_pu.png</file>
         <file>images/manual.png</file>
         <file>LICENSE</file>
+        <file>i18n/cryptokiman_ja_JP.ts</file>
+        <file>i18n/cryptokiman_ja_JP.qm</file>
     </qresource>
 </RCC>
