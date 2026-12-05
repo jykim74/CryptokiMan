@@ -99,5 +99,11 @@
         <file>LICENSE</file>
         <file>i18n/cryptokiman_ja_JP.ts</file>
         <file>i18n/cryptokiman_ja_JP.qm</file>
+        <file>i18n/cryptokiman_es_ES.qm</file>
+        <file>i18n/cryptokiman_de_DE.qm</file>
+        <file>i18n/cryptokiman_zh_CN.qm</file>
+        <file>i18n/cryptokiman_zh_CN.ts</file>
+        <file>i18n/cryptokiman_de_DE.ts</file>
+        <file>i18n/cryptokiman_es_ES.ts</file>
     </qresource>
 </RCC>
