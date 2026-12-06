@@ -9,7 +9,7 @@
 	<key>CFBundleIconFile</key>
         <string>cryptokiman.icns</string>
 	<key>CFBundleIdentifier</key>
-        <string>io.github.jykim74.cryptokiman</string>
+        <string>io.github.jykim74.CryptokiMan</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleName</key>
