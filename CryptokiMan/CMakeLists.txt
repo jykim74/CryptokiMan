@@ -1,8 +1,8 @@
 cmake_minimum_required(VERSION 3.5)
 
-project(CryptokiMan
-    VERSION 2.3.6
-    DESCRIPTION "CryptokiMan Application"
+project(CryptokiStudio
+    VERSION 1.0.0
+    DESCRIPTION "CryptokiStudio Application"
     LANGUAGES CXX )
 
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
@@ -200,30 +200,30 @@ set(PROJECT_SOURCES
 
 
 find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Widgets LinguistTools )
-#qt_add_lupdate(${PROJECT_NAME} TS_FILES "i18n/cryptokiman_ko_KR.ts")
-#qt_add_translations( ${PROJECT_NAME} TS_FILES cryptokiman_ko_KR.ts RESOURCE_PREFIX "i18n")
-#set(TS_FILES cryptokiman_ko_KR.ts)
+#qt_add_lupdate(${PROJECT_NAME} TS_FILES "i18n/cryptokistudio_ko_KR.ts")
+#qt_add_translations( ${PROJECT_NAME} TS_FILES cryptokistudio_ko_KR.ts RESOURCE_PREFIX "i18n")
+#set(TS_FILES cryptokistudio_ko_KR.ts)
 #qt_create_translation(QM_FILES ${CMAKE_SOURCE_DIR} ${TS_FILES})
 
 #qt_add_lrelease(${PROJECT_NAME}
-#    TS_FILES cryptokiman_ko_KR.ts
+#    TS_FILES cryptokistudio_ko_KR.ts
 #    QM_FILES_OUTPUT_VARIABLE qm_files)
 
-set(RESOURCE ${CMAKE_SOURCE_DIR}/cryptokiman.qrc)
+set(RESOURCE ${CMAKE_SOURCE_DIR}/cryptokistudio.qrc)
 qt5_add_resources(RESOURCE_ADDED ${RESOURCE})
 
-#qt_add_translations(${PROJECT_NAME} TS_FILES ${CMAKE_SOURCE_DIR}/cryptokiman_ko_KR.ts )
-#qt5_add_lupdate(${PROJECT_NAME} TS_FILES ${CMAKE_SOURCE_DIR}/cryptokiman_ko_KR.ts )
+#qt_add_translations(${PROJECT_NAME} TS_FILES ${CMAKE_SOURCE_DIR}/cryptokistudio_ko_KR.ts )
+#qt5_add_lupdate(${PROJECT_NAME} TS_FILES ${CMAKE_SOURCE_DIR}/cryptokistudio_ko_KR.ts )
 
 
 add_executable(${PROJECT_NAME}
     ${PROJECT_SOURCES}
     ${RESOURCE_ADDED}
-    cm.rc
-    cryptokiman.icns
+    cs.rc
+    CryptokiStudio_64.icns
     ${TS_FILES}
     find_object_dlg.h find_object_dlg.cpp find_object_dlg.ui
-    CryptokiMan.pro
+    CryptokiStudio.pro
     edit_attribute_list_dlg.h edit_attribute_list_dlg.cpp edit_attribute_list_dlg.ui
     digest_thread.h digest_thread.cpp
     sign_thread.h sign_thread.cpp
@@ -297,12 +297,12 @@ elseif(APPLE)
 
     # And the following tells CMake where to find and install the file itself.
 
-    set_source_files_properties(cryptokiman.icns PROPERTIES MACOSX_PACKAGE_LOCATION Resources)
+    set_source_files_properties(CryptokiStudio_64.icns PROPERTIES MACOSX_PACKAGE_LOCATION Resources)
 
 
     SET_TARGET_PROPERTIES(${PROJECT_NAME} PROPERTIES
       MACOSX_BUNDLE true
-      MACOSX_BUNDLE_ICON_FILE cryptokiman.icns
+      MACOSX_BUNDLE_ICON_FILE CryptokiStudio_64.icns
       MACOSX_BUNDLE_INFO_PLIST ${CMAKE_CURRENT_SOURCE_DIR}/Info.plist
     )
 
@@ -359,7 +359,7 @@ elseif(LINUX)
 endif()
 
 target_compile_definitions( ${PROJECT_NAME} PRIVATE
-    CRYPTOKIMAN_VERSION=${PROJECT_VERSION}
+    CRYPTOKI_STUDIO_VERSION=${PROJECT_VERSION}
     QT_DEPRECATED_WARNINGS
 )
 

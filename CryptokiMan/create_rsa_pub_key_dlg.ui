@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>674</width>
-    <height>420</height>
+    <height>527</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -34,7 +34,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="cryptokiman.qrc">
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/rsa_pu.png</normaloff>:/images/rsa_pu.png</iconset>
        </property>
        <property name="flat">
@@ -141,7 +141,7 @@
             <string/>
            </property>
            <property name="icon">
-            <iconset resource="cryptokiman.qrc">
+            <iconset resource="cryptokistudio.qrc">
              <normaloff>:/images/slot.png</normaloff>:/images/slot.png</iconset>
            </property>
            <property name="flat">
@@ -728,7 +728,7 @@
   <tabstop>mEndDateEdit</tabstop>
  </tabstops>
  <resources>
-  <include location="cryptokiman.qrc"/>
+  <include location="cryptokistudio.qrc"/>
  </resources>
  <connections>
   <connection>

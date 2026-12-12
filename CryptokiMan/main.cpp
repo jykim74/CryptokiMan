@@ -29,9 +29,9 @@ int main(int argc, char *argv[])
 
     QCoreApplication::setOrganizationName( JS_ORG_NAME );
     QCoreApplication::setOrganizationDomain( JS_ORG_DOMAIN );
-    QCoreApplication::setApplicationName( JS_APP_NAME_CRYPTOKIMAN );
+    QCoreApplication::setApplicationName( JS_APP_NAME_CRYPTOKI_STUDIO );
 
-    QGuiApplication::setWindowIcon(QIcon(":/images/cryptokiman.png"));
+    QGuiApplication::setWindowIcon(QIcon(":/images/logo/CryptokiStudio_64.png"));
 
     QCommandLineParser parser;
     parser.setApplicationDescription( QCoreApplication::applicationName() );

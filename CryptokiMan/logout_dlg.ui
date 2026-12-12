@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>428</width>
-    <height>158</height>
+    <height>178</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -34,7 +34,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="cryptokiman.qrc">
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/logout.png</normaloff>:/images/logout.png</iconset>
        </property>
       </widget>
@@ -134,7 +134,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="cryptokiman.qrc">
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/slot.png</normaloff>:/images/slot.png</iconset>
        </property>
        <property name="flat">
@@ -182,7 +182,7 @@
   <tabstop>mSlotInfoText</tabstop>
  </tabstops>
  <resources>
-  <include location="cryptokiman.qrc"/>
+  <include location="cryptokistudio.qrc"/>
  </resources>
  <connections>
   <connection>

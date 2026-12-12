@@ -99,7 +99,7 @@ void LCNInfoDlg::initialize()
 
     if( manApplet->isLicense() )
     {
-        ret = JS_LCN_IsValid( &sLicenseInfo, strEmail.toStdString().c_str(), JS_APP_NAME_CRYPTOKIMAN, SID_.toStdString().c_str(), time(NULL) );
+        ret = JS_LCN_IsValid( &sLicenseInfo, strEmail.toStdString().c_str(), JS_APP_NAME_CRYPTOKI_STUDIO, SID_.toStdString().c_str(), time(NULL) );
         if( ret == JSR_VALID )
         {
             mCurGroup->setEnabled( true );
@@ -114,12 +114,12 @@ void LCNInfoDlg::initialize()
             mUpdateBtn->hide();
         }
 
-        mMessageLabel->setText( tr("This CryptokiMan is licensed version") );
+        mMessageLabel->setText( tr("This CryptokiStudio is licensed version") );
         mStopMessageCheck->hide();
     }
     else
     {
-        QString strMsg = tr( "This CryptokiMan is unlicensed version" );
+        QString strMsg = tr( "This CryptokiStudio is unlicensed version" );
         QString strAppend;
 
         if( sLicenseInfo.nVersion > 0 )
@@ -278,7 +278,7 @@ void LCNInfoDlg::setNotifyTime( time_t time )
 QString LCNInfoDlg::getSysInfo()
 {
     QString strProduct = manApplet->getBrand();
-    QString strVersion = STRINGIZE(CRYPTOKIMAN_VERSION);
+    QString strVersion = STRINGIZE(CRYPTOKI_STUDIO_VERSION);
 
     QSysInfo sysInfo;
     QString strInfo = QString( "%1_%2_%3_%4_%5_%6")
@@ -302,7 +302,7 @@ int LCNInfoDlg::getLCN( const QString& strEmail, const QString& strKey, BIN *pLC
     JCC_NameVal sNameVal;
 
     QString strProduct = manApplet->getBrand();
-    QString strVersion = STRINGIZE(CRYPTOKIMAN_VERSION);
+    QString strVersion = STRINGIZE(CRYPTOKI_STUDIO_VERSION);
 
     QString strSysInfo = getSysInfo();
 
@@ -374,7 +374,7 @@ int LCNInfoDlg::getFreeLCN( const QString& strEmail, BIN *pLCN, QString& strErro
     JCC_NameVal sNameVal;
 
     QString strProduct = manApplet->getBrand();
-    QString strVersion = STRINGIZE(CRYPTOKIMAN_VERSION);
+    QString strVersion = STRINGIZE(CRYPTOKI_STUDIO_VERSION);
 
     QString strSysInfo = getSysInfo();
 
@@ -448,7 +448,7 @@ int LCNInfoDlg::updateLCN( const QString strEmail, const QString strKey, BIN *pL
     char *pRsp = NULL;
     JCC_NameVal sNameVal;
     QString strProduct = manApplet->getBrand();
-    QString strVersion = STRINGIZE(CRYPTOKIMAN_VERSION);
+    QString strVersion = STRINGIZE(CRYPTOKI_STUDIO_VERSION);
 
     QString strSysInfo = getSysInfo();
 
@@ -586,7 +586,7 @@ void LCNInfoDlg::clickGet()
         goto end;
     }
 
-    ret = JS_LCN_IsValid( &sInfo, sInfo.sUser, JS_APP_NAME_CRYPTOKIMAN, sInfo.sSID, time(NULL) );
+    ret = JS_LCN_IsValid( &sInfo, sInfo.sUser, JS_APP_NAME_CRYPTOKI_STUDIO, sInfo.sSID, time(NULL) );
     if( ret != JSR_VALID )
     {
         strErr = tr("license is not valid [%1]").arg(ret);

@@ -41,7 +41,7 @@ void ManTreeModel::initialize()
     ManTreeItem *item = new ManTreeItem();
 
     item->setText( "No slot" );
-    item->setIcon( QIcon( ":/images/cryptokiman.png") );
+    item->setIcon( QIcon( ":/images/logo/CryptokiStudio_64.png") );
 
     insertRow( 0, item );
 }

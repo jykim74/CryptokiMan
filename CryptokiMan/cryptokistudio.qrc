@@ -10,8 +10,8 @@
         <file>images/paste.png</file>
         <file>images/save.png</file>
         <file>images/trash.png</file>
-        <file>i18n/cryptokiman_ko_KR.ts</file>
-        <file>i18n/cryptokiman_ko_KR.qm</file>
+        <file>i18n/cryptokistudio_ko_KR.ts</file>
+        <file>i18n/cryptokistudio_ko_KR.qm</file>
         <file>images/init.png</file>
         <file>images/branch-closed.png</file>
         <file>images/branch-end.png</file>
@@ -45,7 +45,7 @@
         <file>images/delete.png</file>
         <file>images/edit.png</file>
         <file>images/key_gen.png</file>
-        <file>cryptokiman.qss</file>
+        <file>cryptokistudio.qss</file>
         <file>images/cryptokiman.png</file>
         <file>images/operation.png</file>
         <file>images/critical.png</file>
@@ -58,15 +58,12 @@
         <file>images/clear.png</file>
         <file>images/key.png</file>
         <file>images/uk.png</file>
-        <file>cryptokiman_license.lcn</file>
         <file>images/license.png</file>
         <file>Info.plist</file>
         <file>images/copy_object.png</file>
         <file>images/log_halt.png</file>
         <file>images/log_en.png</file>
-        <file>cm.rc</file>
-        <file>cryptokiman.icns</file>
-        <file>cryptokiman.ico</file>
+        <file>cs.rc</file>
         <file>images/find.png</file>
         <file>images/cert_revoked.png</file>
         <file>images/root_cert.png</file>
@@ -97,13 +94,27 @@
         <file>images/pqc_pu.png</file>
         <file>images/manual.png</file>
         <file>LICENSE</file>
-        <file>i18n/cryptokiman_ja_JP.ts</file>
-        <file>i18n/cryptokiman_ja_JP.qm</file>
-        <file>i18n/cryptokiman_es_ES.qm</file>
-        <file>i18n/cryptokiman_de_DE.qm</file>
-        <file>i18n/cryptokiman_zh_CN.qm</file>
-        <file>i18n/cryptokiman_zh_CN.ts</file>
-        <file>i18n/cryptokiman_de_DE.ts</file>
-        <file>i18n/cryptokiman_es_ES.ts</file>
+        <file>i18n/cryptokistudio_ja_JP.ts</file>
+        <file>i18n/cryptokistudio_ja_JP.qm</file>
+        <file>i18n/cryptokistudio_es_ES.qm</file>
+        <file>i18n/cryptokistudio_de_DE.qm</file>
+        <file>i18n/cryptokistudio_zh_CN.qm</file>
+        <file>i18n/cryptokistudio_zh_CN.ts</file>
+        <file>i18n/cryptokistudio_de_DE.ts</file>
+        <file>i18n/cryptokistudio_es_ES.ts</file>
+        <file>images/logo/CryptokiStudio_128.icns</file>
+        <file>images/logo/CryptokiStudio_128.ico</file>
+        <file>images/logo/CryptokiStudio_128.png</file>
+        <file>images/logo/CryptokiStudio_128.svg</file>
+        <file>images/logo/CryptokiStudio_32.icns</file>
+        <file>images/logo/CryptokiStudio_32.ico</file>
+        <file>images/logo/CryptokiStudio_32.png</file>
+        <file>images/logo/CryptokiStudio_32.svg</file>
+        <file>images/logo/CryptokiStudio_64.icns</file>
+        <file>images/logo/CryptokiStudio_64.ico</file>
+        <file>images/logo/CryptokiStudio_64.png</file>
+        <file>images/logo/CryptokiStudio_64.svg</file>
+        <file>CryptokiStudio_64.icns</file>
+        <file>CryptokiStudio_64.ico</file>
     </qresource>
 </RCC>

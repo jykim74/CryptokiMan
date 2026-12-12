@@ -34,7 +34,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="cryptokiman.qrc">
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/ec_pr.png</normaloff>:/images/ec_pr.png</iconset>
        </property>
        <property name="flat">
@@ -141,7 +141,7 @@
             <string/>
            </property>
            <property name="icon">
-            <iconset resource="cryptokiman.qrc">
+            <iconset resource="cryptokistudio.qrc">
              <normaloff>:/images/slot.png</normaloff>:/images/slot.png</iconset>
            </property>
            <property name="flat">
@@ -703,7 +703,7 @@
   <tabstop>mEndDateEdit</tabstop>
  </tabstops>
  <resources>
-  <include location="cryptokiman.qrc"/>
+  <include location="cryptokistudio.qrc"/>
  </resources>
  <connections>
   <connection>

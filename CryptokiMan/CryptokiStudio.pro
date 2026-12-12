@@ -8,16 +8,16 @@ QT       += core gui network
 
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 
-TARGET = CryptokiMan
+TARGET = CryptokiStudio
 TEMPLATE = app
-PROJECT_VERSION = "2.3.6"
+PROJECT_VERSION = "1.0.0"
 
 # The following define makes your compiler emit warnings if you use
 # any feature of Qt which has been marked as deprecated (the exact warnings
 # depend on your compiler). Please consult the documentation of the
 # deprecated API in order to know how to port your code away from it.
 DEFINES += QT_DEPRECATED_WARNINGS
-DEFINES += CRYPTOKIMAN_VERSION=$$PROJECT_VERSION
+DEFINES += CRYPTOKI_STUDIO_VERSION=$$PROJECT_VERSION
 
 DEFINES += _USE_LCN_SRV
 
@@ -250,20 +250,20 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
 
 RESOURCES += \
-    cryptokiman.qrc
+    cryptokistudio.qrc
 
-TRANSLATIONS += i18n/cryptokiman_ko_KR.ts
-TRANSLATIONS += i18n/cryptokiman_ja_JP.ts
-TRANSLATIONS += i18n/cryptokiman_zh_CN.ts
-TRANSLATIONS += i18n/cryptokiman_de_DE.ts
-TRANSLATIONS += i18n/cryptokiman_es_ES.ts
+TRANSLATIONS += i18n/cryptokistudio_ko_KR.ts
+TRANSLATIONS += i18n/cryptokistudio_ja_JP.ts
+TRANSLATIONS += i18n/cryptokistudio_zh_CN.ts
+TRANSLATIONS += i18n/cryptokistudio_de_DE.ts
+TRANSLATIONS += i18n/cryptokistudio_es_ES.ts
 
 INCLUDEPATH += "../../PKILib"
 
 mac {
     DEFINES += _AUTO_UPDATE
     QMAKE_INFO_PLIST = info.plist
-    ICON = cryptokiman.icns
+    ICON = CryptokiStudio_64.icns
 
     QMAKE_LFLAGS += -Wl,-rpath,@loader_path/../Frameworks
     HEADERS += mac_sparkle_support.h
@@ -278,12 +278,12 @@ mac {
     INCLUDEPATH += "/usr/local/include"
 
     CONFIG( debug, debug | release ) {
-        message( "CryptokiMan Debug" );
+        message( "CryptokiStudio Debug" );
         LIBS += -L"../../build-PKILib-Desktop_Qt_5_15_2_clang_64bit-Debug" -lPKILib
         LIBS += -L"../../lib/mac/debug/$$OPENSSL/lib" -lcrypto -lssl
         INCLUDEPATH += "../../lib/mac/debug/$$OPENSSL/include"
     } else {
-        message( "CryptokiMan Release" );
+        message( "CryptokiStudio Release" );
         LIBS += -L"../../build-PKILib-Desktop_Qt_5_15_2_clang_64bit-Release" -lPKILib
         LIBS += -L"../../lib/mac/$$OPENSSL/lib" -lcrypto -lssl
         INCLUDEPATH += "../../lib/mac/$$OPENSSL/include"
@@ -343,5 +343,5 @@ linux {
 
 
 DISTFILES += \
-    i18n/cryptokiman_ko_KR.qm \
+    i18n/cryptokistudio_ko_KR.qm \
     images/setting.png

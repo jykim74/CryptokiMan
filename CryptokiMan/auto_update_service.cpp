@@ -20,12 +20,12 @@ SINGLETON_IMPL(AutoUpdateService)
 
 namespace  {
 #ifdef Q_OS_WIN32
-    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcast/cryptokiman_appcast_win.xml";
-//    const char *kSparkleAppcastURIForKR = "https://jykim74.github.io/appcast/cryptokiman_appcast_win_ko.xml";
-    const char *kWinSparkleRegPath = "SOFTWARE\\JS Inc\\CryptokiMan\\WinSparkle";
+    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcast/cryptokistudio_appcast_win.xml";
+//    const char *kSparkleAppcastURIForKR = "https://jykim74.github.io/appcast/cryptokistudio_appcast_win_ko.xml";
+    const char *kWinSparkleRegPath = "SOFTWARE\\JKLab\\CryptokiStudio\\WinSparkle";
 #else
-    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcast/cryptokiman_appcast_mac.xml";
-//    const char *kSparkleAppcastURIForKR = "https://jykim74.github.io/appcast/cryptokiman_appcast_mac_ko.xml";
+    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcast/cryptokistudio_appcast_mac.xml";
+//    const char *kSparkleAppcastURIForKR = "https://jykim74.github.io/appcast/cryptokistudio_appcast_mac_ko.xml";
 #endif
     const char *kSparkleAlreadyEnableUpdateByDefault = "SparkleAlreadyEnableUpdateByDefault";
 }
@@ -65,8 +65,8 @@ public:
         win_sparkle_set_appcast_url(getAppcastURI().toUtf8().data());
         win_sparkle_set_app_details(
                     L"JKLab",
-                    L"CryptokiMan",
-                    QString(STRINGIZE(CRYPTOKIMAN_VERSION)).toStdWString().c_str() );
+                    L"CryptokiStudio",
+                    QString(STRINGIZE(CRYPTOKI_STUDIO_VERSION)).toStdWString().c_str() );
     }
 
     void start() {
@@ -163,7 +163,7 @@ void AutoUpdateService::checkUpdate()
 }
 
 bool AutoUpdateService::shouldSupportAutoUpdate() const {
-    return QString("CryptokiMan") == manApplet->getBrand();
+    return QString("CryptokiStudio") == manApplet->getBrand();
 }
 
 bool AutoUpdateService::autoUpdateEnabled() const {

@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>About CryptokiMan</string>
+   <string>About CryptokiStudio</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>
@@ -25,8 +25,8 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="cryptokiman.qrc">
-         <normaloff>:/images/cryptokiman.png</normaloff>:/images/cryptokiman.png</iconset>
+        <iconset resource="cryptokistudio.qrc">
+         <normaloff>:/images/logo/CryptokiStudio_128.ico</normaloff>:/images/logo/CryptokiStudio_128.ico</iconset>
        </property>
        <property name="iconSize">
         <size>
@@ -215,7 +215,7 @@
   <tabstop>mCloseBtn</tabstop>
  </tabstops>
  <resources>
-  <include location="cryptokiman.qrc"/>
+  <include location="cryptokistudio.qrc"/>
  </resources>
  <connections/>
 </ui>

@@ -10,7 +10,7 @@
 #include "common.h"
 
 namespace  {
-const char *kBehaviorGroup = "CryptokiMan";
+const char *kBehaviorGroup = "CryptokiStudio";
 const char *kUseLogTab = "useLogTab";
 const char *kSetLogLevel = "SetLogLevel";
 const char *kFileReadSize = "fileReadSize";

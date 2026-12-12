@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>398</width>
-    <height>156</height>
+    <width>422</width>
+    <height>220</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -41,7 +41,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="cryptokiman.qrc">
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/passwd.png</normaloff>:/images/passwd.png</iconset>
        </property>
        <property name="flat">
@@ -112,7 +112,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="cryptokiman.qrc">
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/passwd.png</normaloff>:/images/passwd.png</iconset>
        </property>
        <property name="flat">
@@ -138,7 +138,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="cryptokiman.qrc">
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/passwd.png</normaloff>:/images/passwd.png</iconset>
        </property>
        <property name="flat">
@@ -198,7 +198,7 @@
   <tabstop>mCancelBtn</tabstop>
  </tabstops>
  <resources>
-  <include location="cryptokiman.qrc"/>
+  <include location="cryptokistudio.qrc"/>
  </resources>
  <connections/>
 </ui>

@@ -3,26 +3,26 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleExecutable</key>
-        <string>CryptokiMan</string>
+        <string>CryptokiStudio</string>
 	<key>CFBundleGetInfoString</key>
-        <string>CryptokiMan Application</string>
+        <string>CryptokiStudio Application</string>
 	<key>CFBundleIconFile</key>
-        <string>cryptokiman.icns</string>
+        <string>cryptokistudio.icns</string>
 	<key>CFBundleIdentifier</key>
-        <string>io.github.jykim74.CryptokiMan</string>
+        <string>io.github.jykim74.CryptokiStudio</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleName</key>
-        <string>CryptokiMan</string>
+        <string>CryptokiStudio</string>
 	<key>CFBundleShortVersionString</key>
-        <string>2.3.6</string>
+        <string>1.0.0</string>
 	<key>CFBundleVersion</key>
-        <string>2.3.6</string>
+        <string>1.0.0</string>
 	<key>CFBundleSignature</key>
         <string>hbwr</string>
         <key>SUPublicEDKey</key>
         <string>SlJc/+T+jL7Mrp4PDlfttKS7irAwbwHN4u6vXB3SBvQ=</string>
         <key>SUFeedURL</key>
-        <string>https://jykim74.github.io/appcast/cryptokiman_appcast_mac.xml</string>
+        <string>https://jykim74.github.io/appcast/cryptokistudio_appcast_mac.xml</string>
 </dict>
 </plist>

@@ -109,7 +109,7 @@ void ManApplet::start()
     }
     else
     {
-        info( "The CryptokiMan is not licensed" );
+        info( "The CryptokiStudio is not licensed" );
         time_t tLastTime = manApplet->settings_mgr_->getStopMessage();
         if( tLastTime > 0 )
         {
@@ -130,9 +130,9 @@ void ManApplet::start()
         }
     }
 
-    QString strVersion = STRINGIZE(CRYPTOKIMAN_VERSION);
+    QString strVersion = STRINGIZE(CRYPTOKI_STUDIO_VERSION);
     log( "======================================================");
-    log( QString( "== Start CryptokiMan Version: %1" ).arg( strVersion ));
+    log( QString( "== Start CryptokiStudio Version: %1" ).arg( strVersion ));
     log( "======================================================");
 
     main_win_->activateWindow();
@@ -208,7 +208,7 @@ int ManApplet::checkLicense()
         }
     }
 
-    ret = JS_LCN_IsValid( &license_info_, strEmail.toStdString().c_str(), JS_APP_NAME_CRYPTOKIMAN, strSID.toStdString().c_str(), now_t );
+    ret = JS_LCN_IsValid( &license_info_, strEmail.toStdString().c_str(), JS_APP_NAME_CRYPTOKI_STUDIO, strSID.toStdString().c_str(), now_t );
 
     if( ret == JSR_VALID )
     {
@@ -318,7 +318,7 @@ void ManApplet::formatWarn( int rv, QWidget *parent )
 
 QString ManApplet::getBrand()
 {
-    return QString::fromUtf8( "CryptokiMan" );
+    return QString::fromUtf8( "CryptokiStudio" );
 }
 
 QString ManApplet::getLibPath()

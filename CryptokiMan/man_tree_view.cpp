@@ -26,7 +26,7 @@ ManTreeView::ManTreeView( QWidget *parent )
     connect( this, SIGNAL(clicked(const QModelIndex&)), SLOT(onItemClicked(const QModelIndex&)));
     connect( this, SIGNAL(customContextMenuRequested(QPoint)), this, SLOT(showContextMenu(QPoint)));
 
-    QFile qss(":/cryptokiman.qss");
+    QFile qss(":/cryptokistudio.qss");
     qss.open( QFile::ReadOnly );
     setStyleSheet(qss.readAll());
     qss.close();

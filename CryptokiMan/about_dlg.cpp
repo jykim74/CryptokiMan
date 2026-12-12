@@ -22,9 +22,9 @@ AboutDlg::AboutDlg(QWidget *parent) :
     connect( mCloseBtn, SIGNAL(clicked()), this, SLOT(close()));
 
     if( manApplet->isLicense() )
-        version_label_ = tr( "%1 [Version %2]").arg(manApplet->getBrand()).arg(STRINGIZE(CRYPTOKIMAN_VERSION));
+        version_label_ = tr( "%1 [Version %2]").arg(manApplet->getBrand()).arg(STRINGIZE(CRYPTOKI_STUDIO_VERSION));
     else
-        version_label_ = tr( "%1 [Unlicensed Version %2]").arg(manApplet->getBrand()).arg(STRINGIZE(CRYPTOKIMAN_VERSION));
+        version_label_ = tr( "%1 [Unlicensed Version %2]").arg(manApplet->getBrand()).arg(STRINGIZE(CRYPTOKI_STUDIO_VERSION));
 
     mVersionLabel->setText( version_label_ );
 

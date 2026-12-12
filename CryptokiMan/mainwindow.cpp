@@ -120,7 +120,7 @@ void MainWindow::dragEnterEvent(QDragEnterEvent *event)
 
 void MainWindow::closeEvent(QCloseEvent *event)
 {
-    manApplet->log( "Close CryptokiMan" );
+    manApplet->log( "Close CryptokiStudio" );
     exit(0);
 }
 
@@ -261,7 +261,7 @@ void MainWindow::createFileActions()
 
     quit_act_ = new QAction( tr("&Quit"), this );
     quit_act_->setShortcut(QKeySequence::Quit);
-    quit_act_->setStatusTip( tr( "Quit CryptokiMan" ) );
+    quit_act_->setStatusTip( tr( "Quit CryptokiStudio" ) );
     connect( quit_act_, &QAction::triggered, this, &MainWindow::quit );
     fileMenu->addAction(quit_act_);
 
@@ -771,7 +771,7 @@ void MainWindow::createHelpActions()
     const QIcon settingIcon = QIcon::fromTheme("setting", QIcon(":/images/setting.png"));
     setting_act_ = new QAction( settingIcon, tr("&Settings"), this);
     connect( setting_act_, &QAction::triggered, this, &MainWindow::settings);
-    setting_act_->setStatusTip(tr("Settings CryptokiMan"));
+    setting_act_->setStatusTip(tr("Settings CryptokiStudio"));
     helpMenu->addAction( setting_act_ );
     if( isView( ACT_HELP_SETTING ) ) help_tool_->addAction( setting_act_ );
 
@@ -782,32 +782,32 @@ void MainWindow::createHelpActions()
     lcn_info_act_->setStatusTip(tr("License Information"));
     if( isView( ACT_HELP_LCN_INFO ) ) help_tool_->addAction( lcn_info_act_ );
 
-    const QIcon manIcon = QIcon::fromTheme("cryptokiman_manual", QIcon(":/images/manual.png"));
+    const QIcon manIcon = QIcon::fromTheme("cryptokistudio_man", QIcon(":/images/manual.png"));
     man_act_ = new QAction( manIcon, tr("Manual"), this);
     connect( man_act_, &QAction::triggered, this, &MainWindow::openManual);
     helpMenu->addAction( man_act_ );
-    man_act_->setStatusTip(tr("CryptokiMan manual"));
+    man_act_->setStatusTip(tr("CryptokiStudio manual"));
     if( isView( ACT_HELP_MANUAL ) ) help_tool_->addAction( man_act_ );
 
 
-    const QIcon cryptokiManIcon = QIcon::fromTheme("cryptokiman", QIcon(":/images/cryptokiman.png"));
+    const QIcon cryptokiStudioIcon = QIcon::fromTheme("cryptokistudio", QIcon(":/images/logo/CryptokiStudio_64.png"));
 
-    bug_issue_act_ = new QAction( cryptokiManIcon, tr("Bug or Issue Report"), this);
+    bug_issue_act_ = new QAction( cryptokiStudioIcon, tr("Bug or Issue Report"), this);
     connect( bug_issue_act_, &QAction::triggered, this, &MainWindow::bugIssueReport);
     helpMenu->addAction( bug_issue_act_ );
     bug_issue_act_->setStatusTip(tr("Bug or Issue Report"));
     if( isView( ACT_HELP_BUG_ISSUE ) ) help_tool_->addAction( bug_issue_act_ );
 
-    qna_act_ = new QAction( cryptokiManIcon, tr("Q and A"), this);
+    qna_act_ = new QAction( cryptokiStudioIcon, tr("Q and A"), this);
     connect( qna_act_, &QAction::triggered, this, &MainWindow::qnaDiscussion);
     helpMenu->addAction( qna_act_ );
     qna_act_->setStatusTip(tr("Question and Answer"));
     if( isView( ACT_HELP_QNA ) ) help_tool_->addAction( qna_act_ );
 
-    about_act_ = new QAction( cryptokiManIcon, tr("About CryptokiMan"), this );
+    about_act_ = new QAction( cryptokiStudioIcon, tr("About CryptokiStudio"), this );
     connect( about_act_, &QAction::triggered, this, &MainWindow::about);
     about_act_->setShortcut( QKeySequence(Qt::Key_F1));
-    about_act_->setStatusTip(tr("About CryptokiMan"));
+    about_act_->setStatusTip(tr("About CryptokiStudio"));
     helpMenu->addAction( about_act_ );
     if( isView( ACT_HELP_ABOUT ) ) help_tool_->addAction( about_act_ );
 }
@@ -871,7 +871,7 @@ int MainWindow::openLibrary(const QString libPath)
         ManTreeItem *pItem = new ManTreeItem();
         pItem->setText( tr("CryptokiToken"));
         pItem->setType( HM_ITEM_TYPE_ROOT );
-        pItem->setIcon( QIcon(":/images/cryptokiman.png") );
+        pItem->setIcon( QIcon(":/images/logo/CryptokiStudio_64.png") );
         left_model_->insertRow(0, pItem );
 
         setTitle( libPath );
@@ -2206,20 +2206,19 @@ void MainWindow::licenseInfo()
 
 void MainWindow::bugIssueReport()
 {
-    QString link = "https://github.com/jykim74/CryptokiMan/issues/new";
+    QString link = "https://github.com/jykim74/CryptokiStudio/issues/new";
     QDesktopServices::openUrl(QUrl(link));
 }
 
 void MainWindow::qnaDiscussion()
 {
-    QString link = "https://github.com/jykim74/CryptokiMan/discussions";
-//    QString link = "https://groups.google.com/g/cryptokiman";
+    QString link = "https://github.com/jykim74/CryptokiStudio/discussions";
     QDesktopServices::openUrl(QUrl(link));
 }
 
 void MainWindow::openManual()
 {
-    QString link = "https://jykim74.github.io/cryptokiman_manual";
+    QString link = "https://jykim74.github.io/cryptokistudio_man";
     QDesktopServices::openUrl(QUrl(link));
 }
 
@@ -3070,7 +3069,7 @@ void MainWindow::showGetInfoList()
 
     QString strMsg = "";
     QStringList strList;
-    QIcon icon = QIcon( ":/images/cryptokiman.png");
+    QIcon icon = QIcon( ":/images/logo/CryptokiStudio_64.png");
 
     int row = 0;
     right_table_->insertRow( row );

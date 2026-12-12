@@ -396,7 +396,7 @@ void MainWindow::createViewActions()
     connect( helpSettingAct, &QAction::triggered, this, &MainWindow::viewHelpSetting );
     helpMenu->addAction( helpSettingAct );
 
-    QAction *helpAboutAct = new QAction( tr("About CryptokiMan"), this );
+    QAction *helpAboutAct = new QAction( tr("About CryptokiStudio"), this );
     bVal = isView( ACT_HELP_ABOUT );
     helpAboutAct->setCheckable(true);
     helpAboutAct->setChecked(bVal);
