@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>440</width>
-    <height>225</height>
+    <height>285</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -34,7 +34,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset>
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/pin2.png</normaloff>:/images/pin2.png</iconset>
        </property>
        <property name="flat">
@@ -137,7 +137,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset>
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/slot.png</normaloff>:/images/slot.png</iconset>
        </property>
        <property name="flat">
@@ -182,7 +182,7 @@
         </size>
        </property>
        <property name="text">
-        <string>PIN number</string>
+        <string>PIN</string>
        </property>
       </widget>
      </item>
@@ -211,7 +211,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="../../CertMan/CertMan/certman.qrc">
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/passwd.png</normaloff>:/images/passwd.png</iconset>
        </property>
        <property name="flat">
@@ -237,7 +237,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset resource="../../CertMan/CertMan/certman.qrc">
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/passwd.png</normaloff>:/images/passwd.png</iconset>
        </property>
        <property name="flat">
@@ -288,7 +288,9 @@
   <tabstop>pushButton_3</tabstop>
   <tabstop>mPinConfText</tabstop>
  </tabstops>
- <resources/>
+ <resources>
+  <include location="cryptokistudio.qrc"/>
+ </resources>
  <connections>
   <connection>
    <sender>buttonBox</sender>

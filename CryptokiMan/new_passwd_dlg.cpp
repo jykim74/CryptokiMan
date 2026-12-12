@@ -47,7 +47,7 @@ void NewPasswdDlg::clickOK()
 
     if( strPasswd != strConfirm )
     {
-        manApplet->warningBox( tr( "Password and Confirm are different"), this );
+        manApplet->warningBox( tr( "Passwords do not match"), this );
         return;
     }
 

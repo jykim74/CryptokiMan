@@ -31,7 +31,7 @@ int main(int argc, char *argv[])
     QCoreApplication::setOrganizationDomain( JS_ORG_DOMAIN );
     QCoreApplication::setApplicationName( JS_APP_NAME_CRYPTOKI_STUDIO );
 
-    QGuiApplication::setWindowIcon(QIcon(":/images/logo/CryptokiStudio_64.png"));
+    QGuiApplication::setWindowIcon(QIcon(":/images/logo/CryptokiStudio_128.png"));
 
     QCommandLineParser parser;
     parser.setApplicationDescription( QCoreApplication::applicationName() );

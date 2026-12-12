@@ -13,6 +13,11 @@
         <translation type="vanished">Información</translation>
     </message>
     <message>
+        <location filename="../about_dlg.ui" line="14"/>
+        <source>About CryptokiStudio</source>
+        <translation>Acerca de CryptokiStudio</translation>
+    </message>
+    <message>
         <location filename="../about_dlg.ui" line="78"/>
         <source>Copyright</source>
         <translation>Copyright</translation>
@@ -88,9 +93,8 @@
         <translation type="vanished">%1 [Versión %2]</translation>
     </message>
     <message>
-        <location filename="../about_dlg.ui" line="14"/>
         <source>About CryptokiMan</source>
-        <translation>Acerca de CryptokiMan</translation>
+        <translation type="vanished">Acerca de CryptokiMan</translation>
     </message>
     <message>
         <source>Copyright (C) 2019 ~ 2020 JongYeob Kim</source>
@@ -1363,7 +1367,7 @@
     <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="448"/>
         <source>Base(G)</source>
-        <translation></translation>
+        <translation>Base(G)</translation>
     </message>
     <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="455"/>
@@ -1981,7 +1985,7 @@
     <message>
         <location filename="../create_ec_pub_key_dlg.cpp" line="600"/>
         <source>failed to get key value [%1]</source>
-        <translation></translation>
+        <translation>Error al obtener una clave válida: [%1]</translation>
     </message>
 </context>
 <context>
@@ -3756,6 +3760,11 @@ Do you want to delete the file and continue?</source>
         <translation>Seleccionar</translation>
     </message>
     <message>
+        <location filename="../digest_dlg.ui" line="1462"/>
+        <source>Initialize automatically</source>
+        <translation>Inicializar automáticamente</translation>
+    </message>
+    <message>
         <location filename="../digest_dlg.ui" line="1516"/>
         <source>Status</source>
         <translation>Estado</translation>
@@ -3842,9 +3851,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Borrar salida</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.ui" line="1462"/>
         <source>Init automatically</source>
-        <translation>Inicialización automática</translation>
+        <translation type="vanished">Inicialización automática</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="123"/>
@@ -4764,6 +4772,7 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../find_object_dlg.ui" line="14"/>
         <location filename="../find_object_dlg.ui" line="22"/>
+        <location filename="../find_object_dlg.ui" line="681"/>
         <source>Find Objects</source>
         <translation>Buscar objetos</translation>
     </message>
@@ -4924,11 +4933,6 @@ Do you want to delete the file and continue?</source>
         <location filename="../find_object_dlg.ui" line="688"/>
         <source>Close</source>
         <translation>Cerrar</translation>
-    </message>
-    <message>
-        <location filename="../find_object_dlg.ui" line="681"/>
-        <source>Find Objects</source>
-        <translation>Buscar objetos</translation>
     </message>
     <message>
         <location filename="../find_object_dlg.cpp" line="184"/>
@@ -6527,8 +6531,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../init_pin_dlg.ui" line="185"/>
+        <source>PIN</source>
+        <translation>PIN</translation>
+    </message>
+    <message>
         <source>PIN number</source>
-        <translation>Número PIN</translation>
+        <translation type="vanished">Número PIN</translation>
     </message>
     <message>
         <source>Login</source>
@@ -6565,8 +6573,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../init_pin_dlg.cpp" line="77"/>
+        <source>PINs do not match</source>
+        <translation>Los PIN no coinciden</translation>
+    </message>
+    <message>
         <source>PIN and PIN confirm values are different</source>
-        <translation>El PIN y la confirmación no coinciden</translation>
+        <translation type="vanished">El PIN y la confirmación no coinciden</translation>
     </message>
     <message>
         <location filename="../init_pin_dlg.cpp" line="97"/>
@@ -6669,9 +6681,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Fecha de emisión</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="60"/>
         <source>CryptokiMan License Information</source>
-        <translation>Información de licencia de Cryptokiman</translation>
+        <translation type="vanished">Información de licencia de Cryptokiman</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="265"/>
@@ -6695,9 +6706,8 @@ Do you want to delete the file and continue?</source>
         <translation>CryptokiMan</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="326"/>
         <source>Do stop showing this message for the time being</source>
-        <translation>No volver a mostrar este mensaje por ahora</translation>
+        <translation type="vanished">No volver a mostrar este mensaje por ahora</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="344"/>
@@ -6729,6 +6739,16 @@ Do you want to delete the file and continue?</source>
         <location filename="../lcn_info_dlg.ui" line="410"/>
         <source>Use License File</source>
         <translation>Usar licencia de archivo</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.ui" line="60"/>
+        <source>CryptokiStudio License Information</source>
+        <translation>Información de licencia de CryptokiStudio</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.ui" line="326"/>
+        <source>Don&apos;t show this message again for now</source>
+        <translation>No volver a mostrar este mensaje por ahora</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="455"/>
@@ -6771,9 +6791,8 @@ Do you want to delete the file and continue?</source>
         <translation>Error al renovar la licencia %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="122"/>
         <source>This CryptokiMan is unlicensed version</source>
-        <translation>CryptokiMan es una versión sin licencia</translation>
+        <translation type="vanished">CryptokiMan es una versión sin licencia</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="131"/>
@@ -6852,6 +6871,16 @@ Do you want to delete the file and continue?</source>
         <translation>La licencia no es válida: %1</translation>
     </message>
     <message>
+        <location filename="../lcn_info_dlg.cpp" line="117"/>
+        <source>This is a licensed version of CryptokiStudio</source>
+        <translation>CryptokiStudio es una versión con licencia</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="122"/>
+        <source>This is an unlicensed version of CryptokiStudio</source>
+        <translation>CryptokiStudio es una versión sin licencia</translation>
+    </message>
+    <message>
         <location filename="../lcn_info_dlg.cpp" line="748"/>
         <source>Are you sure you want to remove invalid license information?</source>
         <translation>¿Desea quitar la información de licencia no válida?</translation>
@@ -6879,9 +6908,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">La licencia actual tiene un periodo más largo</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="117"/>
         <source>This CryptokiMan is licensed version</source>
-        <translation>CryptokiMan es una versión con licencia</translation>
+        <translation type="vanished">CryptokiMan es una versión con licencia</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="457"/>
@@ -7058,9 +7086,8 @@ Do you want to delete the file and continue?</source>
         <translation>&amp;Salir</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="264"/>
         <source>Quit CryptokiMan</source>
-        <translation>Salir de CryptokiMan</translation>
+        <translation type="vanished">Salir de CryptokiMan</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="272"/>
@@ -7204,7 +7231,6 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Buscar objetos</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="578"/>
         <location filename="../mainwindows2.cpp" line="280"/>
         <source>HSM Manage</source>
         <translation>Gestión de HSM</translation>
@@ -7222,7 +7248,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="709"/>
-        <location filename="../mainwindow.cpp" line="2787"/>
+        <location filename="../mainwindow.cpp" line="2786"/>
         <location filename="../mainwindows2.cpp" line="364"/>
         <source>Make CSR</source>
         <translation>Crear CSR</translation>
@@ -7267,7 +7293,7 @@ Do you want to delete the file and continue?</source>
         <translation>Crear clave</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2764"/>
+        <location filename="../mainwindow.cpp" line="2763"/>
         <source>Delete Object</source>
         <translation>Eliminar destino</translation>
     </message>
@@ -7275,6 +7301,23 @@ Do you want to delete the file and continue?</source>
         <location filename="../mainwindow.cpp" line="904"/>
         <source>[%1] is not a valid library: %2</source>
         <translation>[%1] no es una biblioteca válida: %2</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="774"/>
+        <source>CryptokiStudio Settings</source>
+        <translation>Configuración de CryptokiStudio</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="789"/>
+        <source>CryptokiStudio manual</source>
+        <translation>Manual de CryptokiStudio</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="807"/>
+        <location filename="../mainwindow.cpp" line="810"/>
+        <location filename="../mainwindows2.cpp" line="399"/>
+        <source>About CryptokiStudio</source>
+        <translation>Acerca de CryptokiStudio</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="940"/>
@@ -7352,15 +7395,15 @@ Do you want to delete the file and continue?</source>
         <location filename="../mainwindow.cpp" line="2053"/>
         <location filename="../mainwindow.cpp" line="2127"/>
         <location filename="../mainwindow.cpp" line="2161"/>
-        <location filename="../mainwindow.cpp" line="2244"/>
-        <location filename="../mainwindow.cpp" line="2261"/>
-        <location filename="../mainwindow.cpp" line="2278"/>
-        <location filename="../mainwindow.cpp" line="2295"/>
-        <location filename="../mainwindow.cpp" line="2312"/>
-        <location filename="../mainwindow.cpp" line="2329"/>
-        <location filename="../mainwindow.cpp" line="2346"/>
-        <location filename="../mainwindow.cpp" line="2369"/>
-        <location filename="../mainwindow.cpp" line="2392"/>
+        <location filename="../mainwindow.cpp" line="2243"/>
+        <location filename="../mainwindow.cpp" line="2260"/>
+        <location filename="../mainwindow.cpp" line="2277"/>
+        <location filename="../mainwindow.cpp" line="2294"/>
+        <location filename="../mainwindow.cpp" line="2311"/>
+        <location filename="../mainwindow.cpp" line="2328"/>
+        <location filename="../mainwindow.cpp" line="2345"/>
+        <location filename="../mainwindow.cpp" line="2368"/>
+        <location filename="../mainwindow.cpp" line="2391"/>
         <source>No slot selected</source>
         <translation>No hay ninguna ranura seleccionada</translation>
     </message>
@@ -7377,7 +7420,7 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">La licencia ha cambiado. ¿Desea reiniciar para aplicarla?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2762"/>
+        <location filename="../mainwindow.cpp" line="2761"/>
         <source>Edit Attribute</source>
         <translation>Editar atributo</translation>
     </message>
@@ -7406,8 +7449,8 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../mainwindow.cpp" line="554"/>
         <location filename="../mainwindow.cpp" line="557"/>
-        <location filename="../mainwindow.cpp" line="2774"/>
-        <location filename="../mainwindow.cpp" line="2792"/>
+        <location filename="../mainwindow.cpp" line="2773"/>
+        <location filename="../mainwindow.cpp" line="2791"/>
         <location filename="../mainwindows2.cpp" line="259"/>
         <source>Verify</source>
         <translation>Verificar</translation>
@@ -7415,8 +7458,8 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../mainwindow.cpp" line="562"/>
         <location filename="../mainwindow.cpp" line="565"/>
-        <location filename="../mainwindow.cpp" line="2775"/>
-        <location filename="../mainwindow.cpp" line="2793"/>
+        <location filename="../mainwindow.cpp" line="2774"/>
+        <location filename="../mainwindow.cpp" line="2792"/>
         <location filename="../mainwindows2.cpp" line="266"/>
         <source>Encrypt</source>
         <translation>Cifrar</translation>
@@ -7424,8 +7467,8 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../mainwindow.cpp" line="570"/>
         <location filename="../mainwindow.cpp" line="573"/>
-        <location filename="../mainwindow.cpp" line="2783"/>
-        <location filename="../mainwindow.cpp" line="2794"/>
+        <location filename="../mainwindow.cpp" line="2782"/>
+        <location filename="../mainwindow.cpp" line="2793"/>
         <location filename="../mainwindows2.cpp" line="273"/>
         <source>Decrypt</source>
         <translation>Descifrar</translation>
@@ -7604,6 +7647,7 @@ Do you want to delete the file and continue?</source>
         <translation>Crear clave privada PQC</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="460"/>
         <location filename="../mainwindows2.cpp" line="203"/>
         <source>Destroy Object</source>
         <translation>Eliminar destino</translation>
@@ -7694,11 +7738,8 @@ Do you want to delete the file and continue?</source>
         <translation>Se cambió la visualización de las barras de herramientas. ¿Desea reiniciar para aplicar el cambio?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="807"/>
-        <location filename="../mainwindow.cpp" line="810"/>
-        <location filename="../mainwindows2.cpp" line="399"/>
         <source>About CryptokiMan</source>
-        <translation>Acerca de CryptokiMan</translation>
+        <translation type="vanished">Acerca de CryptokiMan</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="392"/>
@@ -7706,9 +7747,8 @@ Do you want to delete the file and continue?</source>
         <translation>Configuración</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="774"/>
         <source>Settings CryptokiMan</source>
-        <translation>Configuración de CryptokiMan</translation>
+        <translation type="vanished">Configuración de CryptokiMan</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="14"/>
@@ -7742,13 +7782,13 @@ Do you want to delete the file and continue?</source>
         <translation>Editar destino</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2768"/>
+        <location filename="../mainwindow.cpp" line="2767"/>
         <source>View Certificate</source>
         <translation>Ver certificado</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2782"/>
-        <location filename="../mainwindow.cpp" line="2791"/>
+        <location filename="../mainwindow.cpp" line="2781"/>
+        <location filename="../mainwindow.cpp" line="2790"/>
         <source>Sign</source>
         <translation>Firma</translation>
     </message>
@@ -7766,6 +7806,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../mainwindow.cpp" line="220"/>
         <source>Open cryptoki library</source>
         <translation>Abrir biblioteca Cryptoki</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="264"/>
+        <source>Quit CryptokiStudio</source>
+        <translation>Salir de CryptokiStudio</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="279"/>
@@ -7893,11 +7938,6 @@ Do you want to delete the file and continue?</source>
         <translation>PKCS11 C_CreateKey</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="460"/>
-        <source>Destroy Object</source>
-        <translation>Eliminar destino</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.cpp" line="463"/>
         <source>PKCS11 C_DestroyObject</source>
         <translation>PKCS11 C_DestroyObject</translation>
@@ -7928,6 +7968,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../mainwindow.cpp" line="532"/>
         <source>PKCS11 C_GenerateRandom</source>
         <translation>PKCS11 C_GenerateRandom</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="578"/>
+        <source>HSM Manager</source>
+        <translation>Administrador de HSM</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="624"/>
@@ -7985,7 +8030,7 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Registro</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3374"/>
+        <location filename="../mainwindow.cpp" line="3373"/>
         <source>Mechanism</source>
         <translation>Algoritmo</translation>
     </message>
@@ -8015,9 +8060,8 @@ Do you want to delete the file and continue?</source>
         <translation>Manual</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="789"/>
         <source>CryptokiMan manual</source>
-        <translation>Manual de CryptokiMan</translation>
+        <translation type="vanished">Manual de CryptokiMan</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1875"/>
@@ -8041,99 +8085,99 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Error al obtener el certificado</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2761"/>
+        <location filename="../mainwindow.cpp" line="2760"/>
         <source>View Object</source>
         <translation>Ver objeto</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2763"/>
+        <location filename="../mainwindow.cpp" line="2762"/>
         <source>Edit AttributeList</source>
         <translation>Editar lista de atributos</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2770"/>
+        <location filename="../mainwindow.cpp" line="2769"/>
         <source>Export Certificate</source>
         <translation>Exportar certificado</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2777"/>
+        <location filename="../mainwindow.cpp" line="2776"/>
         <source>Export PublicKey</source>
         <translation>Exportar clave pública</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2778"/>
+        <location filename="../mainwindow.cpp" line="2777"/>
         <source>View PublicKey</source>
         <translation>Ver clave pública</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2785"/>
+        <location filename="../mainwindow.cpp" line="2784"/>
         <source>Export PrivateKey</source>
         <translation>Exportar clave privada</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2786"/>
+        <location filename="../mainwindow.cpp" line="2785"/>
         <source>View PrivateKey</source>
         <translation>Ver clave privada</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3374"/>
+        <location filename="../mainwindow.cpp" line="3373"/>
         <source>MinSize</source>
         <translation>Tamaño mínimo</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3374"/>
+        <location filename="../mainwindow.cpp" line="3373"/>
         <source>MaxSize</source>
         <translation>Tamaño máximo</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3374"/>
+        <location filename="../mainwindow.cpp" line="3373"/>
         <source>Flags</source>
         <translation>Indicadores</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3523"/>
+        <location filename="../mainwindow.cpp" line="3522"/>
         <source>Class</source>
         <translation>Clase</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3523"/>
+        <location filename="../mainwindow.cpp" line="3522"/>
         <source>Object Size</source>
         <translation>Tamaño del objeto</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3523"/>
-        <location filename="../mainwindow.cpp" line="4907"/>
-        <location filename="../mainwindow.cpp" line="4988"/>
-        <location filename="../mainwindow.cpp" line="5055"/>
-        <location filename="../mainwindow.cpp" line="5122"/>
-        <location filename="../mainwindow.cpp" line="5189"/>
+        <location filename="../mainwindow.cpp" line="3522"/>
+        <location filename="../mainwindow.cpp" line="4906"/>
+        <location filename="../mainwindow.cpp" line="4987"/>
+        <location filename="../mainwindow.cpp" line="5054"/>
+        <location filename="../mainwindow.cpp" line="5121"/>
+        <location filename="../mainwindow.cpp" line="5188"/>
         <source>Handle</source>
         <translation>Identificador</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3778"/>
-        <location filename="../mainwindow.cpp" line="3879"/>
-        <location filename="../mainwindow.cpp" line="3981"/>
-        <location filename="../mainwindow.cpp" line="4079"/>
-        <location filename="../mainwindow.cpp" line="4163"/>
-        <location filename="../mainwindow.cpp" line="4907"/>
-        <location filename="../mainwindow.cpp" line="4988"/>
-        <location filename="../mainwindow.cpp" line="5055"/>
-        <location filename="../mainwindow.cpp" line="5122"/>
-        <location filename="../mainwindow.cpp" line="5189"/>
+        <location filename="../mainwindow.cpp" line="3777"/>
+        <location filename="../mainwindow.cpp" line="3878"/>
+        <location filename="../mainwindow.cpp" line="3980"/>
+        <location filename="../mainwindow.cpp" line="4078"/>
+        <location filename="../mainwindow.cpp" line="4162"/>
+        <location filename="../mainwindow.cpp" line="4906"/>
+        <location filename="../mainwindow.cpp" line="4987"/>
+        <location filename="../mainwindow.cpp" line="5054"/>
+        <location filename="../mainwindow.cpp" line="5121"/>
+        <location filename="../mainwindow.cpp" line="5188"/>
         <source>Label</source>
         <translation>Etiqueta</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3374"/>
-        <location filename="../mainwindow.cpp" line="3778"/>
-        <location filename="../mainwindow.cpp" line="3879"/>
-        <location filename="../mainwindow.cpp" line="3981"/>
-        <location filename="../mainwindow.cpp" line="4079"/>
-        <location filename="../mainwindow.cpp" line="4907"/>
-        <location filename="../mainwindow.cpp" line="4988"/>
-        <location filename="../mainwindow.cpp" line="5055"/>
-        <location filename="../mainwindow.cpp" line="5122"/>
+        <location filename="../mainwindow.cpp" line="3373"/>
+        <location filename="../mainwindow.cpp" line="3777"/>
+        <location filename="../mainwindow.cpp" line="3878"/>
+        <location filename="../mainwindow.cpp" line="3980"/>
+        <location filename="../mainwindow.cpp" line="4078"/>
+        <location filename="../mainwindow.cpp" line="4906"/>
+        <location filename="../mainwindow.cpp" line="4987"/>
+        <location filename="../mainwindow.cpp" line="5054"/>
+        <location filename="../mainwindow.cpp" line="5121"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
@@ -8143,37 +8187,37 @@ Do you want to delete the file and continue?</source>
         <translation>Error al obtener el certificado</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2415"/>
+        <location filename="../mainwindow.cpp" line="2414"/>
         <source>Start logging</source>
         <translation>Se inicia el registro</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2422"/>
+        <location filename="../mainwindow.cpp" line="2421"/>
         <source>Stop logging</source>
         <translation>Se detiene el registro</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3778"/>
-        <location filename="../mainwindow.cpp" line="4907"/>
+        <location filename="../mainwindow.cpp" line="3777"/>
+        <location filename="../mainwindow.cpp" line="4906"/>
         <source>Subject</source>
         <translation>Sujeto</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3778"/>
-        <location filename="../mainwindow.cpp" line="3879"/>
-        <location filename="../mainwindow.cpp" line="3981"/>
-        <location filename="../mainwindow.cpp" line="4079"/>
-        <location filename="../mainwindow.cpp" line="4163"/>
+        <location filename="../mainwindow.cpp" line="3777"/>
+        <location filename="../mainwindow.cpp" line="3878"/>
+        <location filename="../mainwindow.cpp" line="3980"/>
+        <location filename="../mainwindow.cpp" line="4078"/>
+        <location filename="../mainwindow.cpp" line="4162"/>
         <source>Object</source>
         <translation>Destino</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3879"/>
-        <location filename="../mainwindow.cpp" line="3981"/>
-        <location filename="../mainwindow.cpp" line="4079"/>
-        <location filename="../mainwindow.cpp" line="4988"/>
-        <location filename="../mainwindow.cpp" line="5055"/>
-        <location filename="../mainwindow.cpp" line="5122"/>
+        <location filename="../mainwindow.cpp" line="3878"/>
+        <location filename="../mainwindow.cpp" line="3980"/>
+        <location filename="../mainwindow.cpp" line="4078"/>
+        <location filename="../mainwindow.cpp" line="4987"/>
+        <location filename="../mainwindow.cpp" line="5054"/>
+        <location filename="../mainwindow.cpp" line="5121"/>
         <source>KeyType</source>
         <translation>Tipo de clave</translation>
     </message>
@@ -8287,24 +8331,24 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">La licencia ha cambiado. ¿Desea reiniciar para aplicarla?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4163"/>
-        <location filename="../mainwindow.cpp" line="5189"/>
+        <location filename="../mainwindow.cpp" line="4162"/>
+        <location filename="../mainwindow.cpp" line="5188"/>
         <source>Application</source>
         <translation>Aplicación</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4163"/>
-        <location filename="../mainwindow.cpp" line="5189"/>
+        <location filename="../mainwindow.cpp" line="4162"/>
+        <location filename="../mainwindow.cpp" line="5188"/>
         <source>ObjectID</source>
         <translation>ID de objeto</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="484"/>
-        <location filename="../mainwindow.cpp" line="2769"/>
-        <location filename="../mainwindow.cpp" line="2776"/>
-        <location filename="../mainwindow.cpp" line="2784"/>
-        <location filename="../mainwindow.cpp" line="2795"/>
-        <location filename="../mainwindow.cpp" line="2799"/>
+        <location filename="../mainwindow.cpp" line="2768"/>
+        <location filename="../mainwindow.cpp" line="2775"/>
+        <location filename="../mainwindow.cpp" line="2783"/>
+        <location filename="../mainwindow.cpp" line="2794"/>
+        <location filename="../mainwindow.cpp" line="2798"/>
         <location filename="../mainwindows2.cpp" line="224"/>
         <source>Copy Object</source>
         <translation>Copiar objeto</translation>
@@ -8482,8 +8526,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../make_csr_dlg.cpp" line="460"/>
-        <source>Insert DN</source>
+        <source>Enter DN</source>
         <translation>Introduzca el DN</translation>
+    </message>
+    <message>
+        <source>Insert DN</source>
+        <translation type="vanished">Introduzca el DN</translation>
     </message>
     <message>
         <location filename="../make_csr_dlg.cpp" line="468"/>
@@ -8887,8 +8935,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../new_passwd_dlg.cpp" line="50"/>
+        <source>Passwords do not match</source>
+        <translation>Las contraseñas no coinciden</translation>
+    </message>
+    <message>
         <source>Password and Confirm are different</source>
-        <translation>La contraseña y la confirmación no coinciden</translation>
+        <translation type="vanished">La contraseña y la confirmación no coinciden</translation>
     </message>
 </context>
 <context>
@@ -9842,9 +9894,13 @@ Do you want to delete the file and continue?</source>
 <context>
     <name>SecretInfoDlg</name>
     <message>
-        <location filename="../secret_info_dlg.ui" line="14"/>
         <source>Secret Key Information window</source>
-        <translation>Ventana de información de clave secreta</translation>
+        <translation type="vanished">Ventana de información de clave secreta</translation>
+    </message>
+    <message>
+        <location filename="../secret_info_dlg.ui" line="14"/>
+        <source>Secret Key Information</source>
+        <translation>Información de la clave secreta</translation>
     </message>
     <message>
         <location filename="../secret_info_dlg.ui" line="22"/>
@@ -9951,8 +10007,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../set_pin_dlg.cpp" line="77"/>
+        <source>PINs do not match</source>
+        <translation>Los PIN no coinciden</translation>
+    </message>
+    <message>
         <source>New PIN and PIN confirm values are different</source>
-        <translation>El PIN nuevo y la confirmación no coinciden</translation>
+        <translation type="vanished">El PIN nuevo y la confirmación no coinciden</translation>
     </message>
     <message>
         <location filename="../set_pin_dlg.cpp" line="107"/>
@@ -9993,6 +10053,11 @@ Do you want to delete the file and continue?</source>
         <translation>Recuento</translation>
     </message>
     <message>
+        <location filename="../settings_dlg.ui" line="140"/>
+        <source>Restart required</source>
+        <translation>Es necesario reiniciar</translation>
+    </message>
+    <message>
         <location filename="../settings_dlg.ui" line="162"/>
         <source>Display object valid values</source>
         <translation>Mostrar valores de objeto válidos</translation>
@@ -10003,9 +10068,8 @@ Do you want to delete the file and continue?</source>
         <translation>Avanzado</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="194"/>
         <source>Language (need restart )</source>
-        <translation>Idioma (requiere reinicio)</translation>
+        <translation type="vanished">Idioma (requiere reinicio)</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="211"/>
@@ -10058,6 +10122,11 @@ Do you want to delete the file and continue?</source>
         <translation>Configuración</translation>
     </message>
     <message>
+        <location filename="../settings_dlg.ui" line="194"/>
+        <source>Language (requires restart )</source>
+        <translation>Idioma (requiere reinicio)</translation>
+    </message>
+    <message>
         <location filename="../settings_dlg.ui" line="285"/>
         <source>Log Level</source>
         <translation>Nivel de registro</translation>
@@ -10083,9 +10152,8 @@ Do you want to delete the file and continue?</source>
         <translation>Familia de fuente</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="140"/>
         <source>Need to restart</source>
-        <translation>Requiere reinicio</translation>
+        <translation type="vanished">Requiere reinicio</translation>
     </message>
 </context>
 <context>
@@ -10419,8 +10487,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../thread_work_dlg.ui" line="35"/>
+        <source>Creating DH Parameters ...</source>
+        <translation>Creando parámetros DH ...</translation>
+    </message>
+    <message>
         <source>DH Parameter creating ...</source>
-        <translation>Generando parámetros DH ...</translation>
+        <translation type="vanished">Generando parámetros DH ...</translation>
     </message>
 </context>
 <context>
