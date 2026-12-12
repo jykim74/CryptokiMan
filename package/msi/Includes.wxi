@@ -1,25 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Include Id="CryptokiManInclude">
-  <?define CurrentCryptokiManVersion="2.3.6" ?>
+<Include Id="CryptokiStudioInclude">
+  <?define CurrentCryptokiStudioVersion="1.0.0" ?>
 
-  <!-- CryptokiMan Product Guid  -->
-  <?define ProductGuid="6f50bcd5-094a-4b31-81a6-b8a0f66faf18" ?> <!-- Version 2.3.6 -->
-  <!-- ?define ProductGuid="ed830b8e-62e7-4b0f-a424-92ae8f24ab29" ? --> <!-- Version 2.3.4 -->
-  <!-- ?define ProductGuid="9ea0aa82-0cf3-467d-9a7f-8113bd6ce724" ? --> <!-- Version 2.3.2 -->
-  <!-- ?define ProductGuid="6edd53b2-ba22-4b20-a2fb-373f5211eb39" ? --> <!-- Version 2.3.0 -->
-  <!-- ?define ProductGuid="f43c0298-d830-4d2d-88a3-434f86e45526" ? --> <!-- Version 2.2.8 -->
-  <!-- ?define ProductGuid="b7b47c6d-cc9c-43b2-b6d1-d33b4fb62bb3" ? --> <!-- Version 2.2.6 -->
-  <!-- ?define ProductGuid="e504de05-53c2-4886-95c1-83ed4e64fb90" ? --> <!-- Version 2.2.4 -->
-  <!-- ?define ProductGuid="6c46a96c-d83a-43d0-a715-e1b931e2ef6d" ? --> <!-- Version 2.2.2 -->
-  <!-- ?define ProductGuid="ac42f11a-89cf-4d92-800f-f024bee67169" ? --> <!-- Version 2.2.0 -->
-  <!-- ?define ProductGuid="4fd12b54-4639-4cb0-b0c4-940f7ee72d61" ? --> <!-- Version 2.1.8 -->
-  <!-- ?define ProductGuid="645e7eec-5a25-4729-ae8c-da1b15ae5f40" ? --> <!-- Version 2.1.6 -->
-  <!-- ?define ProductGuid="a3b239a2-cce2-4bf3-9251-53f2a49bd218" ? --> <!-- Version 2.1.4 -->
-  <!-- ?define ProductGuid="a39a4d5d-5b36-4edb-9b7b-d9851a1f1aba" ? --> <!-- Version 2.1.2 -->
-  <!-- ?define ProductGuid="7fedd8d7-255f-435f-8a60-0ad16ac8fa54" ? --> <!-- Version 2.1.0 -->
+  <!-- CryptokiStudio Product Guid  -->
+  <?define ProductGuid="A9028173-8FEF-4016-B39B-C9C605FAA80A" ?> <!-- Version 1.0.0 -->
 
-  <?define CurrentUpdateGuid="20be5b82-b469-4cef-93ba-1dbcb8570f71" ?>
-  <?define GuidOfCustomComponent="20be5b82-b469-4cef-93ba-1dbcb8570f72" ?>
-  <?define GuidOfAutoStartComponent="20be5b82-b469-4cef-93ba-1dbcb8570f73" ?>
-  <?define GuidOfStartMenuShortCutComponent="20be5b82-b469-4cef-93ba-1dbcb8570f74" ?>
+  <?define CurrentUpdateGuid="453FC6AE-5A81-403D-9DB1-E6B5529CA42B" ?>
+  <?define GuidOfCustomComponent="453FC6AE-5A81-403D-9DB1-E6B5529CA42B" ?>
+  <?define GuidOfAutoStartComponent="453FC6AE-5A81-403D-9DB1-E6B5529CA42B" ?>
+  <?define GuidOfStartMenuShortCutComponent="453FC6AE-5A81-403D-9DB1-E6B5529CA42B" ?>
 </Include>
