@@ -188,7 +188,7 @@ void ManTreeModel::makeTree()
 
         ret = mechMgr->loadMechList();
         if( ret == CKR_OK )
-            manApplet->log( "loading mechanism list execution successful" );
+            manApplet->log( "Mechanism list loaded successfully" );
     }
 }
 

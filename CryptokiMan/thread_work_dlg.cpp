@@ -94,7 +94,7 @@ void ThreadWorkDlg::onProgress(int step) {
 }
 
 void ThreadWorkDlg::onFinished( const QString strP ) {
-    qDebug("Background work finished!");
+    qDebug("Background task finished!");
     str_p_ = strP;
     close();
 }

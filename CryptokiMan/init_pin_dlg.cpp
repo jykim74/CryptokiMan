@@ -74,7 +74,7 @@ void InitPinDlg::accept()
 
     if( strPin != strPinConf )
     {
-        manApplet->warningBox( tr( "PIN and PIN confirm values are different" ), this );
+        manApplet->warningBox( tr( "PINs do not match" ), this );
         mPinConfText->setFocus();
 
         return;

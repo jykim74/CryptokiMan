@@ -36,7 +36,7 @@ int main(int argc, char *argv[])
     QCommandLineParser parser;
     parser.setApplicationDescription( QCoreApplication::applicationName() );
     parser.addHelpOption();
-    parser.addPositionalArgument( "file", "the file to open" );
+    parser.addPositionalArgument( "file", "The file to open" );
     parser.process(app);
 
     I18NHelper::getInstance()->init();

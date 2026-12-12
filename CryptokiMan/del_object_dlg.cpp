@@ -97,7 +97,7 @@ void DelObjectDlg::deleteObj()
 
     long hObject = mObjectText->text().toLong();
 
-    bool bVal = manApplet->yesOrNoBox( tr( "Are you sure to delete %1 object?").arg( hObject ), this, false );
+    bool bVal = manApplet->yesOrNoBox( tr( "Are you sure you want to delete object %1?").arg( hObject ), this, false );
     if( bVal == false ) return;
 
     rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hObject );
@@ -154,7 +154,7 @@ void DelObjectDlg::deleteAllObj()
 
     QString strType = mObjectTypeCombo->currentText();
 
-    bool bVal = manApplet->yesOrNoBox( tr( "Are you sure to delete %1 objects all?").arg( strType ), this, false );
+    bool bVal = manApplet->yesOrNoBox( tr( "Are you sure you want to delete all %1 objects?").arg( strType ), this, false );
     if( bVal == false ) return;
 
     if( strType == kObjectTypeList[0] )
@@ -209,7 +209,7 @@ void DelObjectDlg::deleteAllObj()
         rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), sObjects[i] );
         if( rv != CKR_OK )
         {
-            manApplet->elog( QString( "DestoryObject execution failure [%1]").arg( sObjects[i] ));
+            manApplet->elog( QString( "DestroyObject execution failure [%1]").arg( sObjects[i] ));
             break;
         }
         else

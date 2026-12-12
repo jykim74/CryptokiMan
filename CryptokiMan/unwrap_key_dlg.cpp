@@ -264,7 +264,7 @@ void UnwrapKeyDlg::accept()
 
     if( strInput.length() < 1 )
     {
-        QMessageBox::warning( this, "UnwrapKey", tr("Enter wraped key value") );
+        QMessageBox::warning( this, "UnwrapKey", tr("Enter wrapped key value") );
         mInputText->setFocus();
         return;
     }

@@ -5850,7 +5850,7 @@ int CAVPDlg::blockCipherJsonWork( const QString strAlg, const QJsonObject jObjec
 
                     if( strKwCipher == "inverse" )
                     {
-                        manApplet->elog( QString( "KwCiper(%1) does not support" ).arg( strKwCipher ));
+                        manApplet->elog( QString( "KwCipher(%1) is not supported" ).arg( strKwCipher ));
                         ret = -1;
                         goto end;
                     }

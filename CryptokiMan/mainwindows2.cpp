@@ -200,7 +200,7 @@ void MainWindow::createViewActions()
     connect( objectCreateKeyAct, &QAction::triggered, this, &MainWindow::viewObjectCreateKey );
     objectMenu->addAction( objectCreateKeyAct );
 
-    QAction *objectDelObjectAct = new QAction( tr("Destory Object"), this );
+    QAction *objectDelObjectAct = new QAction( tr("Destroy Object"), this );
     bVal = isView( ACT_OBJECT_DEL_OBJECT );
     objectDelObjectAct->setCheckable(true);
     objectDelObjectAct->setChecked(bVal);
@@ -1237,7 +1237,7 @@ void MainWindow::viewSetDefault()
     manApplet->settingsMgr()->clearViewValue(VIEW_TOOL);
     manApplet->settingsMgr()->clearViewValue(VIEW_HELP);
 
-    bVal = manApplet->yesOrNoBox(tr("You have changed toolbar settings. Restart to apply it?"), this, false);
+    bVal = manApplet->yesOrNoBox(tr("Toolbar settings have changed. Restart now to apply them?"), this, false);
     if( bVal == false ) return;
 
     manApplet->restartApp();

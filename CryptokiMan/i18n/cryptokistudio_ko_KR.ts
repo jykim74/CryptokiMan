@@ -1761,7 +1761,7 @@ Copyright (C) 2019 ~ 2020 JongYeob Kim
     </message>
     <message>
         <location filename="../create_data_dlg.cpp" line="240"/>
-        <source>Success to create data</source>
+        <source>Data created successfully</source>
         <translation>데이타 생성 성공</translation>
     </message>
     <message>
@@ -3783,7 +3783,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../decrypt_dlg.cpp" line="1149"/>
-        <source>The target file[%1] is already exist.
+        <source>The target file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>대상 파일(%1)이 이미 존재합니다. 삭제 후 계속 하시겠습니까?</translation>
     </message>
@@ -3836,7 +3836,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../del_object_dlg.ui" line="14"/>
-        <source>Destory object</source>
+        <source>Destroy object</source>
         <translation>대상 삭제</translation>
     </message>
     <message>
@@ -3900,7 +3900,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../del_object_dlg.cpp" line="100"/>
-        <source>Are you sure to delete %1 object?</source>
+        <source>Are you sure you want to delete object %1?</source>
         <translation>오브젝트(%1)를 정말 삭제 하겠습니까?</translation>
     </message>
     <message>
@@ -3925,7 +3925,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../del_object_dlg.cpp" line="157"/>
-        <source>Are you sure to delete %1 objects all?</source>
+        <source>Are you sure you want to delete all %1 objects?</source>
         <translation>[%1] 객체 모두를 지우시겠습니까?</translation>
     </message>
 </context>
@@ -4858,7 +4858,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="250"/>
-        <source>Theres is no object</source>
+        <source>There is no object</source>
         <translation>객체가 없습니다</translation>
     </message>
     <message>
@@ -4872,7 +4872,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="787"/>
-        <source>Success to get attribute values</source>
+        <source>Attribute values retrieved successfully</source>
         <translation>속성값 가져오기 성공</translation>
     </message>
     <message>
@@ -5215,7 +5215,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="864"/>
-        <source>Destination file[%1] is already exist.
+        <source>The destination file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>대상 파일(%1)이 이미 존재합니다. 삭제 후 계속 하시겠습니까?</translation>
     </message>
@@ -5269,7 +5269,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="1117"/>
-        <source>The target file[%1] is already exist.
+        <source>The target file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>대상 파일(%1)이 이미 존재합니다. 삭제 후 계속 하시겠습니까?</translation>
     </message>
@@ -5420,27 +5420,27 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="500"/>
-        <source>Public Key export successfully</source>
+        <source>Public key exported successfully</source>
         <translation>공개키 내보내기 성공하였습니다.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="534"/>
-        <source>Private Key export successfully</source>
+        <source>Private key exported successfully</source>
         <translation>개인키 내보내기 성공하였습니다.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="571"/>
-        <source>Certificate export successfully</source>
+        <source>Certificate exported successfully</source>
         <translation>인증서 내보내기 성공하였습니다.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="599"/>
-        <source>CRL export successfully</source>
+        <source>CRL exported successfully</source>
         <translation>CRL 내보내기 성공하였습니다.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="627"/>
-        <source>CSR export successfully</source>
+        <source>CSR exported successfully</source>
         <translation>CSR 내보내기 성공하였습니다.</translation>
     </message>
     <message>
@@ -5459,7 +5459,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="665"/>
-        <source>PFX export successfully</source>
+        <source>PFX exported successfully</source>
         <translation>PFX 내보내기 성공하였습니다.</translation>
     </message>
     <message>
@@ -5468,17 +5468,17 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="710"/>
-        <source>Encrypted privateKey export successfully</source>
+        <source>Encrypted private key exported successfully</source>
         <translation>암호화 개인키 내보내기 성공하였습니다.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="746"/>
-        <source>PKCS8 Info export successfully</source>
+        <source>PKCS8 Info exported successfully</source>
         <translation>PKCS8 개인키 정보 내보내기 성공하였습니다.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="776"/>
-        <source>DH Parameter export successfully</source>
+        <source>DH Parameter exported successfully</source>
         <translation>DH 파라미터 내보내기 성공하였습니다.</translation>
     </message>
 </context>
@@ -5674,7 +5674,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../find_object_dlg.ui" line="681"/>
-        <source>Find Objets</source>
+        <source>Find Objects</source>
         <translation>객체 찾기</translation>
     </message>
     <message>
@@ -6156,7 +6156,7 @@ Do you want to delete the file and continue?</source>
         <translation>SPKI 사용</translation>
     </message>
     <message>
-        <source>failure to set SKI_SPKI(rv:%1)</source>
+        <source>failed to set SKI_SPKI(rv:%1)</source>
         <translation type="vanished">SKI SPKI 설정 실패 (rv: %1)</translation>
     </message>
     <message>
@@ -6196,7 +6196,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../gen_key_pair_dlg.cpp" line="891"/>
-        <source>failure to set SKI_SPKI [%1]</source>
+        <source>failed to set SKI_SPKI [%1]</source>
         <translation>SKI SPKI 설정 실패 [%1]</translation>
     </message>
     <message>
@@ -6477,7 +6477,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="925"/>
-        <source>Are you sure to delete the ceritificate?</source>
+        <source>Are you sure you want to delete the certificate?</source>
         <translation>인증서를 정말로 지우겠습니까?</translation>
     </message>
     <message>
@@ -6510,7 +6510,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1108"/>
-        <source>Are you sure to delete the public key</source>
+        <source>Are you sure you want to delete the public key?</source>
         <translation>공개키를 정말로 지우겠습니까?</translation>
     </message>
     <message>
@@ -6525,7 +6525,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1280"/>
-        <source>Are you sure to delete the private key</source>
+        <source>Are you sure you want to delete the private key?</source>
         <translation>개인키를 정말로 지우겠습니까?</translation>
     </message>
     <message>
@@ -6545,7 +6545,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1450"/>
-        <source>Are you sure to delete the secret key</source>
+        <source>Are you sure you want to delete the secret key?</source>
         <translation>비밀키를 정말로 지우겠습니까?</translation>
     </message>
     <message>
@@ -6747,7 +6747,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../import_cert_dlg.cpp" line="346"/>
-        <source>CreationObject execution successful</source>
+        <source>CreateObject execution successful</source>
         <translation>CreateObject 실행 성공</translation>
     </message>
 </context>
@@ -7795,7 +7795,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="556"/>
-        <source>Please enter a email</source>
+        <source>Please enter an email</source>
         <translation>이메일을 입력하세요</translation>
     </message>
     <message>
@@ -7856,7 +7856,7 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="625"/>
         <location filename="../lcn_info_dlg.cpp" line="739"/>
-        <source>You have changed license. Restart to apply it?</source>
+        <source>The license has changed. Restart now to apply it?</source>
         <translation>라이선스가 변경 되었습니다.적용을 위해 다시 시작 하시겠습니까?</translation>
     </message>
     <message>
@@ -8092,7 +8092,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../login_dlg.cpp" line="106"/>
-        <source>Login succeed</source>
+        <source>Login succeeded</source>
         <translation>로그인 성공</translation>
     </message>
     <message>
@@ -8515,7 +8515,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="944"/>
-        <source>Are you sure to unload cryptokilibrary</source>
+        <source>Are you sure you want to unload the Cryptoki library?</source>
         <translation>정말로 Cryptoki 라이브러리를 내기겠습니까?</translation>
     </message>
     <message>
@@ -8880,7 +8880,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="203"/>
-        <source>Destory Object</source>
+        <source>Destroy Object</source>
         <translation>대상 삭제</translation>
     </message>
     <message>
@@ -8981,7 +8981,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="1240"/>
-        <source>You have changed toolbar settings. Restart to apply it?</source>
+        <source>Toolbar settings have changed. Restart now to apply them?</source>
         <translation>툴바 보기가 변경 되었습니다.적용을 위해 다시 시작 하시겠습니까?</translation>
     </message>
     <message>
@@ -9020,7 +9020,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="892"/>
-        <source>Cryptoki library has already loaded</source>
+        <source>The Cryptoki library is already loaded</source>
         <translation>Cryptoki 라이브러리가 이미 불러왔습니다</translation>
     </message>
     <message>
@@ -9178,12 +9178,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="420"/>
-        <source>Creating an DSA public key</source>
+        <source>Creating a DSA public key</source>
         <translation>DSA 공개키 만들기</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="428"/>
-        <source>Creating an DSA private key</source>
+        <source>Creating a DSA private key</source>
         <translation>DSA 개인키 만들기</translation>
     </message>
     <message>
@@ -9291,7 +9291,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="720"/>
-        <source>Cryptography Algorithm Valication Program</source>
+        <source>Cryptography Algorithm Validation Program</source>
         <translation>Cryptography Algorithm Valication Program</translation>
     </message>
     <message>
@@ -9314,7 +9314,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="992"/>
-        <source>Are you sure to finalize?</source>
+        <source>Are you sure you want to finalize?</source>
         <translation>정말로 끝내겠습니까?</translation>
     </message>
     <message>
@@ -9379,7 +9379,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2770"/>
-        <source>Export Certficate</source>
+        <source>Export Certificate</source>
         <translation>인증서 내보내기</translation>
     </message>
     <message>
@@ -9424,7 +9424,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="3523"/>
-        <source>Objet Size</source>
+        <source>Object Size</source>
         <translation>객체 크기</translation>
     </message>
     <message>
@@ -9466,7 +9466,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2109"/>
-        <source>failed to get certficate</source>
+        <source>failed to get certificate</source>
         <translation>인증서 가져오기 실패</translation>
     </message>
     <message>
@@ -9638,7 +9638,7 @@ Do you want to delete the file and continue?</source>
         <translation>라이선스 정보</translation>
     </message>
     <message>
-        <source>You have changed license. Restart to apply it?</source>
+        <source>The license has changed. Restart now to apply it?</source>
         <translation type="vanished">라이선스가 변경 되었습니다.적용을 위해 다시 시작 하시겠습니까?</translation>
     </message>
     <message>
@@ -9650,7 +9650,7 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../mainwindow.cpp" line="4163"/>
         <location filename="../mainwindow.cpp" line="5189"/>
-        <source>ObejctID</source>
+        <source>ObjectID</source>
         <translation>객체 ID</translation>
     </message>
     <message>
@@ -10572,7 +10572,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../open_session_dlg.ui" line="229"/>
-        <source>WatiForSlotEvent</source>
+        <source>WaitForSlotEvent</source>
         <translation>WaitForSlotEvent</translation>
     </message>
     <message>
@@ -11658,7 +11658,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="99"/>
-        <source>You have changed language. Restart to apply it?</source>
+        <source>The language has changed. Restart now to apply it?</source>
         <translation>언어가 바꼈습니다. 다시 시작 하겠습니까?</translation>
     </message>
     <message>
@@ -11668,7 +11668,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="139"/>
-        <source>Restored to default settings. Restart to apply it?</source>
+        <source>Default settings have been restored. Restart now to apply them?</source>
         <translation>초기 설정 복원 되었습니다. 적용을 위해서 다시 시작 하겠습니까?</translation>
     </message>
     <message>
@@ -12445,7 +12445,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.cpp" line="267"/>
-        <source>Enter wraped key value</source>
+        <source>Enter wrapped key value</source>
         <translation>암호화된 키 값을 입력하세요</translation>
     </message>
     <message>

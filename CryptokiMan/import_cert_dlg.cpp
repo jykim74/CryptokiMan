@@ -343,7 +343,7 @@ void ImportCertDlg::accept()
         return;
     }
 
-    manApplet->messageBox(tr("CreationObject execution successful"), this );
+    manApplet->messageBox(tr("CreateObject execution successful"), this );
     manApplet->showTypeList( slot_index_, HM_ITEM_TYPE_CERTIFICATE );
 
     QDialog::accept();

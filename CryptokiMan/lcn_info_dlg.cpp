@@ -114,12 +114,12 @@ void LCNInfoDlg::initialize()
             mUpdateBtn->hide();
         }
 
-        mMessageLabel->setText( tr("This CryptokiStudio is licensed version") );
+        mMessageLabel->setText( tr("This is a licensed version of CryptokiStudio") );
         mStopMessageCheck->hide();
     }
     else
     {
-        QString strMsg = tr( "This CryptokiStudio is unlicensed version" );
+        QString strMsg = tr( "This is an unlicensed version of CryptokiStudio" );
         QString strAppend;
 
         if( sLicenseInfo.nVersion > 0 )
@@ -553,7 +553,7 @@ void LCNInfoDlg::clickGet()
 
         if( strEmail.length() < 1 )
         {
-            manApplet->warningBox( tr("Please enter a email"), this );
+            manApplet->warningBox( tr("Please enter an email"), this );
             mEmailText->setFocus();
             return;
         }
@@ -622,7 +622,7 @@ end :
     {
         manApplet->settingsMgr()->setRunTime(0);
 
-        if( manApplet->yesOrNoBox(tr("You have changed license. Restart to apply it?"), this, true))
+        if( manApplet->yesOrNoBox(tr("The license has changed. Restart now to apply it?"), this, true))
             manApplet->restartApp();
 
         QDialog::accept();
@@ -736,7 +736,7 @@ end :
 
     if( ret == 0 )
     {
-        if( manApplet->yesOrNoBox(tr("You have changed license. Restart to apply it?"), this, true))
+        if( manApplet->yesOrNoBox(tr("The license has changed. Restart now to apply it?"), this, true))
             manApplet->restartApp();
 
         QDialog::accept();

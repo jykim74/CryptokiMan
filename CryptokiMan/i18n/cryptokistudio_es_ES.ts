@@ -1540,7 +1540,7 @@
     </message>
     <message>
         <location filename="../create_data_dlg.cpp" line="240"/>
-        <source>Success to create data</source>
+        <source>Data created successfully</source>
         <translation>Datos creados correctamente</translation>
     </message>
     <message>
@@ -3313,7 +3313,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../decrypt_dlg.cpp" line="1149"/>
-        <source>The target file[%1] is already exist.
+        <source>The target file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>El archivo de destino (%1) ya existe. ¿Desea eliminarlo y continuar?</translation>
     </message>
@@ -3346,7 +3346,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../del_object_dlg.ui" line="14"/>
-        <source>Destory object</source>
+        <source>Destroy object</source>
         <translation>Eliminar destino</translation>
     </message>
     <message>
@@ -3394,7 +3394,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../del_object_dlg.cpp" line="100"/>
-        <source>Are you sure to delete %1 object?</source>
+        <source>Are you sure you want to delete object %1?</source>
         <translation>¿Realmente desea eliminar el objeto (%1)?</translation>
     </message>
     <message>
@@ -3419,7 +3419,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../del_object_dlg.cpp" line="157"/>
-        <source>Are you sure to delete %1 objects all?</source>
+        <source>Are you sure you want to delete all %1 objects?</source>
         <translation>¿Desea eliminar todos los objetos [%1]?</translation>
     </message>
 </context>
@@ -4200,7 +4200,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="250"/>
-        <source>Theres is no object</source>
+        <source>There is no object</source>
         <translation>No hay objeto</translation>
     </message>
     <message>
@@ -4214,7 +4214,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="787"/>
-        <source>Success to get attribute values</source>
+        <source>Attribute values retrieved successfully</source>
         <translation>Valor del atributo obtenido correctamente</translation>
     </message>
     <message>
@@ -4508,7 +4508,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="864"/>
-        <source>Destination file[%1] is already exist.
+        <source>The destination file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>El archivo de destino (%1) ya existe. ¿Desea eliminarlo y continuar?</translation>
     </message>
@@ -4554,7 +4554,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="1117"/>
-        <source>The target file[%1] is already exist.
+        <source>The target file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>El archivo de destino (%1) ya existe. ¿Desea eliminarlo y continuar?</translation>
     </message>
@@ -4697,27 +4697,27 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="500"/>
-        <source>Public Key export successfully</source>
+        <source>Public key exported successfully</source>
         <translation>Clave pública exportada correctamente.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="534"/>
-        <source>Private Key export successfully</source>
+        <source>Private key exported successfully</source>
         <translation>Clave privada exportada correctamente.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="571"/>
-        <source>Certificate export successfully</source>
+        <source>Certificate exported successfully</source>
         <translation>Certificado exportado correctamente.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="599"/>
-        <source>CRL export successfully</source>
+        <source>CRL exported successfully</source>
         <translation>CRL exportada correctamente.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="627"/>
-        <source>CSR export successfully</source>
+        <source>CSR exported successfully</source>
         <translation>CSR exportada correctamente.</translation>
     </message>
     <message>
@@ -4736,7 +4736,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="665"/>
-        <source>PFX export successfully</source>
+        <source>PFX exported successfully</source>
         <translation>PFX exportado correctamente.</translation>
     </message>
     <message>
@@ -4745,17 +4745,17 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="710"/>
-        <source>Encrypted privateKey export successfully</source>
+        <source>Encrypted private key exported successfully</source>
         <translation>Clave privada cifrada exportada correctamente.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="746"/>
-        <source>PKCS8 Info export successfully</source>
+        <source>PKCS8 Info exported successfully</source>
         <translation>Información PKCS8 de la clave privada exportada correctamente.</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="776"/>
-        <source>DH Parameter export successfully</source>
+        <source>DH Parameter exported successfully</source>
         <translation>Parámetros DH exportados correctamente.</translation>
     </message>
 </context>
@@ -4927,7 +4927,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../find_object_dlg.ui" line="681"/>
-        <source>Find Objets</source>
+        <source>Find Objects</source>
         <translation>Buscar objetos</translation>
     </message>
     <message>
@@ -5381,7 +5381,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../gen_key_pair_dlg.cpp" line="891"/>
-        <source>failure to set SKI_SPKI [%1]</source>
+        <source>failed to set SKI_SPKI [%1]</source>
         <translation>Error al establecer SKI SPKI [%1]</translation>
     </message>
     <message>
@@ -5646,7 +5646,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="925"/>
-        <source>Are you sure to delete the ceritificate?</source>
+        <source>Are you sure you want to delete the certificate?</source>
         <translation>¿Realmente desea eliminar el certificado?</translation>
     </message>
     <message>
@@ -5675,7 +5675,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1108"/>
-        <source>Are you sure to delete the public key</source>
+        <source>Are you sure you want to delete the public key?</source>
         <translation>¿Realmente desea eliminar la clave pública?</translation>
     </message>
     <message>
@@ -5690,7 +5690,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1280"/>
-        <source>Are you sure to delete the private key</source>
+        <source>Are you sure you want to delete the private key?</source>
         <translation>¿Realmente desea eliminar la clave privada?</translation>
     </message>
     <message>
@@ -5710,7 +5710,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1450"/>
-        <source>Are you sure to delete the secret key</source>
+        <source>Are you sure you want to delete the secret key?</source>
         <translation>¿Realmente desea eliminar la clave secreta?</translation>
     </message>
     <message>
@@ -5876,7 +5876,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../import_cert_dlg.cpp" line="346"/>
-        <source>CreationObject execution successful</source>
+        <source>CreateObject execution successful</source>
         <translation>CreateObject ejecutado correctamente</translation>
     </message>
 </context>
@@ -6752,7 +6752,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="556"/>
-        <source>Please enter a email</source>
+        <source>Please enter an email</source>
         <translation>Introduzca el correo electrónico</translation>
     </message>
     <message>
@@ -6809,7 +6809,7 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="625"/>
         <location filename="../lcn_info_dlg.cpp" line="739"/>
-        <source>You have changed license. Restart to apply it?</source>
+        <source>The license has changed. Restart now to apply it?</source>
         <translation>La licencia ha cambiado. ¿Desea reiniciar para aplicarla?</translation>
     </message>
     <message>
@@ -6961,7 +6961,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../login_dlg.cpp" line="106"/>
-        <source>Login succeed</source>
+        <source>Login succeeded</source>
         <translation>Inicio de sesión correcto</translation>
     </message>
     <message>
@@ -7284,7 +7284,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="944"/>
-        <source>Are you sure to unload cryptokilibrary</source>
+        <source>Are you sure you want to unload the Cryptoki library?</source>
         <translation>¿Realmente desea descargar la biblioteca Cryptoki?</translation>
     </message>
     <message>
@@ -7605,7 +7605,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="203"/>
-        <source>Destory Object</source>
+        <source>Destroy Object</source>
         <translation>Eliminar destino</translation>
     </message>
     <message>
@@ -7690,7 +7690,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="1240"/>
-        <source>You have changed toolbar settings. Restart to apply it?</source>
+        <source>Toolbar settings have changed. Restart now to apply them?</source>
         <translation>Se cambió la visualización de las barras de herramientas. ¿Desea reiniciar para aplicar el cambio?</translation>
     </message>
     <message>
@@ -7717,7 +7717,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="892"/>
-        <source>Cryptoki library has already loaded</source>
+        <source>The Cryptoki library is already loaded</source>
         <translation>La biblioteca Cryptoki ya está cargada</translation>
     </message>
     <message>
@@ -7859,12 +7859,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="420"/>
-        <source>Creating an DSA public key</source>
+        <source>Creating a DSA public key</source>
         <translation>Crear clave pública DSA</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="428"/>
-        <source>Creating an DSA private key</source>
+        <source>Creating a DSA private key</source>
         <translation>Crear clave privada DSA</translation>
     </message>
     <message>
@@ -7972,7 +7972,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="720"/>
-        <source>Cryptography Algorithm Valication Program</source>
+        <source>Cryptography Algorithm Validation Program</source>
         <translation>Cryptography Algorithm Valication Program</translation>
     </message>
     <message>
@@ -7991,7 +7991,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="992"/>
-        <source>Are you sure to finalize?</source>
+        <source>Are you sure you want to finalize?</source>
         <translation>¿Realmente desea salir?</translation>
     </message>
     <message>
@@ -8052,7 +8052,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2770"/>
-        <source>Export Certficate</source>
+        <source>Export Certificate</source>
         <translation>Exportar certificado</translation>
     </message>
     <message>
@@ -8097,7 +8097,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="3523"/>
-        <source>Objet Size</source>
+        <source>Object Size</source>
         <translation>Tamaño del objeto</translation>
     </message>
     <message>
@@ -8139,7 +8139,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2109"/>
-        <source>failed to get certficate</source>
+        <source>failed to get certificate</source>
         <translation>Error al obtener el certificado</translation>
     </message>
     <message>
@@ -8283,7 +8283,7 @@ Do you want to delete the file and continue?</source>
         <translation>Información de licencia</translation>
     </message>
     <message>
-        <source>You have changed license. Restart to apply it?</source>
+        <source>The license has changed. Restart now to apply it?</source>
         <translation type="vanished">La licencia ha cambiado. ¿Desea reiniciar para aplicarla?</translation>
     </message>
     <message>
@@ -8295,7 +8295,7 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../mainwindow.cpp" line="4163"/>
         <location filename="../mainwindow.cpp" line="5189"/>
-        <source>ObejctID</source>
+        <source>ObjectID</source>
         <translation>ID de objeto</translation>
     </message>
     <message>
@@ -9145,7 +9145,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../open_session_dlg.ui" line="229"/>
-        <source>WatiForSlotEvent</source>
+        <source>WaitForSlotEvent</source>
         <translation>WaitForSlotEvent</translation>
     </message>
     <message>
@@ -10039,7 +10039,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="99"/>
-        <source>You have changed language. Restart to apply it?</source>
+        <source>The language has changed. Restart now to apply it?</source>
         <translation>Se cambió el idioma. ¿Desea reiniciar?</translation>
     </message>
     <message>
@@ -10049,7 +10049,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="139"/>
-        <source>Restored to default settings. Restart to apply it?</source>
+        <source>Default settings have been restored. Restart now to apply them?</source>
         <translation>Se restauró la configuración inicial. ¿Desea reiniciar para aplicarla?</translation>
     </message>
     <message>
@@ -10694,7 +10694,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.cpp" line="267"/>
-        <source>Enter wraped key value</source>
+        <source>Enter wrapped key value</source>
         <translation>Introduzca el valor de clave cifrado</translation>
     </message>
     <message>

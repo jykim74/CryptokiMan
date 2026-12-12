@@ -922,7 +922,7 @@ void HsmManDlg::clickCertDelete()
     long hObj = listData.at(1).toLong();
     QString strID = listData.at(2);
 
-    bool bVal = manApplet->yesOrCancelBox( tr( "Are you sure to delete the ceritificate?" ), this, false );
+    bool bVal = manApplet->yesOrCancelBox( tr( "Are you sure you want to delete the certificate?" ), this, false );
     if( bVal == false ) return;
 
     int rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hObj );
@@ -1105,7 +1105,7 @@ void HsmManDlg::clickPublicDelete()
     long hObj = listData.at(1).toLong();
     QString strID = listData.at(2);
 
-    bool bVal = manApplet->yesOrCancelBox( tr( "Are you sure to delete the public key" ), this, false );
+    bool bVal = manApplet->yesOrCancelBox( tr( "Are you sure you want to delete the public key?" ), this, false );
     if( bVal == false ) return;
 
     int rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hObj );
@@ -1277,7 +1277,7 @@ void HsmManDlg::clickPrivateDelete()
     long hObj = listData.at(1).toLong();
     QString strID = listData.at(2);
 
-    bool bVal = manApplet->yesOrCancelBox( tr( "Are you sure to delete the private key" ), this, false );
+    bool bVal = manApplet->yesOrCancelBox( tr( "Are you sure you want to delete the private key?" ), this, false );
     if( bVal == false ) return;
 
     int rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hObj );
@@ -1447,7 +1447,7 @@ void HsmManDlg::clickSecretDelete()
     long hObj = listData.at(1).toLong();
     QString strID = listData.at(2);
 
-    bool bVal = manApplet->yesOrCancelBox( tr( "Are you sure to delete the secret key" ), this, false );
+    bool bVal = manApplet->yesOrCancelBox( tr( "Are you sure you want to delete the secret key?" ), this, false );
     if( bVal == false ) return;
 
     int rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hObj );

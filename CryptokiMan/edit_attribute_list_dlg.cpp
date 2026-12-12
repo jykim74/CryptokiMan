@@ -247,7 +247,7 @@ void EditAttributeListDlg::clickObjectView()
     long hObject = mObjectText->text().toLong();
     if( hObject <= 0 )
     {
-        manApplet->warningBox( tr("Theres is no object" ), this );
+        manApplet->warningBox( tr("There is no object" ), this );
         return;
     }
 
@@ -784,7 +784,7 @@ void EditAttributeListDlg::clickGetAttribute()
         return;
     }
 
-    manApplet->messageBox( tr("Success to get attribute values"), this );
+    manApplet->messageBox( tr("Attribute values retrieved successfully"), this );
 
     for( int i = 0; i < uCount; i++ )
     {

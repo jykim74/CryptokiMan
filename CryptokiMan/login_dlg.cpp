@@ -103,7 +103,7 @@ void LoginDlg::clickLogin()
     {
         slot_info_.setLogin(true);
         slot_infos.replace( slot_index_, slot_info_ );
-        manApplet->messageLog( tr( "Login succeed" ), this );
+        manApplet->messageLog( tr( "Login succeeded" ), this );
 
         QDialog::accept();
     }

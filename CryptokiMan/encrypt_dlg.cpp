@@ -861,7 +861,7 @@ void EncryptDlg::runFileEncrypt()
 
     if( QFile::exists( strDstFile ) )
     {
-        QString strMsg = tr( "Destination file[%1] is already exist.\nDo you want to delete the file and continue?" ).arg( strDstFile );
+        QString strMsg = tr( "The destination file [%1] already exists.\nDo you want to delete the file and continue?" ).arg( strDstFile );
         bool bVal = manApplet->yesOrNoBox( strMsg, this, false );
 
         if( bVal == true )
@@ -1114,7 +1114,7 @@ void EncryptDlg::startTask()
 
     if( QFile::exists( strDstFile ) )
     {
-        QString strMsg = tr( "The target file[%1] is already exist.\nDo you want to delete the file and continue?" ).arg( strDstFile );
+        QString strMsg = tr( "The target file [%1] already exists.\nDo you want to delete the file and continue?" ).arg( strDstFile );
         bool bVal = manApplet->yesOrNoBox( strMsg, this, false );
 
         if( bVal == true )

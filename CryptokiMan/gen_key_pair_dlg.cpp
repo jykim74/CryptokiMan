@@ -888,7 +888,7 @@ void GenKeyPairDlg::accept()
             rv = setSKI_SPKI( hSession, keyType, uPriHandle, uPubHandle );
             if( rv != CKR_OK )
             {
-                manApplet->warningBox( tr( "failure to set SKI_SPKI [%1]").arg(JS_PKCS11_GetErrorMsg( rv )), this );
+                manApplet->warningBox( tr( "failed to set SKI_SPKI [%1]").arg(JS_PKCS11_GetErrorMsg( rv )), this );
                 return;
             }
         }

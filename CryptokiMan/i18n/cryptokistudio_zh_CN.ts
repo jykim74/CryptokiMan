@@ -1540,7 +1540,7 @@
     </message>
     <message>
         <location filename="../create_data_dlg.cpp" line="240"/>
-        <source>Success to create data</source>
+        <source>Data created successfully</source>
         <translation>创建数据成功</translation>
     </message>
     <message>
@@ -3313,7 +3313,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../decrypt_dlg.cpp" line="1149"/>
-        <source>The target file[%1] is already exist.
+        <source>The target file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>目标文件(%1)已存在。是否删除后继续?</translation>
     </message>
@@ -3346,7 +3346,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../del_object_dlg.ui" line="14"/>
-        <source>Destory object</source>
+        <source>Destroy object</source>
         <translation>删除目标</translation>
     </message>
     <message>
@@ -3394,7 +3394,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../del_object_dlg.cpp" line="100"/>
-        <source>Are you sure to delete %1 object?</source>
+        <source>Are you sure you want to delete object %1?</source>
         <translation>确定要删除对象(%1)吗?</translation>
     </message>
     <message>
@@ -3419,7 +3419,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../del_object_dlg.cpp" line="157"/>
-        <source>Are you sure to delete %1 objects all?</source>
+        <source>Are you sure you want to delete all %1 objects?</source>
         <translation>是否删除所有 [%1] 对象?</translation>
     </message>
 </context>
@@ -4200,7 +4200,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="250"/>
-        <source>Theres is no object</source>
+        <source>There is no object</source>
         <translation>没有对象</translation>
     </message>
     <message>
@@ -4214,7 +4214,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="787"/>
-        <source>Success to get attribute values</source>
+        <source>Attribute values retrieved successfully</source>
         <translation>获取属性值成功</translation>
     </message>
     <message>
@@ -4508,7 +4508,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="864"/>
-        <source>Destination file[%1] is already exist.
+        <source>The destination file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>目标文件(%1)已存在。是否删除后继续?</translation>
     </message>
@@ -4554,7 +4554,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="1117"/>
-        <source>The target file[%1] is already exist.
+        <source>The target file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>目标文件(%1)已存在。是否删除后继续?</translation>
     </message>
@@ -4697,27 +4697,27 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="500"/>
-        <source>Public Key export successfully</source>
+        <source>Public key exported successfully</source>
         <translation>公钥导出成功。</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="534"/>
-        <source>Private Key export successfully</source>
+        <source>Private key exported successfully</source>
         <translation>私钥导出成功。</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="571"/>
-        <source>Certificate export successfully</source>
+        <source>Certificate exported successfully</source>
         <translation>证书导出成功。</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="599"/>
-        <source>CRL export successfully</source>
+        <source>CRL exported successfully</source>
         <translation>CRL 导出成功。</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="627"/>
-        <source>CSR export successfully</source>
+        <source>CSR exported successfully</source>
         <translation>CSR 导出成功。</translation>
     </message>
     <message>
@@ -4736,7 +4736,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="665"/>
-        <source>PFX export successfully</source>
+        <source>PFX exported successfully</source>
         <translation>PFX 导出成功。</translation>
     </message>
     <message>
@@ -4745,17 +4745,17 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="710"/>
-        <source>Encrypted privateKey export successfully</source>
+        <source>Encrypted private key exported successfully</source>
         <translation>加密私钥导出成功。</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="746"/>
-        <source>PKCS8 Info export successfully</source>
+        <source>PKCS8 Info exported successfully</source>
         <translation>PKCS8 私钥信息导出成功。</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="776"/>
-        <source>DH Parameter export successfully</source>
+        <source>DH Parameter exported successfully</source>
         <translation>DH 参数导出成功。</translation>
     </message>
 </context>
@@ -4927,7 +4927,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../find_object_dlg.ui" line="681"/>
-        <source>Find Objets</source>
+        <source>Find Objects</source>
         <translation>查找对象</translation>
     </message>
     <message>
@@ -5381,7 +5381,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../gen_key_pair_dlg.cpp" line="891"/>
-        <source>failure to set SKI_SPKI [%1]</source>
+        <source>failed to set SKI_SPKI [%1]</source>
         <translation>设置 SKI SPKI 失败 [%1]</translation>
     </message>
     <message>
@@ -5646,7 +5646,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="925"/>
-        <source>Are you sure to delete the ceritificate?</source>
+        <source>Are you sure you want to delete the certificate?</source>
         <translation>确定要删除证书吗?</translation>
     </message>
     <message>
@@ -5675,7 +5675,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1108"/>
-        <source>Are you sure to delete the public key</source>
+        <source>Are you sure you want to delete the public key?</source>
         <translation>确定要删除公钥吗?</translation>
     </message>
     <message>
@@ -5690,7 +5690,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1280"/>
-        <source>Are you sure to delete the private key</source>
+        <source>Are you sure you want to delete the private key?</source>
         <translation>确定要删除私钥吗?</translation>
     </message>
     <message>
@@ -5710,7 +5710,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1450"/>
-        <source>Are you sure to delete the secret key</source>
+        <source>Are you sure you want to delete the secret key?</source>
         <translation>确定要删除秘密密钥吗?</translation>
     </message>
     <message>
@@ -5876,7 +5876,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../import_cert_dlg.cpp" line="346"/>
-        <source>CreationObject execution successful</source>
+        <source>CreateObject execution successful</source>
         <translation>CreateObject 执行成功</translation>
     </message>
 </context>
@@ -6752,7 +6752,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="556"/>
-        <source>Please enter a email</source>
+        <source>Please enter an email</source>
         <translation>请输入电子邮件</translation>
     </message>
     <message>
@@ -6809,7 +6809,7 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="625"/>
         <location filename="../lcn_info_dlg.cpp" line="739"/>
-        <source>You have changed license. Restart to apply it?</source>
+        <source>The license has changed. Restart now to apply it?</source>
         <translation>许可证已更改。是否重新启动以应用?</translation>
     </message>
     <message>
@@ -6961,7 +6961,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../login_dlg.cpp" line="106"/>
-        <source>Login succeed</source>
+        <source>Login succeeded</source>
         <translation>登录成功</translation>
     </message>
     <message>
@@ -7284,7 +7284,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="944"/>
-        <source>Are you sure to unload cryptokilibrary</source>
+        <source>Are you sure you want to unload the Cryptoki library?</source>
         <translation>确定要卸载 Cryptoki 库吗?</translation>
     </message>
     <message>
@@ -7605,7 +7605,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="203"/>
-        <source>Destory Object</source>
+        <source>Destroy Object</source>
         <translation>删除目标</translation>
     </message>
     <message>
@@ -7690,7 +7690,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="1240"/>
-        <source>You have changed toolbar settings. Restart to apply it?</source>
+        <source>Toolbar settings have changed. Restart now to apply them?</source>
         <translation>工具栏显示已更改。是否重新启动以应用?</translation>
     </message>
     <message>
@@ -7717,7 +7717,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="892"/>
-        <source>Cryptoki library has already loaded</source>
+        <source>The Cryptoki library is already loaded</source>
         <translation>Cryptoki 库已加载</translation>
     </message>
     <message>
@@ -7859,12 +7859,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="420"/>
-        <source>Creating an DSA public key</source>
+        <source>Creating a DSA public key</source>
         <translation>创建 DSA 公钥</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="428"/>
-        <source>Creating an DSA private key</source>
+        <source>Creating a DSA private key</source>
         <translation>创建 DSA 私钥</translation>
     </message>
     <message>
@@ -7972,7 +7972,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="720"/>
-        <source>Cryptography Algorithm Valication Program</source>
+        <source>Cryptography Algorithm Validation Program</source>
         <translation>Cryptography Algorithm Valication Program</translation>
     </message>
     <message>
@@ -7991,7 +7991,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="992"/>
-        <source>Are you sure to finalize?</source>
+        <source>Are you sure you want to finalize?</source>
         <translation>确定要退出吗?</translation>
     </message>
     <message>
@@ -8052,7 +8052,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2770"/>
-        <source>Export Certficate</source>
+        <source>Export Certificate</source>
         <translation>导出证书</translation>
     </message>
     <message>
@@ -8097,7 +8097,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="3523"/>
-        <source>Objet Size</source>
+        <source>Object Size</source>
         <translation>对象大小</translation>
     </message>
     <message>
@@ -8139,7 +8139,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2109"/>
-        <source>failed to get certficate</source>
+        <source>failed to get certificate</source>
         <translation>获取证书失败</translation>
     </message>
     <message>
@@ -8283,7 +8283,7 @@ Do you want to delete the file and continue?</source>
         <translation>许可证信息</translation>
     </message>
     <message>
-        <source>You have changed license. Restart to apply it?</source>
+        <source>The license has changed. Restart now to apply it?</source>
         <translation type="vanished">许可证已更改。是否重新启动以应用?</translation>
     </message>
     <message>
@@ -8295,7 +8295,7 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../mainwindow.cpp" line="4163"/>
         <location filename="../mainwindow.cpp" line="5189"/>
-        <source>ObejctID</source>
+        <source>ObjectID</source>
         <translation>对象 ID</translation>
     </message>
     <message>
@@ -9145,7 +9145,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../open_session_dlg.ui" line="229"/>
-        <source>WatiForSlotEvent</source>
+        <source>WaitForSlotEvent</source>
         <translation>WaitForSlotEvent</translation>
     </message>
     <message>
@@ -10039,7 +10039,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="99"/>
-        <source>You have changed language. Restart to apply it?</source>
+        <source>The language has changed. Restart now to apply it?</source>
         <translation>语言已更改。是否重新启动?</translation>
     </message>
     <message>
@@ -10049,7 +10049,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="139"/>
-        <source>Restored to default settings. Restart to apply it?</source>
+        <source>Default settings have been restored. Restart now to apply them?</source>
         <translation>已恢复初始设置。是否重新启动以应用?</translation>
     </message>
     <message>
@@ -10694,7 +10694,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.cpp" line="267"/>
-        <source>Enter wraped key value</source>
+        <source>Enter wrapped key value</source>
         <translation>请输入加密的密钥值</translation>
     </message>
     <message>

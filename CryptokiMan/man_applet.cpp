@@ -109,7 +109,7 @@ void ManApplet::start()
     }
     else
     {
-        info( "The CryptokiStudio is not licensed" );
+        info( "CryptokiStudio is not licensed" );
         time_t tLastTime = manApplet->settings_mgr_->getStopMessage();
         if( tLastTime > 0 )
         {

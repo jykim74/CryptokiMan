@@ -417,7 +417,7 @@ void MainWindow::createObjectActions()
     if( isView( ACT_OBJECT_CREATE_ED_PRI_KEY ) ) object_tool_->addAction( create_ec_pri_key_act_ );
 
     const QIcon dp1Icon = QIcon::fromTheme("DSA-Public", QIcon(":/images/dsa_pu.png"));
-    create_dsa_pub_key_act_ = new QAction( dp1Icon, tr("Creating an DSA public key"), this);
+    create_dsa_pub_key_act_ = new QAction( dp1Icon, tr("Creating a DSA public key"), this);
     create_dsa_pub_key_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::ALT | Qt::Key_R));
     connect( create_dsa_pub_key_act_, &QAction::triggered, this, &MainWindow::createDSAPublicKey);
     create_dsa_pub_key_act_->setStatusTip(tr("PKCS11 Create DSA Public key"));
@@ -425,7 +425,7 @@ void MainWindow::createObjectActions()
     if( isView( ACT_OBJECT_CREATE_DSA_PUB_KEY ) ) object_tool_->addAction( create_dsa_pub_key_act_ );
 
     const QIcon dp2Icon = QIcon::fromTheme("DSA-Private", QIcon(":/images/dsa_pr.png"));
-    create_dsa_pri_key_act_ = new QAction( dp2Icon, tr("Creating an DSA private key"), this);
+    create_dsa_pri_key_act_ = new QAction( dp2Icon, tr("Creating a DSA private key"), this);
     create_dsa_pri_key_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::ALT | Qt::Key_I));
     connect( create_dsa_pri_key_act_, &QAction::triggered, this, &MainWindow::createDSAPrivateKey);
     create_dsa_pri_key_act_->setStatusTip(tr("PKCS11 Create DSA Private key"));
@@ -575,7 +575,7 @@ void MainWindow::createCryptActions()
     if( isView( ACT_CRYPT_DEC ) ) crypt_tool_->addAction( dec_act_ );
 
     const QIcon hsmIcon = QIcon::fromTheme("HSMMan", QIcon(":/images/hsm_man.png"));
-    hsm_man_act_ = new QAction( hsmIcon, tr("HSM Manage"), this);
+    hsm_man_act_ = new QAction( hsmIcon, tr("HSM Manager"), this);
     hsm_man_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_H));
     connect( hsm_man_act_, &QAction::triggered, this, &MainWindow::hsmMan);
     hsm_man_act_->setStatusTip(tr("HSM Management"));
@@ -717,7 +717,7 @@ void MainWindow::createToolActions()
     cavp_act_ = new QAction( cavpIcon, tr( "CAVP" ), this );
     cavp_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::SHIFT | Qt::Key_C));
     connect( cavp_act_, &QAction::triggered, this, &MainWindow::CAVP );
-    cavp_act_->setStatusTip( tr( "Cryptography Algorithm Valication Program" ) );
+    cavp_act_->setStatusTip( tr( "Cryptography Algorithm Validation Program" ) );
     toolsMenu->addAction( cavp_act_ );
     if( isView( ACT_TOOL_CAVP )) tool_tool_->addAction( cavp_act_ );
 
@@ -771,7 +771,7 @@ void MainWindow::createHelpActions()
     const QIcon settingIcon = QIcon::fromTheme("setting", QIcon(":/images/setting.png"));
     setting_act_ = new QAction( settingIcon, tr("&Settings"), this);
     connect( setting_act_, &QAction::triggered, this, &MainWindow::settings);
-    setting_act_->setStatusTip(tr("Settings CryptokiStudio"));
+    setting_act_->setStatusTip(tr("CryptokiStudio Settings"));
     helpMenu->addAction( setting_act_ );
     if( isView( ACT_HELP_SETTING ) ) help_tool_->addAction( setting_act_ );
 
@@ -889,7 +889,7 @@ void MainWindow::open()
 {
     if( manApplet->cryptokiAPI()->getCTX() != NULL )
     {
-        manApplet->warningBox( tr("Cryptoki library has already loaded"), this );
+        manApplet->warningBox( tr("The Cryptoki library is already loaded"), this );
         return;
     }
 
@@ -941,7 +941,7 @@ void MainWindow::unload()
         return;
     }
 
-    bool bVal = manApplet->yesOrNoBox( tr( "Are you sure to unload cryptokilibrary" ), this );
+    bool bVal = manApplet->yesOrNoBox( tr( "Are you sure you want to unload the Cryptoki library?" ), this );
     if( bVal == false ) return;
 
     manApplet->cryptokiAPI()->Finalize( NULL );
@@ -989,7 +989,7 @@ void MainWindow::P11Finalize()
         return;
     }
 
-    bool bVal = manApplet->yesOrCancelBox( tr( "Are you sure to finalize?" ), this, true );
+    bool bVal = manApplet->yesOrCancelBox( tr( "Are you sure you want to finalize?" ), this, true );
     if( bVal == false ) return;
 
     ret = manApplet->cryptokiAPI()->Finalize(NULL);
@@ -2106,7 +2106,7 @@ void MainWindow::exportCert()
     ret = manApplet->cryptokiAPI()->GetAttributeValue2( hSession, hObj, CKA_VALUE, &binVal );
     if( ret != CKR_OK )
     {
-        manApplet->warningBox( tr( "failed to get certficate" ), this );
+        manApplet->warningBox( tr( "failed to get certificate" ), this );
         return;
     }
 
@@ -2409,13 +2409,13 @@ void MainWindow::logToggle()
     if( log_halt_ == true )
     {
         log_halt_ = false;
-        log( "Log is enable" );
+        log( "Logging is enabled" );
         halt_log_act_->setIcon( QIcon( ":/images/log_en.png" ));
         manApplet->messageBox( tr("Start logging"), this );
     }
     else
     {
-        dlog( "Log is halt" );
+        dlog( "Logging is halted" );
         log_halt_ = true;
         halt_log_act_->setIcon( QIcon( ":/images/log_halt.png" ));
         manApplet->messageBox( tr("Stop logging"), this );
@@ -2766,7 +2766,7 @@ void MainWindow::showRightMenu(QPoint point )
     case HM_ITEM_TYPE_CERTIFICATE:
         viewCertAct = menu.addAction( tr("View Certificate" ), this, &MainWindow::viewCert );
         copyObjectAct = menu.addAction( tr( "Copy Object" ), this, &MainWindow::copyTableObject );
-        exportCertAct = menu.addAction( tr( "Export Certficate" ), this, &MainWindow::exportCert );
+        exportCertAct = menu.addAction( tr( "Export Certificate" ), this, &MainWindow::exportCert );
         break;
 
     case HM_ITEM_TYPE_PUBLICKEY:
@@ -3519,7 +3519,7 @@ void MainWindow::showObjectsInfoList(int index)
 
     removeAllRightTable();
 
-    QStringList headerList = { tr("Class"), tr("Objet Size"), tr("Handle") };
+    QStringList headerList = { tr("Class"), tr("Object Size"), tr("Handle") };
 
     right_table_->clear();
     right_table_->horizontalHeader()->setStretchLastSection(true);
@@ -4159,7 +4159,7 @@ void MainWindow::showDataInfoList( int index, long hObject )
     bool bVal = manApplet->settingsMgr()->displayValid();
 
     removeAllRightTable();
-    QStringList headerList = { tr("Label"), tr("Object"), tr( "ObejctID" ), tr( "Application") };
+    QStringList headerList = { tr("Label"), tr("Object"), tr( "ObjectID" ), tr( "Application") };
 
     right_table_->clear();
     right_table_->horizontalHeader()->setStretchLastSection(true);
@@ -5185,7 +5185,7 @@ void MainWindow::dataInfoList( long hSession, int nMaxCnt, CK_ATTRIBUTE *pAttrLi
     setRightType( HM_ITEM_TYPE_DATA );
 
     removeAllRightTable();
-    QStringList headerList = { tr("Label"), tr("Handle"), tr( "ObejctID" ), tr( "Application") };
+    QStringList headerList = { tr("Label"), tr("Handle"), tr( "ObjectID" ), tr( "Application") };
 
     right_table_->clear();
     right_table_->horizontalHeader()->setStretchLastSection(true);

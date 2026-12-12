@@ -678,7 +678,7 @@
      <item row="0" column="1">
       <widget class="QPushButton" name="mFindObjectsBtn">
        <property name="text">
-        <string>Find Objets</string>
+        <string>Find Objects</string>
        </property>
       </widget>
      </item>

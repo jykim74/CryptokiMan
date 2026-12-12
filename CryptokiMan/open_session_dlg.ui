@@ -226,7 +226,7 @@
      <item row="0" column="0">
       <widget class="QPushButton" name="mWaitForSlotEventBtn">
        <property name="text">
-        <string>WatiForSlotEvent</string>
+        <string>WaitForSlotEvent</string>
        </property>
       </widget>
      </item>

@@ -237,7 +237,7 @@ void CreateDataDlg::accept()
 
 //    manApplet->showTypeList( slot_index_, HM_ITEM_TYPE_DATA );
     manApplet->clickTreeMenu( slot_index_, HM_ITEM_TYPE_DATA );
-    manApplet->messageBox( tr("Success to create data"), this );
+    manApplet->messageBox( tr("Data created successfully"), this );
 
     QDialog::accept();
 }

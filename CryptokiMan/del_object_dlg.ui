@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>Destory object</string>
+   <string>Destroy object</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>

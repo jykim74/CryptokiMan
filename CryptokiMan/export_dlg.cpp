@@ -497,7 +497,7 @@ int ExportDlg::exportPublic()
 
     if( ret > 0 )
     {
-        manApplet->messageBox( tr( "Public Key export successfully" ), this );
+        manApplet->messageBox( tr( "Public key exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -531,7 +531,7 @@ int ExportDlg::exportPrivate()
 
     if( ret > 0 )
     {
-        manApplet->messageBox( tr( "Private Key export successfully" ), this );
+        manApplet->messageBox( tr( "Private key exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -568,7 +568,7 @@ int ExportDlg::exportCert()
 
     if( ret > 0 )
     {
-        manApplet->messageBox( tr( "Certificate export successfully" ), this );
+        manApplet->messageBox( tr( "Certificate exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -596,7 +596,7 @@ int ExportDlg::exportCRL()
 
     if( ret > 0 )
     {
-        manApplet->messageBox( tr( "CRL export successfully" ), this );
+        manApplet->messageBox( tr( "CRL exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -624,7 +624,7 @@ int ExportDlg::exportCSR()
 
     if( ret > 0 )
     {
-        manApplet->messageBox( tr( "CSR export successfully" ), this );
+        manApplet->messageBox( tr( "CSR exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -662,7 +662,7 @@ int ExportDlg::exportPFX()
     ret = JS_BIN_fileWrite( &binPFX, strFilename.toLocal8Bit().toStdString().c_str() );
     if( ret > 0 )
     {
-        manApplet->messageBox( tr( "PFX export successfully" ), this );
+        manApplet->messageBox( tr( "PFX exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -707,7 +707,7 @@ int ExportDlg::exportP8Enc()
 
     if( ret > 0 )
     {
-        manApplet->messageBox( tr( "Encrypted privateKey export successfully" ), this );
+        manApplet->messageBox( tr( "Encrypted private key exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -743,7 +743,7 @@ int ExportDlg::exportP8Info()
 
     if( ret > 0 )
     {
-        manApplet->messageBox( tr( "PKCS8 Info export successfully" ), this );
+        manApplet->messageBox( tr( "PKCS8 Info exported successfully" ), this );
         ret = JSR_OK;
     }
 
@@ -773,7 +773,7 @@ int ExportDlg::exportDHParam()
 
     if( ret > 0 )
     {
-        manApplet->messageBox( tr( "DH Parameter export successfully" ), this );
+        manApplet->messageBox( tr( "DH Parameter exported successfully" ), this );
         ret = JSR_OK;
     }
 

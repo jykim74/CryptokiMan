@@ -158,7 +158,7 @@ void CSRInfoDlg::initialize()
     mFieldTable->insertRow(i);
     mFieldTable->setRowHeight(i,10);
     mFieldTable->setItem(i, 0, new QTableWidgetItem(tr("Verify")));
-    mFieldTable->setItem(i, 1, new QTableWidgetItem(QString("%1").arg(req_info_.bVerify ? "Verify" : "Not Verify")));
+    mFieldTable->setItem(i, 1, new QTableWidgetItem(QString("%1").arg(req_info_.bVerify ? "Verify" : "Not verified")));
     i++;
 
     if( req_info_.pPublicKey )
