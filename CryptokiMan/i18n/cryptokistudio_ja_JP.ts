@@ -42,14 +42,18 @@
         <translation>%1 について</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="25"/>
+        <location filename="../about_dlg.cpp" line="24"/>
         <source>%1 [Version %2]</source>
         <translation>%1 [バージョン %2]</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="27"/>
+        <location filename="../about_dlg.cpp" line="114"/>
+        <source>Third-party software included in this application:</source>
+        <translation>このアプリケーションに含まれるサードパーティ製ソフトウェア:</translation>
+    </message>
+    <message>
         <source>%1 [Unlicensed Version %2]</source>
-        <translation>%1 [Unlicensed バージョン %2]</translation>
+        <translation type="vanished">%1 [Unlicensed バージョン %2]</translation>
     </message>
     <message>
         <source>This program is a freeware tool created using open source.If you do not use this for commercial purposes, you can use it freely </source>
@@ -84,9 +88,8 @@
         <translation type="vanished">このプログラムは、以下の異なるライセンスを持つソフトウェアとリンクしています。</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="118"/>
         <source>Third party software that may be contained in this application.</source>
-        <translation>このアプリケーションに含まれる可能性のあるサードパーティソフトウェア。</translation>
+        <translation type="vanished">このアプリケーションに含まれる可能性のあるサードパーティソフトウェア。</translation>
     </message>
     <message>
         <source>%1 [Ver %2]</source>
@@ -115,9 +118,8 @@
         <translation>CAVP</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg.ui" line="25"/>
         <source>Cryptography Algorithm Validation Program</source>
-        <translation>Cryptography Algorithm Valication Program</translation>
+        <translation type="vanished">Cryptography Algorithm Valication Program</translation>
     </message>
     <message>
         <source>Login</source>
@@ -250,6 +252,11 @@
     <message>
         <source>Altorithm</source>
         <translation type="vanished">アルゴリズム</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg.ui" line="25"/>
+        <source>Cryptographic Algorithm Validation Program</source>
+        <translation>暗号アルゴリズム検証プログラム(CAVP)</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.ui" line="976"/>
@@ -432,35 +439,71 @@
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="825"/>
-        <source>Enter a tgId</source>
-        <translation>tgIdを入力してください</translation>
+        <source>Enter a tgId value</source>
+        <translation>tgId値を入力してください</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="835"/>
-        <source>Enter a tcId</source>
-        <translation>tcIdを入力してください</translation>
+        <source>Enter a tcId value</source>
+        <translation>tcId値を入力してください</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="925"/>
-        <source>Enter a full length</source>
-        <translation>全体長を入力してください</translation>
+        <source>Enter the full length</source>
+        <translation>全体の長さを入力してください</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="933"/>
-        <source>Enter a content</source>
+        <source>Enter the content</source>
         <translation>内容を入力してください</translation>
     </message>
     <message>
+        <location filename="../cavp_dlg.cpp" line="3993"/>
+        <location filename="../cavp_dlg.cpp" line="4105"/>
+        <location filename="../cavp_dlg.cpp" line="4343"/>
+        <source>Invalid algorithm: %1</source>
+        <translation>無効なアルゴリズム: %1</translation>
+    </message>
+    <message>
         <location filename="../cavp_dlg.cpp" line="4228"/>
+        <source>File %1 saved successfully</source>
+        <translation>ファイル %1 を保存しました</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg.cpp" line="4302"/>
+        <source>Invalid Algorithm: %1</source>
+        <translation>無効なアルゴリズム: %1</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg.cpp" line="4735"/>
+        <source>Invalid mode: %1</source>
+        <translation>無効なモード: %1</translation>
+    </message>
+    <message>
+        <source>Enter a tgId</source>
+        <translation type="vanished">tgIdを入力してください</translation>
+    </message>
+    <message>
+        <source>Enter a tcId</source>
+        <translation type="vanished">tcIdを入力してください</translation>
+    </message>
+    <message>
+        <source>Enter a full length</source>
+        <translation type="vanished">全体長を入力してください</translation>
+    </message>
+    <message>
+        <source>Enter a content</source>
+        <translation type="vanished">内容を入力してください</translation>
+    </message>
+    <message>
         <source>%1 file saved successfully</source>
-        <translation>%1 ファイルの保存に成功しました。</translation>
+        <translation type="vanished">%1 ファイルの保存に成功しました。</translation>
     </message>
     <message>
         <source>%1 file save successfully</source>
         <translation type="vanished">%1 ファイルの保存に成功しました。</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg.cpp" line="4735"/>
         <location filename="../cavp_dlg.cpp" line="5016"/>
         <source>Invalid Mode: %1</source>
         <translation>無効なモード: %1</translation>
@@ -474,19 +517,27 @@
         <translation>無効なテストタイプ: %1</translation>
     </message>
     <message>
+        <source>Select requested file</source>
+        <translation type="vanished">リクエストファイルを選択してください</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg2.cpp" line="116"/>
+        <source>SYM execution failed [%1]</source>
+        <translation>SYM実行失敗 [%1]</translation>
+    </message>
+    <message>
+        <source>CAVP completed[Rsp: %1]</source>
+        <translation type="vanished">CAVPが完了しました[レスポンス: %1]</translation>
+    </message>
+    <message>
         <location filename="../cavp_dlg2.cpp" line="28"/>
         <location filename="../cavp_dlg2.cpp" line="140"/>
         <location filename="../cavp_dlg2.cpp" line="315"/>
         <location filename="../cavp_dlg2.cpp" line="423"/>
         <location filename="../cavp_dlg2.cpp" line="534"/>
         <location filename="../cavp_dlg2.cpp" line="780"/>
-        <source>Select requested file</source>
+        <source>Select a request file</source>
         <translation>リクエストファイルを選択してください</translation>
-    </message>
-    <message>
-        <location filename="../cavp_dlg2.cpp" line="116"/>
-        <source>SYM execution failed [%1]</source>
-        <translation>SYM実行失敗 [%1]</translation>
     </message>
     <message>
         <location filename="../cavp_dlg2.cpp" line="130"/>
@@ -495,8 +546,8 @@
         <location filename="../cavp_dlg2.cpp" line="523"/>
         <location filename="../cavp_dlg2.cpp" line="769"/>
         <location filename="../cavp_dlg2.cpp" line="1015"/>
-        <source>CAVP completed[Rsp: %1]</source>
-        <translation>CAVPが完了しました[レスポンス: %1]</translation>
+        <source>CAVP completed[Response: %1]</source>
+        <translation>CAVP完了[レスポンス: %1]</translation>
     </message>
     <message>
         <location filename="../cavp_dlg2.cpp" line="404"/>
@@ -516,8 +567,17 @@
         <location filename="../cavp_dlg2.cpp" line="705"/>
         <location filename="../cavp_dlg2.cpp" line="724"/>
         <location filename="../cavp_dlg2.cpp" line="744"/>
-        <source>ECC execution fail [%1]</source>
+        <source>ECC execution failed [%1]</source>
         <translation>ECC実行失敗 [%1]</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg2.cpp" line="936"/>
+        <source>Select an RSA private key for DET</source>
+        <translation>DET用のRSA秘密鍵を選択してください</translation>
+    </message>
+    <message>
+        <source>ECC execution fail [%1]</source>
+        <translation type="vanished">ECC実行失敗 [%1]</translation>
     </message>
     <message>
         <location filename="../cavp_dlg2.cpp" line="861"/>
@@ -527,9 +587,8 @@
         <translation>RSA実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg2.cpp" line="936"/>
         <source>Select RSA private key for DET</source>
-        <translation>DET用RSA秘密鍵を選択してください</translation>
+        <translation type="vanished">DET用RSA秘密鍵を選択してください</translation>
     </message>
 </context>
 <context>
@@ -575,8 +634,12 @@
     </message>
     <message>
         <location filename="../csr_info_dlg.ui" line="272"/>
-        <source>View PubKey</source>
+        <source>View Public Key</source>
         <translation>公開鍵表示</translation>
+    </message>
+    <message>
+        <source>View PubKey</source>
+        <translation type="vanished">公開鍵表示</translation>
     </message>
     <message>
         <location filename="../csr_info_dlg.ui" line="251"/>
@@ -769,8 +832,12 @@
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="295"/>
-        <source>View PubKey</source>
+        <source>View Public Key</source>
         <translation>公開鍵表示</translation>
+    </message>
+    <message>
+        <source>View PubKey</source>
+        <translation type="vanished">公開鍵表示</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="302"/>
@@ -1017,7 +1084,7 @@
     <message>
         <location filename="../close_session_dlg.cpp" line="116"/>
         <source>CloseSession(%1) failed [%2]</source>
-        <translation>CloseSessions(%1) 失敗[%2]</translation>
+        <translation>CloseSession(%1) 失敗[%2]</translation>
     </message>
     <message>
         <source>CloseSession(%1) successful</source>
@@ -1122,13 +1189,22 @@
         <translation>オブジェクトがありません</translation>
     </message>
     <message>
+        <location filename="../copy_object_dlg.cpp" line="166"/>
+        <source>The source object handle was not found.</source>
+        <translation>ソースオブジェクトのハンドルが見つかりません。</translation>
+    </message>
+    <message>
+        <location filename="../copy_object_dlg.cpp" line="234"/>
+        <source>CopyObject execution successful [New object handle: %1]</source>
+        <translation>CopyObject実行成功 [新しいオブジェクトハンドル: %1]</translation>
+    </message>
+    <message>
         <source>There is no handler for the source.</source>
         <translation type="vanished">ソースのハンドルがありません</translation>
     </message>
     <message>
-        <location filename="../copy_object_dlg.cpp" line="166"/>
         <source>No handle found for the source.</source>
-        <translation>ソースのハンドルがありません</translation>
+        <translation type="vanished">ソースのハンドルがありません</translation>
     </message>
     <message>
         <location filename="../copy_object_dlg.cpp" line="213"/>
@@ -1136,17 +1212,15 @@
         <translation>CopyObject実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../copy_object_dlg.cpp" line="234"/>
         <source>CopyObject successful [New Object Handle: %1]</source>
-        <translation>CopyObject成功 [新しい対象ハンドル:%1]</translation>
+        <translation type="vanished">CopyObject成功 [新しい対象ハンドル:%1]</translation>
     </message>
 </context>
 <context>
     <name>CreateDSAPriKeyDlg</name>
     <message>
-        <location filename="../create_dsa_pri_key_dlg.ui" line="14"/>
         <source>Create dsa private key</source>
-        <translation>DSA秘密鍵作成</translation>
+        <translation type="vanished">DSA秘密鍵作成</translation>
     </message>
     <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="68"/>
@@ -1177,6 +1251,11 @@
         <translation>ID</translation>
     </message>
     <message>
+        <location filename="../create_dsa_pri_key_dlg.ui" line="14"/>
+        <source>Create DSA private key</source>
+        <translation>DSA秘密鍵作成</translation>
+    </message>
+    <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="22"/>
         <source>Create DSA Private Key</source>
         <translation>DSA秘密鍵作成</translation>
@@ -1187,9 +1266,29 @@
         <translation>秘密鍵</translation>
     </message>
     <message>
+        <location filename="../create_dsa_pri_key_dlg.ui" line="296"/>
+        <source>Generate Key</source>
+        <translation>鍵生成</translation>
+    </message>
+    <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="327"/>
         <source>Key value</source>
         <translation>鍵の値</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pri_key_dlg.ui" line="334"/>
+        <source>Subprime (Q)</source>
+        <translation>Subprime (Q)</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pri_key_dlg.ui" line="400"/>
+        <source>Base (G)</source>
+        <translation>Base (G)</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pri_key_dlg.ui" line="419"/>
+        <source>Prime (P)</source>
+        <translation>Prime (P)</translation>
     </message>
     <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="746"/>
@@ -1210,19 +1309,16 @@
         <translation type="vanished">DSA秘密鍵の作成失敗(%1)</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pri_key_dlg.ui" line="334"/>
         <source>Subprime(Q)</source>
-        <translation>Subprime(Q)</translation>
+        <translation type="vanished">Subprime(Q)</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pri_key_dlg.ui" line="400"/>
         <source>Base(G)</source>
-        <translation>Base(G)</translation>
+        <translation type="vanished">Base(G)</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pri_key_dlg.ui" line="419"/>
         <source>Prime(P)</source>
-        <translation>Prime(P)</translation>
+        <translation type="vanished">Prime(P)</translation>
     </message>
     <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="208"/>
@@ -1245,9 +1341,8 @@
         <translation>鍵の値</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pri_key_dlg.ui" line="296"/>
         <source>Gen Key</source>
-        <translation>鍵生成</translation>
+        <translation type="vanished">鍵生成</translation>
     </message>
     <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="279"/>
@@ -1318,9 +1413,8 @@
 <context>
     <name>CreateDSAPubKeyDlg</name>
     <message>
-        <location filename="../create_dsa_pub_key_dlg.ui" line="14"/>
         <source>Create dsa public key</source>
-        <translation>DSA公開鍵作成</translation>
+        <translation type="vanished">DSA公開鍵作成</translation>
     </message>
     <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="65"/>
@@ -1355,19 +1449,16 @@
         <translation type="vanished">情報</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pub_key_dlg.ui" line="375"/>
         <source>Subprime(Q)</source>
-        <translation>Subprime(Q)</translation>
+        <translation type="vanished">Subprime(Q)</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pub_key_dlg.ui" line="441"/>
         <source>Prime(P)</source>
-        <translation>Prime(P)</translation>
+        <translation type="vanished">Prime(P)</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pub_key_dlg.ui" line="448"/>
         <source>Base(G)</source>
-        <translation>Base(G)</translation>
+        <translation type="vanished">Base(G)</translation>
     </message>
     <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="455"/>
@@ -1414,9 +1505,8 @@
         <translation>鍵長</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pub_key_dlg.ui" line="282"/>
         <source>Gen Key</source>
-        <translation>鍵生成</translation>
+        <translation type="vanished">鍵生成</translation>
     </message>
     <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="289"/>
@@ -1429,9 +1519,34 @@
         <translation>主体者</translation>
     </message>
     <message>
+        <location filename="../create_dsa_pub_key_dlg.ui" line="14"/>
+        <source>Create DSA public key</source>
+        <translation>DSA公開鍵作成</translation>
+    </message>
+    <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="82"/>
         <source>Slot Info</source>
         <translation>スロット情報</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pub_key_dlg.ui" line="282"/>
+        <source>Generate Key</source>
+        <translation>鍵生成</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pub_key_dlg.ui" line="375"/>
+        <source>Subprime (Q)</source>
+        <translation>Subprime (Q)</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pub_key_dlg.ui" line="441"/>
+        <source>Prime (P)</source>
+        <translation>Prime (P)</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pub_key_dlg.ui" line="448"/>
+        <source>Base (G)</source>
+        <translation>Base (G)</translation>
     </message>
     <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="640"/>
@@ -1676,9 +1791,8 @@
         <translation type="vanished">アンラップ</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.ui" line="14"/>
         <source>Create ec private key</source>
-        <translation>EC秘密鍵作成</translation>
+        <translation type="vanished">EC秘密鍵作成</translation>
     </message>
     <message>
         <source>fail to create EC private key(%1)</source>
@@ -1710,9 +1824,8 @@
         <translation>SignRecover</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.ui" line="282"/>
         <source>Gen Key</source>
-        <translation>鍵生成</translation>
+        <translation type="vanished">鍵生成</translation>
     </message>
     <message>
         <location filename="../create_ec_pri_key_dlg.ui" line="48"/>
@@ -1740,9 +1853,19 @@
         <translation>公開鍵情報</translation>
     </message>
     <message>
+        <location filename="../create_ec_pri_key_dlg.ui" line="14"/>
+        <source>Create EC private key</source>
+        <translation>EC秘密鍵作成</translation>
+    </message>
+    <message>
         <location filename="../create_ec_pri_key_dlg.ui" line="225"/>
         <source>Use SPKI</source>
         <translation>SPKIを使用</translation>
+    </message>
+    <message>
+        <location filename="../create_ec_pri_key_dlg.ui" line="282"/>
+        <source>Generate Key</source>
+        <translation>鍵生成</translation>
     </message>
     <message>
         <location filename="../create_ec_pri_key_dlg.ui" line="582"/>
@@ -1755,9 +1878,13 @@
         <translation>Destroyable</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="71"/>
         <source>Create EDDSA private key</source>
-        <translation>EDDSA秘密鍵作成</translation>
+        <translation type="vanished">EDDSA秘密鍵作成</translation>
+    </message>
+    <message>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="71"/>
+        <source>Create EdDSA private key</source>
+        <translation>EdDSA秘密鍵作成</translation>
     </message>
     <message>
         <location filename="../create_ec_pri_key_dlg.cpp" line="75"/>
@@ -1867,9 +1994,8 @@
         <translation type="vanished">ラップ</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.ui" line="14"/>
         <source>Create ec public key</source>
-        <translation>EC公開鍵作成</translation>
+        <translation type="vanished">EC公開鍵作成</translation>
     </message>
     <message>
         <location filename="../create_ec_pub_key_dlg.ui" line="585"/>
@@ -1906,9 +2032,8 @@
         <translation>ECDSA公開鍵作成</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.ui" line="255"/>
         <source>Gen Key</source>
-        <translation>鍵生成</translation>
+        <translation type="vanished">鍵生成</translation>
     </message>
     <message>
         <location filename="../create_ec_pub_key_dlg.ui" line="262"/>
@@ -1926,9 +2051,19 @@
         <translation>主体者</translation>
     </message>
     <message>
+        <location filename="../create_ec_pub_key_dlg.ui" line="14"/>
+        <source>Create EC public key</source>
+        <translation>EC公開鍵作成</translation>
+    </message>
+    <message>
         <location filename="../create_ec_pub_key_dlg.ui" line="122"/>
         <source>Slot Info</source>
         <translation>スロット情報</translation>
+    </message>
+    <message>
+        <location filename="../create_ec_pub_key_dlg.ui" line="255"/>
+        <source>Generate Key</source>
+        <translation>鍵生成</translation>
     </message>
     <message>
         <location filename="../create_ec_pub_key_dlg.ui" line="531"/>
@@ -1946,9 +2081,13 @@
         <translation>Copyable</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.cpp" line="74"/>
         <source>Create EDDSA public key</source>
-        <translation>EDDSA公開鍵作成</translation>
+        <translation type="vanished">EDDSA公開鍵作成</translation>
+    </message>
+    <message>
+        <location filename="../create_ec_pub_key_dlg.cpp" line="74"/>
+        <source>Create EdDSA public key</source>
+        <translation>EdDSA公開鍵作成</translation>
     </message>
     <message>
         <location filename="../create_ec_pub_key_dlg.cpp" line="78"/>
@@ -2210,8 +2349,12 @@
         <translation>秘密鍵</translation>
     </message>
     <message>
-        <location filename="../create_pqc_pri_key_dlg.ui" line="244"/>
         <source>Gen Key</source>
+        <translation type="vanished">鍵生成</translation>
+    </message>
+    <message>
+        <location filename="../create_pqc_pri_key_dlg.ui" line="244"/>
+        <source>Generate Key</source>
         <translation>鍵生成</translation>
     </message>
     <message>
@@ -2422,8 +2565,12 @@
         <translation>パラメータセット</translation>
     </message>
     <message>
-        <location filename="../create_pqc_pub_key_dlg.ui" line="231"/>
         <source>Gen Key</source>
+        <translation type="vanished">鍵生成</translation>
+    </message>
+    <message>
+        <location filename="../create_pqc_pub_key_dlg.ui" line="231"/>
+        <source>Generate Key</source>
         <translation>鍵生成</translation>
     </message>
     <message>
@@ -2667,9 +2814,8 @@
         <translation type="vanished">導出</translation>
     </message>
     <message>
-        <location filename="../create_rsa_pri_key_dlg.ui" line="417"/>
         <source>Modules</source>
-        <translation>Modules</translation>
+        <translation type="vanished">Modules</translation>
     </message>
     <message>
         <source>Sign</source>
@@ -2732,9 +2878,8 @@
         <translation>E</translation>
     </message>
     <message>
-        <location filename="../create_rsa_pri_key_dlg.ui" line="300"/>
         <source>Gen Key</source>
-        <translation>鍵生成</translation>
+        <translation type="vanished">鍵生成</translation>
     </message>
     <message>
         <location filename="../create_rsa_pri_key_dlg.ui" line="329"/>
@@ -2750,6 +2895,16 @@
         <location filename="../create_rsa_pri_key_dlg.ui" line="225"/>
         <source>Use SPKI</source>
         <translation>SPKIを使用</translation>
+    </message>
+    <message>
+        <location filename="../create_rsa_pri_key_dlg.ui" line="300"/>
+        <source>Generate Key</source>
+        <translation>鍵生成</translation>
+    </message>
+    <message>
+        <location filename="../create_rsa_pri_key_dlg.ui" line="417"/>
+        <source>Modulus</source>
+        <translation>Modulus</translation>
     </message>
     <message>
         <location filename="../create_rsa_pri_key_dlg.ui" line="1016"/>
@@ -2833,9 +2988,8 @@
         <translation>スロット情報</translation>
     </message>
     <message>
-        <location filename="../create_rsa_pub_key_dlg.ui" line="404"/>
         <source>Modules</source>
-        <translation>Modules</translation>
+        <translation type="vanished">Modules</translation>
     </message>
     <message>
         <location filename="../create_rsa_pub_key_dlg.ui" line="204"/>
@@ -2910,9 +3064,8 @@
         <translation>E</translation>
     </message>
     <message>
-        <location filename="../create_rsa_pub_key_dlg.ui" line="308"/>
         <source>Gen Key</source>
-        <translation>鍵生成</translation>
+        <translation type="vanished">鍵生成</translation>
     </message>
     <message>
         <location filename="../create_rsa_pub_key_dlg.ui" line="275"/>
@@ -2928,6 +3081,16 @@
         <location filename="../create_rsa_pub_key_dlg.ui" line="169"/>
         <source>Subject</source>
         <translation>主体者</translation>
+    </message>
+    <message>
+        <location filename="../create_rsa_pub_key_dlg.ui" line="308"/>
+        <source>Generate Key</source>
+        <translation>鍵生成</translation>
+    </message>
+    <message>
+        <location filename="../create_rsa_pub_key_dlg.ui" line="404"/>
+        <source>Modulus</source>
+        <translation>Modulus</translation>
     </message>
     <message>
         <location filename="../create_rsa_pub_key_dlg.ui" line="570"/>
@@ -2990,6 +3153,11 @@
         <translation>アルゴリズム</translation>
     </message>
     <message>
+        <location filename="../decrypt_dlg.ui" line="297"/>
+        <source>Param (IV)</source>
+        <translation>パラメータ(IV)</translation>
+    </message>
+    <message>
         <location filename="../decrypt_dlg.ui" line="736"/>
         <source>Label</source>
         <translation>ラベル</translation>
@@ -3023,6 +3191,11 @@
         <translation>ソース</translation>
     </message>
     <message>
+        <location filename="../decrypt_dlg.ui" line="561"/>
+        <source>Tag Length</source>
+        <translation>タグ長</translation>
+    </message>
+    <message>
         <location filename="../decrypt_dlg.ui" line="604"/>
         <source>Source Length</source>
         <translation>ソース長</translation>
@@ -3042,6 +3215,26 @@
         <location filename="../decrypt_dlg.ui" line="1971"/>
         <source>C</source>
         <translation>C</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.ui" line="1087"/>
+        <source>Source Path</source>
+        <translation>ソースパス</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.ui" line="1452"/>
+        <source>Run in Thread</source>
+        <translation>スレッドで実行</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.ui" line="1475"/>
+        <source>Destination Path</source>
+        <translation>出力先パス</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.ui" line="1524"/>
+        <source>Destination Information</source>
+        <translation>出力先情報</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.ui" line="1835"/>
@@ -3127,9 +3320,8 @@
         <translation>ファイル入力</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="1087"/>
         <source>Src File Path</source>
-        <translation>ソースファイルパス</translation>
+        <translation type="vanished">ソースファイルパス</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.ui" line="1113"/>
@@ -3163,19 +3355,16 @@
         <translation>実行状態</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="1452"/>
         <source>RunThread</source>
-        <translation>スレッド実行</translation>
+        <translation type="vanished">スレッド実行</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="1475"/>
         <source>Dst File Path</source>
-        <translation>対象ファイルパス</translation>
+        <translation type="vanished">対象ファイルパス</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="1524"/>
         <source>Dst Information</source>
-        <translation>対象ファイル情報</translation>
+        <translation type="vanished">対象ファイル情報</translation>
     </message>
     <message>
         <source>Output Clear</source>
@@ -3187,9 +3376,8 @@
         <translation>自動初期化</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="157"/>
         <source>Select a key from HSM Man</source>
-        <translation>HSM管理で鍵を選択してください</translation>
+        <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.cpp" line="115"/>
@@ -3198,6 +3386,11 @@
         <location filename="../decrypt_dlg.cpp" line="159"/>
         <source>Hex value</source>
         <translation>16進数値</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.cpp" line="157"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>HSMマネージャーから鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.cpp" line="158"/>
@@ -3252,14 +3445,12 @@
         <translation type="vanished">データを入力してください</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="840"/>
         <source>Decrypt execution failure [%1]</source>
-        <translation>Decrypt実行失敗 [%1]</translation>
+        <translation type="vanished">Decrypt実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="854"/>
         <source>Decrypt execution failure2 [%1]</source>
-        <translation>Decrypt実行失敗2 [%1]</translation>
+        <translation type="vanished">Decrypt実行失敗2 [%1]</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.cpp" line="907"/>
@@ -3300,6 +3491,16 @@ Do you want to delete the file and continue?</source>
         <translation>Initの実行が必要です</translation>
     </message>
     <message>
+        <location filename="../decrypt_dlg.cpp" line="840"/>
+        <source>Decrypt execution failure: %1</source>
+        <translation>Decrypt実行失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.cpp" line="854"/>
+        <source>Decrypt execution failure(output): %1</source>
+        <translation>Decrypt実行失敗(出力): %1</translation>
+    </message>
+    <message>
         <location filename="../decrypt_dlg.cpp" line="889"/>
         <location filename="../decrypt_dlg.cpp" line="1134"/>
         <source>Find source file</source>
@@ -3322,14 +3523,12 @@ Do you want to delete the file and continue?</source>
         <translation>対象ファイル(%1)は既に存在します。削除して続行しますか?</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="297"/>
         <source>Param(IV)</source>
-        <translation>パラメータ(IV)</translation>
+        <translation type="vanished">パラメータ(IV)</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="561"/>
         <source>ReqTag Len</source>
-        <translation>要求タグ長</translation>
+        <translation type="vanished">要求タグ長</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.ui" line="581"/>
@@ -3364,6 +3563,11 @@ Do you want to delete the file and continue?</source>
         <translation>対象ターゲット</translation>
     </message>
     <message>
+        <location filename="../del_object_dlg.ui" line="297"/>
+        <source>Delete All</source>
+        <translation>すべて削除</translation>
+    </message>
+    <message>
         <source>Login</source>
         <translation type="vanished">ログイン</translation>
     </message>
@@ -3372,9 +3576,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">対象を削除</translation>
     </message>
     <message>
-        <location filename="../del_object_dlg.ui" line="297"/>
         <source>DeleteAll</source>
-        <translation>すべて削除</translation>
+        <translation type="vanished">すべて削除</translation>
     </message>
     <message>
         <location filename="../del_object_dlg.ui" line="270"/>
@@ -3409,12 +3612,16 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../del_object_dlg.cpp" line="111"/>
         <source>DestroyObject execution successful</source>
-        <translation>DestoryObject実行成功</translation>
+        <translation>DestroyObject実行成功</translation>
     </message>
     <message>
         <location filename="../del_object_dlg.cpp" line="187"/>
+        <source>Invalid object type[%1]</source>
+        <translation>無効なオブジェクトタイプ[%1]</translation>
+    </message>
+    <message>
         <source>invalid object type[%1]</source>
-        <translation>無効なオブジェクトタイプ [%1]</translation>
+        <translation type="vanished">無効なオブジェクトタイプ [%1]</translation>
     </message>
     <message>
         <location filename="../del_object_dlg.cpp" line="235"/>
@@ -3566,9 +3773,8 @@ Do you want to delete the file and continue?</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location filename="../derive_key_dlg.ui" line="835"/>
         <source>KeySize</source>
-        <translation>鍵長</translation>
+        <translation type="vanished">鍵長</translation>
     </message>
     <message>
         <location filename="../derive_key_dlg.ui" line="1086"/>
@@ -3579,6 +3785,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../derive_key_dlg.ui" line="1066"/>
         <source>EndDate</source>
         <translation>EndDate</translation>
+    </message>
+    <message>
+        <location filename="../derive_key_dlg.ui" line="835"/>
+        <source>Key Size</source>
+        <translation>鍵サイズ</translation>
     </message>
     <message>
         <location filename="../derive_key_dlg.ui" line="932"/>
@@ -3606,9 +3817,13 @@ Do you want to delete the file and continue?</source>
         <translation>オブジェクトがありません</translation>
     </message>
     <message>
-        <location filename="../derive_key_dlg.cpp" line="190"/>
         <source>Select a key from HSM Man</source>
-        <translation>HSM管理で鍵を選択してください</translation>
+        <translation type="vanished">HSM管理で鍵を選択してください</translation>
+    </message>
+    <message>
+        <location filename="../derive_key_dlg.cpp" line="190"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>HSMマネージャーから鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../derive_key_dlg.cpp" line="191"/>
@@ -3760,9 +3975,8 @@ Do you want to delete the file and continue?</source>
         <translation>選択</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.ui" line="1462"/>
         <source>Initialize automatically</source>
-        <translation>自動的に初期化</translation>
+        <translation type="vanished">自動的に初期化</translation>
     </message>
     <message>
         <location filename="../digest_dlg.ui" line="1516"/>
@@ -3851,13 +4065,13 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">出力クリア</translation>
     </message>
     <message>
+        <location filename="../digest_dlg.ui" line="1462"/>
         <source>Init automatically</source>
-        <translation type="vanished">自動初期化</translation>
+        <translation>自動初期化</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="123"/>
         <source>Select a key from HSM Man</source>
-        <translation>HSM管理で鍵を選択してください</translation>
+        <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="124"/>
@@ -3887,20 +4101,19 @@ Do you want to delete the file and continue?</source>
         <translation>DigestInit実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="407"/>
         <source>Enter input value.</source>
-        <translation>入力値を入力してください</translation>
+        <translation type="vanished">入力値を入力してください</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="430"/>
         <location filename="../digest_dlg.cpp" line="646"/>
         <source>DigestUpdate execution failure [%1]</source>
-        <translation>DecryptUpdate実行失敗 [%1]</translation>
+        <translation>DigestUpdate実行失敗 [%1]</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="457"/>
         <source>DigestFinal execution failure [%1]</source>
-        <translation>DecryptFinal実行失敗 [%1]</translation>
+        <translation>DigestFinal実行失敗 [%1]</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="493"/>
@@ -3908,9 +4121,8 @@ Do you want to delete the file and continue?</source>
         <translation>この機能にはライセンスが必要です。</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="513"/>
         <source>Enter input value</source>
-        <translation>入力値を入力してください</translation>
+        <translation type="vanished">入力値を入力してください</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="525"/>
@@ -3930,6 +4142,21 @@ Do you want to delete the file and continue?</source>
         <location filename="../digest_dlg.cpp" line="738"/>
         <source>Init execution is required</source>
         <translation>Initの実行が必要です</translation>
+    </message>
+    <message>
+        <location filename="../digest_dlg.cpp" line="123"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>HSMマネージャーから鍵を選択してください</translation>
+    </message>
+    <message>
+        <location filename="../digest_dlg.cpp" line="407"/>
+        <source>Enter an input value.</source>
+        <translation>入力値を入力してください。</translation>
+    </message>
+    <message>
+        <location filename="../digest_dlg.cpp" line="513"/>
+        <source>Enter an input value</source>
+        <translation>入力値を入力してください</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="563"/>
@@ -4011,20 +4238,32 @@ Do you want to delete the file and continue?</source>
         <translation>属性タイプ</translation>
     </message>
     <message>
+        <source>Enter the handle value of the source</source>
+        <translation type="vanished">ソースのハンドル値を入力してください</translation>
+    </message>
+    <message>
+        <source>GetAttributeValue2 execution failure [%1]</source>
+        <translation type="vanished">GetAttributeValue2実行失敗 [%1]</translation>
+    </message>
+    <message>
+        <source>SetAttributeValue2 execution failure [%1]</source>
+        <translation type="vanished">SetAttributeValue2実行失敗 [%1]</translation>
+    </message>
+    <message>
         <location filename="../edit_attribute_dlg.cpp" line="305"/>
         <location filename="../edit_attribute_dlg.cpp" line="340"/>
-        <source>Enter the handle value of the source</source>
-        <translation>ソースのハンドル値を入力してください</translation>
+        <source>Enter the source object handle</source>
+        <translation>ソースオブジェクトのハンドルを入力してください</translation>
     </message>
     <message>
         <location filename="../edit_attribute_dlg.cpp" line="321"/>
-        <source>GetAttributeValue2 execution failure [%1]</source>
-        <translation>GetAttributeValue2実行失敗 [%1]</translation>
+        <source>GetAttributeValue2 execution failure: %1</source>
+        <translation>GetAttributeValue2実行失敗: %1</translation>
     </message>
     <message>
         <location filename="../edit_attribute_dlg.cpp" line="364"/>
-        <source>SetAttributeValue2 execution failure [%1]</source>
-        <translation>SetAttributeValue2実行失敗 [%1]</translation>
+        <source>SetAttributeValue2 execution failure: %1</source>
+        <translation>SetAttributeValue2実行失敗: %1</translation>
     </message>
     <message>
         <location filename="../edit_attribute_dlg.cpp" line="369"/>
@@ -4213,8 +4452,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="783"/>
+        <source>failed to get attribute values: %1</source>
+        <translation>属性値の取得失敗: %1</translation>
+    </message>
+    <message>
         <source>failed to get attribute values(%1)</source>
-        <translation>属性の取得失敗(%1)</translation>
+        <translation type="vanished">属性の取得失敗(%1)</translation>
     </message>
     <message>
         <source>fail to get attribute values(%1)</source>
@@ -4228,12 +4471,12 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="1250"/>
         <source>SetAttributeValue execution failure [%1]</source>
-        <translation>SetAttributeValue2実行失敗 [%1]</translation>
+        <translation>SetAttributeValue実行失敗 [%1]</translation>
     </message>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="1254"/>
         <source>SetAttributeValue execution successful</source>
-        <translation>SetAttributeValue2実行成功</translation>
+        <translation>SetAttributeValue実行成功</translation>
     </message>
 </context>
 <context>
@@ -4437,9 +4680,8 @@ Do you want to delete the file and continue?</source>
         <translation>自動初期化</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="154"/>
         <source>Select a key from HSM Man</source>
-        <translation>HSM管理で鍵を選択してください</translation>
+        <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="119"/>
@@ -4448,6 +4690,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../encrypt_dlg.cpp" line="156"/>
         <source>Hex value</source>
         <translation>16進数値</translation>
+    </message>
+    <message>
+        <location filename="../encrypt_dlg.cpp" line="154"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>HSMマネージャーから鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="155"/>
@@ -4499,14 +4746,12 @@ Do you want to delete the file and continue?</source>
         <translation>Initの実行が必要です</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="791"/>
         <source>Encrypt execution failure [%1]</source>
-        <translation>Encrypt実行失敗 [%1]</translation>
+        <translation type="vanished">Encrypt実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="806"/>
         <source>Encrypt execution failure2 [%1]</source>
-        <translation>Encrypt実行失敗2 [%1]</translation>
+        <translation type="vanished">Encrypt実行失敗2 [%1]</translation>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="857"/>
@@ -4549,6 +4794,16 @@ Do you want to delete the file and continue?</source>
         <location filename="../encrypt_dlg.cpp" line="1102"/>
         <source>Find source file</source>
         <translation>ソースファイルを参照してください</translation>
+    </message>
+    <message>
+        <location filename="../encrypt_dlg.cpp" line="791"/>
+        <source>Encrypt execution failure: %1</source>
+        <translation>Encrypt実行失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../encrypt_dlg.cpp" line="806"/>
+        <source>Encrypt execution failure(output): %1</source>
+        <translation>Encrypt実行失敗(出力): %1</translation>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="913"/>
@@ -4600,11 +4855,11 @@ Do you want to delete the file and continue?</source>
 <context>
     <name>ExportDlg</name>
     <message>
-        <location filename="../export_dlg.ui" line="14"/>
         <source>Export Window</source>
-        <translation>エクスポートウィンドウ</translation>
+        <translation type="vanished">エクスポートウィンドウ</translation>
     </message>
     <message>
+        <location filename="../export_dlg.ui" line="14"/>
         <location filename="../export_dlg.ui" line="22"/>
         <source>Export</source>
         <translation>エクスポート</translation>
@@ -5445,9 +5700,8 @@ Do you want to delete the file and continue?</source>
         <translation>証明書一覧</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.ui" line="231"/>
         <source>Check KeyPair</source>
-        <translation>鍵ペア確認</translation>
+        <translation type="vanished">鍵ペア確認</translation>
     </message>
     <message>
         <location filename="../hsm_man_dlg.ui" line="332"/>
@@ -5472,9 +5726,13 @@ Do you want to delete the file and continue?</source>
         <translation>エクスポート</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.ui" line="14"/>
         <source>HSM Manage</source>
-        <translation>HSM管理</translation>
+        <translation type="vanished">HSM管理</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.ui" line="14"/>
+        <source>HSM Manager</source>
+        <translation>HSMマネージャー</translation>
     </message>
     <message>
         <location filename="../hsm_man_dlg.ui" line="101"/>
@@ -5492,6 +5750,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../hsm_man_dlg.cpp" line="299"/>
         <source>Object View</source>
         <translation>オブジェクト表示</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.ui" line="231"/>
+        <source>Check Key Pair</source>
+        <translation>鍵ペア確認</translation>
     </message>
     <message>
         <location filename="../hsm_man_dlg.ui" line="305"/>
@@ -5645,6 +5908,42 @@ Do you want to delete the file and continue?</source>
         <translation>証明書情報の取得失敗: %1</translation>
     </message>
     <message>
+        <location filename="../hsm_man_dlg.cpp" line="931"/>
+        <location filename="../hsm_man_dlg.cpp" line="1032"/>
+        <source>The certificate has been deleted</source>
+        <translation>証明書を削除しました</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="996"/>
+        <source>Do you want to delete the certificate and the key pair that share the same CKA_ID?</source>
+        <translation>同じCKA_IDを持つ証明書と鍵ペアを削除しますか?</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="1005"/>
+        <source>failed to get private key handle: %1</source>
+        <translation>秘密鍵ハンドルの取得失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="1012"/>
+        <source>failed to get public key handle: %1</source>
+        <translation>公開鍵ハンドルの取得失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="1114"/>
+        <source>The public key has been deleted</source>
+        <translation>公開鍵を削除しました</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="1286"/>
+        <source>The private key has been deleted</source>
+        <translation>秘密鍵を削除しました</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="1456"/>
+        <source>The secret key has been deleted</source>
+        <translation>秘密鍵(シークレット鍵)を削除しました</translation>
+    </message>
+    <message>
         <source>Are you sure to delete the ceritificate</source>
         <translation type="vanished">本当に証明書を削除しますか?</translation>
     </message>
@@ -5654,15 +5953,12 @@ Do you want to delete the file and continue?</source>
         <translation>本当に証明書を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="931"/>
-        <location filename="../hsm_man_dlg.cpp" line="1032"/>
         <source>The certificate is deleted</source>
-        <translation>証明書が削除されました</translation>
+        <translation type="vanished">証明書が削除されました</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="996"/>
         <source>Do you want to delete a certificate and key pair with the same CKA_ID?</source>
-        <translation>証明書と同じCKA_IDを持つ鍵ペアをすべて削除しますか?</translation>
+        <translation type="vanished">証明書と同じCKA_IDを持つ鍵ペアをすべて削除しますか?</translation>
     </message>
     <message>
         <source>fail to get private handle: %1</source>
@@ -5683,9 +5979,8 @@ Do you want to delete the file and continue?</source>
         <translation>本当に公開鍵を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="1114"/>
         <source>The public key is deleted</source>
-        <translation>公開鍵が削除されました</translation>
+        <translation type="vanished">公開鍵が削除されました</translation>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1316"/>
@@ -5698,19 +5993,16 @@ Do you want to delete the file and continue?</source>
         <translation>本当に秘密鍵を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="1005"/>
         <source>failed to get private handle: %1</source>
-        <translation>秘密鍵ハンドルの取得失敗: %1</translation>
+        <translation type="vanished">秘密鍵ハンドルの取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="1012"/>
         <source>failed to get public handle: %1</source>
-        <translation>公開鍵ハンドルの取得失敗: %1</translation>
+        <translation type="vanished">公開鍵ハンドルの取得失敗: %1</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="1286"/>
         <source>The private key is deleted</source>
-        <translation>秘密鍵が削除されました</translation>
+        <translation type="vanished">秘密鍵が削除されました</translation>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1450"/>
@@ -5718,17 +6010,15 @@ Do you want to delete the file and continue?</source>
         <translation>本当にシークレット鍵を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="1456"/>
         <source>The secret key is deleted</source>
-        <translation>シークレット鍵が削除されました</translation>
+        <translation type="vanished">シークレット鍵が削除されました</translation>
     </message>
 </context>
 <context>
     <name>ImportCertDlg</name>
     <message>
-        <location filename="../import_cert_dlg.ui" line="165"/>
         <source>Cert Path</source>
-        <translation>証明書パス</translation>
+        <translation type="vanished">証明書パス</translation>
     </message>
     <message>
         <source>Login</source>
@@ -5821,6 +6111,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../import_cert_dlg.ui" line="48"/>
         <source>Import Certificate</source>
         <translation>証明書インポート</translation>
+    </message>
+    <message>
+        <location filename="../import_cert_dlg.ui" line="165"/>
+        <source>Certificate Path</source>
+        <translation>証明書パス</translation>
     </message>
     <message>
         <location filename="../import_cert_dlg.ui" line="236"/>
@@ -6026,9 +6321,8 @@ Do you want to delete the file and continue?</source>
         <translation>PFXインポート</translation>
     </message>
     <message>
-        <location filename="../import_pfx_dlg.cpp" line="328"/>
         <source>Select a pfx file</source>
-        <translation>PFXファイルを選択してください</translation>
+        <translation type="vanished">PFXファイルを選択してください</translation>
     </message>
     <message>
         <location filename="../import_pfx_dlg.cpp" line="338"/>
@@ -6041,9 +6335,13 @@ Do you want to delete the file and continue?</source>
         <translation>PFXファイルのデコード失敗</translation>
     </message>
     <message>
-        <location filename="../import_pfx_dlg.cpp" line="101"/>
         <source>Find a PFX</source>
-        <translation>PFXを参照してください</translation>
+        <translation type="vanished">PFXを参照してください</translation>
+    </message>
+    <message>
+        <location filename="../import_pfx_dlg.cpp" line="101"/>
+        <source>Find a PFX file</source>
+        <translation>PFXファイルを探す</translation>
     </message>
     <message>
         <location filename="../import_pfx_dlg.cpp" line="103"/>
@@ -6067,6 +6365,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../import_pfx_dlg.cpp" line="115"/>
         <source>DN value</source>
         <translation>DN値</translation>
+    </message>
+    <message>
+        <location filename="../import_pfx_dlg.cpp" line="328"/>
+        <source>Select a PFX file</source>
+        <translation>PFXファイルを選択してください</translation>
     </message>
     <message>
         <location filename="../import_pfx_dlg.cpp" line="467"/>
@@ -6097,8 +6400,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../import_pfx_dlg.cpp" line="1379"/>
+        <source>failed to create RSA public key: %1</source>
+        <translation>RSA公開鍵作成失敗: %1</translation>
+    </message>
+    <message>
         <source>failed to create RSA public key(%1)</source>
-        <translation>RSA公開鍵の作成失敗(%1)</translation>
+        <translation type="vanished">RSA公開鍵の作成失敗(%1)</translation>
     </message>
     <message>
         <source>fail to create RSA public key(%1)</source>
@@ -6248,6 +6555,16 @@ Do you want to delete the file and continue?</source>
         <translation>スロット情報</translation>
     </message>
     <message>
+        <location filename="../import_pri_key_dlg.ui" line="169"/>
+        <source>Encrypted Private Key</source>
+        <translation>暗号化秘密鍵</translation>
+    </message>
+    <message>
+        <location filename="../import_pri_key_dlg.ui" line="176"/>
+        <source>Also save the public key derived from the private key</source>
+        <translation>秘密鍵から導出した公開鍵も保存する</translation>
+    </message>
+    <message>
         <location filename="../import_pri_key_dlg.ui" line="295"/>
         <source>Private Key</source>
         <translation>秘密鍵</translation>
@@ -6361,9 +6678,8 @@ Do you want to delete the file and continue?</source>
         <translation>EndDate</translation>
     </message>
     <message>
-        <location filename="../import_pri_key_dlg.ui" line="169"/>
         <source>Encrypted PrivateKey</source>
-        <translation>暗号化された秘密鍵</translation>
+        <translation type="vanished">暗号化された秘密鍵</translation>
     </message>
     <message>
         <location filename="../import_pri_key_dlg.ui" line="265"/>
@@ -6414,9 +6730,8 @@ Do you want to delete the file and continue?</source>
         <translation>秘密鍵インポート</translation>
     </message>
     <message>
-        <location filename="../import_pri_key_dlg.ui" line="176"/>
         <source>Save public key from private key</source>
-        <translation>秘密鍵から公開鍵を保存</translation>
+        <translation type="vanished">秘密鍵から公開鍵を保存</translation>
     </message>
     <message>
         <location filename="../import_pri_key_dlg.ui" line="329"/>
@@ -6453,6 +6768,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../import_pri_key_dlg.cpp" line="100"/>
+        <location filename="../import_pri_key_dlg.cpp" line="280"/>
         <source>Find a private key</source>
         <translation>秘密鍵を参照してください</translation>
     </message>
@@ -6476,9 +6792,8 @@ Do you want to delete the file and continue?</source>
         <translation>16進数値</translation>
     </message>
     <message>
-        <location filename="../import_pri_key_dlg.cpp" line="280"/>
         <source>find a private key</source>
-        <translation>秘密鍵を参照してください</translation>
+        <translation type="vanished">秘密鍵を参照してください</translation>
     </message>
     <message>
         <location filename="../import_pri_key_dlg.cpp" line="288"/>
@@ -6530,6 +6845,11 @@ Do you want to delete the file and continue?</source>
         <translation>スロット情報</translation>
     </message>
     <message>
+        <location filename="../init_pin_dlg.ui" line="165"/>
+        <source>Confirm PIN</source>
+        <translation>PIN確認</translation>
+    </message>
+    <message>
         <location filename="../init_pin_dlg.ui" line="185"/>
         <source>PIN</source>
         <translation>PIN</translation>
@@ -6543,9 +6863,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ログイン</translation>
     </message>
     <message>
-        <location filename="../init_pin_dlg.ui" line="165"/>
         <source>PIN Confirm</source>
-        <translation>PIN確認</translation>
+        <translation type="vanished">PIN確認</translation>
     </message>
     <message>
         <location filename="../init_pin_dlg.ui" line="14"/>
@@ -6567,9 +6886,8 @@ Do you want to delete the file and continue?</source>
         <translation>PINを入力してください</translation>
     </message>
     <message>
-        <location filename="../init_pin_dlg.cpp" line="69"/>
         <source>Enter a confirm PIN</source>
-        <translation>確認用PINを入力してください</translation>
+        <translation type="vanished">確認用PINを入力してください</translation>
     </message>
     <message>
         <location filename="../init_pin_dlg.cpp" line="77"/>
@@ -6579,6 +6897,11 @@ Do you want to delete the file and continue?</source>
     <message>
         <source>PIN and PIN confirm values are different</source>
         <translation type="vanished">PINと確認用PINが異なります</translation>
+    </message>
+    <message>
+        <location filename="../init_pin_dlg.cpp" line="69"/>
+        <source>Confirm the PIN</source>
+        <translation>確認用PINを入力してください</translation>
     </message>
     <message>
         <location filename="../init_pin_dlg.cpp" line="97"/>
@@ -6649,14 +6972,18 @@ Do you want to delete the file and continue?</source>
         <translation>PINを入力してください</translation>
     </message>
     <message>
-        <location filename="../init_token_dlg.cpp" line="80"/>
         <source>PIN and PIN confirm values are different</source>
-        <translation>PINと確認用PINが異なります</translation>
+        <translation type="vanished">PINと確認用PINが異なります</translation>
     </message>
     <message>
         <location filename="../init_token_dlg.cpp" line="62"/>
         <source>Please enter a label</source>
         <translation>ラベルを入力してください</translation>
+    </message>
+    <message>
+        <location filename="../init_token_dlg.cpp" line="80"/>
+        <source>PINs do not match</source>
+        <translation>PINが一致しません</translation>
     </message>
     <message>
         <location filename="../init_token_dlg.cpp" line="103"/>
@@ -6677,8 +7004,9 @@ Do you want to delete the file and continue?</source>
         <translation>現在のライセンス</translation>
     </message>
     <message>
+        <location filename="../lcn_info_dlg.ui" line="158"/>
         <source>Issue Date</source>
-        <translation type="vanished">発行日</translation>
+        <translation>発行日</translation>
     </message>
     <message>
         <source>CryptokiMan License Information</source>
@@ -6691,9 +7019,8 @@ Do you want to delete the file and continue?</source>
         <translation>メール</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="272"/>
         <source>Expire Date</source>
-        <translation>有効期限</translation>
+        <translation type="vanished">有効期限</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="283"/>
@@ -6701,9 +7028,8 @@ Do you want to delete the file and continue?</source>
         <translation>メッセージ</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="317"/>
         <source>CryptokiMan</source>
-        <translation>CryptokiMan</translation>
+        <translation type="vanished">CryptokiMan</translation>
     </message>
     <message>
         <source>Do stop showing this message for the time being</source>
@@ -6746,6 +7072,16 @@ Do you want to delete the file and continue?</source>
         <translation>CryptokiStudio ライセンス情報</translation>
     </message>
     <message>
+        <location filename="../lcn_info_dlg.ui" line="272"/>
+        <source>Expiration Date</source>
+        <translation>有効期限</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.ui" line="317"/>
+        <source>CryptokiStudio</source>
+        <translation>CryptokiStudio</translation>
+    </message>
+    <message>
         <location filename="../lcn_info_dlg.ui" line="326"/>
         <source>Don&apos;t show this message again for now</source>
         <translation>当面このメッセージを表示しない</translation>
@@ -6781,28 +7117,25 @@ Do you want to delete the file and continue?</source>
         <translation>ライセンスキーを入力してください</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="571"/>
         <source>failed to get license %1 : %2</source>
-        <translation>ライセンス取得失敗 %1 : %2</translation>
+        <translation type="vanished">ライセンス取得失敗 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="705"/>
         <source>failed to renew license %1 : %2</source>
-        <translation>ライセンス更新失敗 %1 : %2</translation>
+        <translation type="vanished">ライセンス更新失敗 %1 : %2</translation>
     </message>
     <message>
         <source>This CryptokiMan is unlicensed version</source>
         <translation type="vanished">CryptokiManはライセンスのないバージョンです</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="131"/>
+        <location filename="../lcn_info_dlg.cpp" line="135"/>
         <source>[Expired:%1]</source>
         <translation>[有効期限 : %1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="139"/>
         <source>[No license]</source>
-        <translation>[ライセンスなし]</translation>
+        <translation type="vanished">[ライセンスなし]</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="223"/>
@@ -6815,9 +7148,24 @@ Do you want to delete the file and continue?</source>
         <translation>ライセンスのパース失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="592"/>
         <source>license is not valid [%1]</source>
-        <translation>ライセンスが無効です [%1]</translation>
+        <translation type="vanished">ライセンスが無効です [%1]</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="121"/>
+        <location filename="../lcn_info_dlg.cpp" line="126"/>
+        <source>This is %1 edition</source>
+        <translation>%1エディションです</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="571"/>
+        <source>Failed to get license %1: %2</source>
+        <translation>ライセンスの取得失敗 %1: %2</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="592"/>
+        <source>The license is invalid [%1]</source>
+        <translation>無効なライセンスです [%1]</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="606"/>
@@ -6842,13 +7190,42 @@ Do you want to delete the file and continue?</source>
         <translation>無料ライセンスを要求しますか?</translation>
     </message>
     <message>
+        <location filename="../lcn_info_dlg.cpp" line="657"/>
+        <source>Failed to get free license %1: %2</source>
+        <translation>無料ライセンスの取得失敗 %1: %2</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="693"/>
+        <source>No license is currently installed.</source>
+        <translation>現在インストールされているライセンスはありません。</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="705"/>
+        <source>Failed to renew license %1: %2</source>
+        <translation>ライセンスの更新失敗 %1: %2</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="729"/>
+        <source>The license is invalid : %1</source>
+        <translation>無効なライセンスです : %1</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="748"/>
+        <source>Do you want to remove invalid license information?</source>
+        <translation>無効なライセンス情報を削除しますか?</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="755"/>
+        <source>Invalid license settings have been removed.</source>
+        <translation>無効なライセンス設定を削除しました。</translation>
+    </message>
+    <message>
         <source>Enter a email</source>
         <translation type="vanished">メールアドレスを入力してください</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="657"/>
         <source>failed to get free license %1 : %2</source>
-        <translation>無料ライセンス取得失敗 %1 : %2</translation>
+        <translation type="vanished">無料ライセンス取得失敗 %1 : %2</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="670"/>
@@ -6856,9 +7233,8 @@ Do you want to delete the file and continue?</source>
         <translation>無料ライセンスが発行されました。再起動しますか?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="693"/>
         <source>There is currently no license</source>
-        <translation>現在ライセンスがありません</translation>
+        <translation type="vanished">現在ライセンスがありません</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="765"/>
@@ -6866,29 +7242,24 @@ Do you want to delete the file and continue?</source>
         <translation>参照</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="729"/>
         <source>License is invalid : %1</source>
-        <translation>ライセンスが無効です: %1</translation>
+        <translation type="vanished">ライセンスが無効です: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="117"/>
         <source>This is a licensed version of CryptokiStudio</source>
-        <translation>CryptokiStudioはライセンス版です</translation>
+        <translation type="vanished">CryptokiStudioはライセンス版です</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="122"/>
         <source>This is an unlicensed version of CryptokiStudio</source>
-        <translation>CryptokiStudioはライセンスのないバージョンです</translation>
+        <translation type="vanished">CryptokiStudioはライセンスのないバージョンです</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="748"/>
         <source>Are you sure you want to remove invalid license information?</source>
-        <translation>無効なライセンス情報を削除しますか?</translation>
+        <translation type="vanished">無効なライセンス情報を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="755"/>
         <source>Remove invalid license settings</source>
-        <translation>無効なライセンス設定を削除</translation>
+        <translation type="vanished">無効なライセンス設定を削除</translation>
     </message>
     <message>
         <source>license is not valid:%1</source>
@@ -6899,9 +7270,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">現在ライセンスがありません</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="158"/>
         <source>Issued Date</source>
-        <translation>発行日</translation>
+        <translation type="vanished">発行日</translation>
     </message>
     <message>
         <source>The current license is longer period</source>
@@ -6978,9 +7348,13 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">セッション</translation>
     </message>
     <message>
-        <location filename="../login_dlg.cpp" line="73"/>
         <source>OpenSession is required</source>
-        <translation>OpenSessionが必要です</translation>
+        <translation type="vanished">OpenSessionが必要です</translation>
+    </message>
+    <message>
+        <location filename="../login_dlg.cpp" line="73"/>
+        <source>Open a session first</source>
+        <translation>先にセッションを開いてください</translation>
     </message>
     <message>
         <location filename="../login_dlg.cpp" line="81"/>
@@ -7069,9 +7443,8 @@ Do you want to delete the file and continue?</source>
         <translation>アンロード</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="229"/>
         <source>Unload cryptoki library</source>
-        <translation>cryptokiライブラリをアンロード</translation>
+        <translation type="vanished">cryptokiライブラリをアンロード</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="235"/>
@@ -7196,9 +7569,8 @@ Do you want to delete the file and continue?</source>
         <translation>ECDSA秘密鍵作成</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="154"/>
         <source>Create EDDSA Public Key</source>
-        <translation>EDDSA公開鍵作成</translation>
+        <translation type="vanished">EDDSA公開鍵作成</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="407"/>
@@ -7206,9 +7578,8 @@ Do you want to delete the file and continue?</source>
         <translation>PKCS11 EDDSA公開鍵作成</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="161"/>
         <source>Create EDDSA Private Key</source>
-        <translation>EDDSA秘密鍵作成</translation>
+        <translation type="vanished">EDDSA秘密鍵作成</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="415"/>
@@ -7217,6 +7588,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="476"/>
+        <location filename="../mainwindow.cpp" line="2762"/>
         <location filename="../mainwindows2.cpp" line="217"/>
         <source>Edit Attribute List</source>
         <translation>属性リスト編集</translation>
@@ -7231,14 +7603,12 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">オブジェクト検索</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="280"/>
         <source>HSM Manage</source>
-        <translation>HSM管理</translation>
+        <translation type="vanished">HSM管理</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="581"/>
         <source>HSM Management</source>
-        <translation>HSM管理</translation>
+        <translation type="vanished">HSM管理</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="701"/>
@@ -7303,6 +7673,51 @@ Do you want to delete the file and continue?</source>
         <translation>[%1] は有効なライブラリではありません: %2</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="156"/>
+        <source>Information</source>
+        <translation>情報</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="178"/>
+        <source>Information and Log</source>
+        <translation>情報とログ</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="220"/>
+        <source>Open Cryptoki library</source>
+        <translation>Cryptokiライブラリを開く</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="229"/>
+        <source>Unload Cryptoki library</source>
+        <translation>Cryptokiライブラリをアンロード</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="404"/>
+        <source>Creating an EdDSA public key</source>
+        <translation>EdDSA公開鍵を作成します</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="412"/>
+        <source>Creating an EdDSA private key</source>
+        <translation>EdDSA秘密鍵を作成します</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="704"/>
+        <source>Look up PKCS#11 type names</source>
+        <translation>PKCS#11タイプ名の検索</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="720"/>
+        <source>Cryptographic Algorithm Validation Program</source>
+        <translation>暗号アルゴリズム検証プログラム(CAVP)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="766"/>
+        <source>Pause log</source>
+        <translation>ログ一時停止</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="774"/>
         <source>CryptokiStudio Settings</source>
         <translation>CryptokiStudio設定</translation>
@@ -7311,6 +7726,21 @@ Do you want to delete the file and continue?</source>
         <location filename="../mainwindow.cpp" line="789"/>
         <source>CryptokiStudio manual</source>
         <translation>CryptokiStudioマニュアル</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="795"/>
+        <source>Report a Bug or Issue</source>
+        <translation>バグまたは問題を報告</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="801"/>
+        <source>Q&amp;A</source>
+        <translation>Q&amp;A</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="804"/>
+        <source>Questions and Answers</source>
+        <translation>質問と回答</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="807"/>
@@ -7515,6 +7945,8 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="645"/>
+        <location filename="../mainwindow.cpp" line="648"/>
+        <location filename="../mainwindows2.cpp" line="308"/>
         <source>Initialize Token</source>
         <translation>トークン初期化</translation>
     </message>
@@ -7592,38 +8024,66 @@ Do you want to delete the file and continue?</source>
         <translation>表示(&amp;V)</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="18"/>
         <source>File ToolBar</source>
+        <translation type="vanished">ファイルツールバー</translation>
+    </message>
+    <message>
+        <source>Module ToolBar</source>
+        <translation type="vanished">モジュールツールバー</translation>
+    </message>
+    <message>
+        <source>Object ToolBar</source>
+        <translation type="vanished">オブジェクトツールバー</translation>
+    </message>
+    <message>
+        <source>Cryptogram ToolBar</source>
+        <translation type="vanished">暗号ツールバー</translation>
+    </message>
+    <message>
+        <source>Import ToolBar</source>
+        <translation type="vanished">インポートツールバー</translation>
+    </message>
+    <message>
+        <source>Tools ToolBar</source>
+        <translation type="vanished">ツールツールバー</translation>
+    </message>
+    <message>
+        <source>Help ToolBar</source>
+        <translation type="vanished">ヘルプツールバー</translation>
+    </message>
+    <message>
+        <location filename="../mainwindows2.cpp" line="18"/>
+        <source>File Toolbar</source>
         <translation>ファイルツールバー</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="21"/>
-        <source>Module ToolBar</source>
+        <source>Module Toolbar</source>
         <translation>モジュールツールバー</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="22"/>
-        <source>Object ToolBar</source>
+        <source>Object Toolbar</source>
         <translation>オブジェクトツールバー</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="23"/>
-        <source>Cryptogram ToolBar</source>
+        <source>Cryptography Toolbar</source>
         <translation>暗号ツールバー</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="24"/>
-        <source>Import ToolBar</source>
+        <source>Import Toolbar</source>
         <translation>インポートツールバー</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="25"/>
-        <source>Tools ToolBar</source>
+        <source>Tools Toolbar</source>
         <translation>ツールツールバー</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="26"/>
-        <source>Help ToolBar</source>
+        <source>Help Toolbar</source>
         <translation>ヘルプツールバー</translation>
     </message>
     <message>
@@ -7637,6 +8097,16 @@ Do you want to delete the file and continue?</source>
         <translation>開く</translation>
     </message>
     <message>
+        <location filename="../mainwindows2.cpp" line="154"/>
+        <source>Create EdDSA Public Key</source>
+        <translation>EdDSA公開鍵作成</translation>
+    </message>
+    <message>
+        <location filename="../mainwindows2.cpp" line="161"/>
+        <source>Create EdDSA Private Key</source>
+        <translation>EdDSA秘密鍵作成</translation>
+    </message>
+    <message>
         <location filename="../mainwindows2.cpp" line="182"/>
         <source>Create PQC Public Key</source>
         <translation>PQC公開鍵作成</translation>
@@ -7645,6 +8115,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../mainwindows2.cpp" line="189"/>
         <source>Create PQC Private Key</source>
         <translation>PQC秘密鍵作成</translation>
+    </message>
+    <message>
+        <location filename="../mainwindows2.cpp" line="1229"/>
+        <source>Reset the toolbar to its default layout?</source>
+        <translation>ツールバーを既定のレイアウトに戻しますか?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="460"/>
@@ -7702,9 +8177,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">秘密鍵インポート</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="308"/>
         <source>Init Token</source>
-        <translation>トークン初期化</translation>
+        <translation type="vanished">トークン初期化</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="653"/>
@@ -7728,9 +8202,8 @@ Do you want to delete the file and continue?</source>
         <translation>初期状態</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="1229"/>
         <source>Would you like to change to the initial toolbar view?</source>
-        <translation>ツールバーが初期状態に戻されました。適用するために再起動しますか?</translation>
+        <translation type="vanished">ツールバーが初期状態に戻されました。適用するために再起動しますか?</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="1240"/>
@@ -7793,9 +8266,8 @@ Do you want to delete the file and continue?</source>
         <translation>署名</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="156"/>
         <source>information</source>
-        <translation>情報</translation>
+        <translation type="vanished">情報</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="212"/>
@@ -7803,9 +8275,8 @@ Do you want to delete the file and continue?</source>
         <translation>新しいウィンドウを開く</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="220"/>
         <source>Open cryptoki library</source>
-        <translation>Cryptokiライブラリを開く</translation>
+        <translation type="vanished">Cryptokiライブラリを開く</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="264"/>
@@ -7871,6 +8342,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="366"/>
+        <location filename="../mainwindow.cpp" line="455"/>
         <source>PKCS11 C_CreateObject</source>
         <translation>PKCS11 C_CreateObject</translation>
     </message>
@@ -7933,9 +8405,8 @@ Do you want to delete the file and continue?</source>
         <translation>PKCS11 PQC秘密鍵作成</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="455"/>
         <source>PKCS11 C_CreateKey</source>
-        <translation>PKCS11 C_CreateKey</translation>
+        <translation type="vanished">PKCS11 C_CreateKey</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="463"/>
@@ -7971,6 +8442,8 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="578"/>
+        <location filename="../mainwindow.cpp" line="581"/>
+        <location filename="../mainwindows2.cpp" line="280"/>
         <source>HSM Manager</source>
         <translation>HSMマネージャー</translation>
     </message>
@@ -7980,9 +8453,8 @@ Do you want to delete the file and continue?</source>
         <translation>秘密鍵インポート</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="648"/>
         <source>Initialize token</source>
-        <translation>トークン初期化</translation>
+        <translation type="vanished">トークン初期化</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="680"/>
@@ -8000,9 +8472,8 @@ Do you want to delete the file and continue?</source>
         <translation>導出鍵</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="704"/>
         <source>Type name information</source>
-        <translation>タイプ名情報</translation>
+        <translation type="vanished">タイプ名情報</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="712"/>
@@ -8016,9 +8487,8 @@ Do you want to delete the file and continue?</source>
         <translation>CAVP</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="720"/>
         <source>Cryptography Algorithm Validation Program</source>
-        <translation>Cryptography Algorithm Valication Program</translation>
+        <translation type="vanished">Cryptography Algorithm Valication Program</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="755"/>
@@ -8030,7 +8500,7 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ログ</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3373"/>
+        <location filename="../mainwindow.cpp" line="3370"/>
         <source>Mechanism</source>
         <translation>アルゴリズム</translation>
     </message>
@@ -8040,14 +8510,12 @@ Do you want to delete the file and continue?</source>
         <translation>本当に終了しますか?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="404"/>
         <source>Creating an EDDSA Public key</source>
-        <translation>EDDSA公開鍵作成</translation>
+        <translation type="vanished">EDDSA公開鍵作成</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="412"/>
         <source>Creating an EDDSA Private key</source>
-        <translation>EDDSA秘密鍵作成</translation>
+        <translation type="vanished">EDDSA秘密鍵作成</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="763"/>
@@ -8090,9 +8558,8 @@ Do you want to delete the file and continue?</source>
         <translation>オブジェクト表示</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2762"/>
         <source>Edit AttributeList</source>
-        <translation>属性リスト編集</translation>
+        <translation type="vanished">属性リスト編集</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2769"/>
@@ -8100,84 +8567,80 @@ Do you want to delete the file and continue?</source>
         <translation>証明書エクスポート</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2776"/>
         <source>Export PublicKey</source>
-        <translation>公開鍵エクスポート</translation>
+        <translation type="vanished">公開鍵エクスポート</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2777"/>
         <source>View PublicKey</source>
-        <translation>公開鍵表示</translation>
+        <translation type="vanished">公開鍵表示</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2784"/>
         <source>Export PrivateKey</source>
-        <translation>秘密鍵エクスポート</translation>
+        <translation type="vanished">秘密鍵エクスポート</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2785"/>
         <source>View PrivateKey</source>
-        <translation>秘密鍵表示</translation>
+        <translation type="vanished">秘密鍵表示</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3373"/>
+        <location filename="../mainwindow.cpp" line="3370"/>
         <source>MinSize</source>
         <translation>最小サイズ</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3373"/>
+        <location filename="../mainwindow.cpp" line="3370"/>
         <source>MaxSize</source>
         <translation>最大サイズ</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3373"/>
+        <location filename="../mainwindow.cpp" line="3370"/>
         <source>Flags</source>
         <translation>フラグ</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3522"/>
+        <location filename="../mainwindow.cpp" line="3519"/>
         <source>Class</source>
         <translation>クラス</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3522"/>
+        <location filename="../mainwindow.cpp" line="3519"/>
         <source>Object Size</source>
         <translation>オブジェクトサイズ</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3522"/>
-        <location filename="../mainwindow.cpp" line="4906"/>
-        <location filename="../mainwindow.cpp" line="4987"/>
-        <location filename="../mainwindow.cpp" line="5054"/>
-        <location filename="../mainwindow.cpp" line="5121"/>
-        <location filename="../mainwindow.cpp" line="5188"/>
+        <location filename="../mainwindow.cpp" line="3519"/>
+        <location filename="../mainwindow.cpp" line="4903"/>
+        <location filename="../mainwindow.cpp" line="4984"/>
+        <location filename="../mainwindow.cpp" line="5051"/>
+        <location filename="../mainwindow.cpp" line="5118"/>
+        <location filename="../mainwindow.cpp" line="5185"/>
         <source>Handle</source>
         <translation>ハンドル</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3777"/>
-        <location filename="../mainwindow.cpp" line="3878"/>
-        <location filename="../mainwindow.cpp" line="3980"/>
-        <location filename="../mainwindow.cpp" line="4078"/>
-        <location filename="../mainwindow.cpp" line="4162"/>
-        <location filename="../mainwindow.cpp" line="4906"/>
-        <location filename="../mainwindow.cpp" line="4987"/>
-        <location filename="../mainwindow.cpp" line="5054"/>
-        <location filename="../mainwindow.cpp" line="5121"/>
-        <location filename="../mainwindow.cpp" line="5188"/>
+        <location filename="../mainwindow.cpp" line="3774"/>
+        <location filename="../mainwindow.cpp" line="3875"/>
+        <location filename="../mainwindow.cpp" line="3977"/>
+        <location filename="../mainwindow.cpp" line="4075"/>
+        <location filename="../mainwindow.cpp" line="4159"/>
+        <location filename="../mainwindow.cpp" line="4903"/>
+        <location filename="../mainwindow.cpp" line="4984"/>
+        <location filename="../mainwindow.cpp" line="5051"/>
+        <location filename="../mainwindow.cpp" line="5118"/>
+        <location filename="../mainwindow.cpp" line="5185"/>
         <source>Label</source>
         <translation>ラベル</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3373"/>
-        <location filename="../mainwindow.cpp" line="3777"/>
-        <location filename="../mainwindow.cpp" line="3878"/>
-        <location filename="../mainwindow.cpp" line="3980"/>
-        <location filename="../mainwindow.cpp" line="4078"/>
-        <location filename="../mainwindow.cpp" line="4906"/>
-        <location filename="../mainwindow.cpp" line="4987"/>
-        <location filename="../mainwindow.cpp" line="5054"/>
-        <location filename="../mainwindow.cpp" line="5121"/>
+        <location filename="../mainwindow.cpp" line="3370"/>
+        <location filename="../mainwindow.cpp" line="3774"/>
+        <location filename="../mainwindow.cpp" line="3875"/>
+        <location filename="../mainwindow.cpp" line="3977"/>
+        <location filename="../mainwindow.cpp" line="4075"/>
+        <location filename="../mainwindow.cpp" line="4903"/>
+        <location filename="../mainwindow.cpp" line="4984"/>
+        <location filename="../mainwindow.cpp" line="5051"/>
+        <location filename="../mainwindow.cpp" line="5118"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
@@ -8197,27 +8660,47 @@ Do you want to delete the file and continue?</source>
         <translation>ログ記録を停止します</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3777"/>
-        <location filename="../mainwindow.cpp" line="4906"/>
+        <location filename="../mainwindow.cpp" line="2776"/>
+        <source>Export Public Key</source>
+        <translation>公開鍵エクスポート</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2777"/>
+        <source>View Public Key</source>
+        <translation>公開鍵表示</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2784"/>
+        <source>Export Private Key</source>
+        <translation>秘密鍵エクスポート</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2785"/>
+        <source>View Private Key</source>
+        <translation>秘密鍵表示</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="3774"/>
+        <location filename="../mainwindow.cpp" line="4903"/>
         <source>Subject</source>
         <translation>主体者</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3777"/>
-        <location filename="../mainwindow.cpp" line="3878"/>
-        <location filename="../mainwindow.cpp" line="3980"/>
-        <location filename="../mainwindow.cpp" line="4078"/>
-        <location filename="../mainwindow.cpp" line="4162"/>
+        <location filename="../mainwindow.cpp" line="3774"/>
+        <location filename="../mainwindow.cpp" line="3875"/>
+        <location filename="../mainwindow.cpp" line="3977"/>
+        <location filename="../mainwindow.cpp" line="4075"/>
+        <location filename="../mainwindow.cpp" line="4159"/>
         <source>Object</source>
         <translation>対象</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3878"/>
-        <location filename="../mainwindow.cpp" line="3980"/>
-        <location filename="../mainwindow.cpp" line="4078"/>
-        <location filename="../mainwindow.cpp" line="4987"/>
-        <location filename="../mainwindow.cpp" line="5054"/>
-        <location filename="../mainwindow.cpp" line="5121"/>
+        <location filename="../mainwindow.cpp" line="3875"/>
+        <location filename="../mainwindow.cpp" line="3977"/>
+        <location filename="../mainwindow.cpp" line="4075"/>
+        <location filename="../mainwindow.cpp" line="4984"/>
+        <location filename="../mainwindow.cpp" line="5051"/>
+        <location filename="../mainwindow.cpp" line="5118"/>
         <source>KeyType</source>
         <translation>鍵タイプ</translation>
     </message>
@@ -8270,9 +8753,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">暗号化</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="178"/>
         <source>Information And Log Window</source>
-        <translation>情報とログウィンドウ</translation>
+        <translation type="vanished">情報とログウィンドウ</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="168"/>
@@ -8300,25 +8782,21 @@ Do you want to delete the file and continue?</source>
         <translation>ログクリア</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="766"/>
         <source>Halt log</source>
-        <translation>ログ停止</translation>
+        <translation type="vanished">ログ停止</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="795"/>
         <location filename="../mainwindow.cpp" line="798"/>
         <source>Bug or Issue Report</source>
         <translation>バグまたは問題の報告</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="801"/>
         <source>Q and A</source>
-        <translation>質問する</translation>
+        <translation type="vanished">質問する</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="804"/>
         <source>Question and Answer</source>
-        <translation>質問と回答</translation>
+        <translation type="vanished">質問と回答</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="779"/>
@@ -8331,14 +8809,14 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ライセンスが変更されました。適用するために再起動しますか?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4162"/>
-        <location filename="../mainwindow.cpp" line="5188"/>
+        <location filename="../mainwindow.cpp" line="4159"/>
+        <location filename="../mainwindow.cpp" line="5185"/>
         <source>Application</source>
         <translation>アプリケーション</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4162"/>
-        <location filename="../mainwindow.cpp" line="5188"/>
+        <location filename="../mainwindow.cpp" line="4159"/>
+        <location filename="../mainwindow.cpp" line="5185"/>
         <source>ObjectID</source>
         <translation>オブジェクトID</translation>
     </message>
@@ -8526,8 +9004,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../make_csr_dlg.cpp" line="460"/>
-        <source>Enter DN</source>
+        <source>Enter a DN</source>
         <translation>DNを入力してください</translation>
+    </message>
+    <message>
+        <source>Enter DN</source>
+        <translation type="vanished">DNを入力してください</translation>
     </message>
     <message>
         <source>Insert DN</source>
@@ -8568,34 +9050,34 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ライセンスが無効です: %1</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="315"/>
+        <location filename="../man_applet.cpp" line="314"/>
         <source>There is an invalid format character: %1</source>
         <translation>不正な文字形式があります: %1</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="350"/>
-        <location filename="../man_applet.cpp" line="365"/>
+        <location filename="../man_applet.cpp" line="361"/>
+        <location filename="../man_applet.cpp" line="376"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="375"/>
-        <location filename="../man_applet.cpp" line="389"/>
-        <location filename="../man_applet.cpp" line="405"/>
-        <location filename="../man_applet.cpp" line="429"/>
+        <location filename="../man_applet.cpp" line="386"/>
+        <location filename="../man_applet.cpp" line="400"/>
+        <location filename="../man_applet.cpp" line="416"/>
+        <location filename="../man_applet.cpp" line="440"/>
         <source>Yes</source>
         <translation>はい</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="376"/>
-        <location filename="../man_applet.cpp" line="406"/>
-        <location filename="../man_applet.cpp" line="430"/>
+        <location filename="../man_applet.cpp" line="387"/>
+        <location filename="../man_applet.cpp" line="417"/>
+        <location filename="../man_applet.cpp" line="441"/>
         <source>No</source>
         <translation>いいえ</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="390"/>
-        <location filename="../man_applet.cpp" line="407"/>
+        <location filename="../man_applet.cpp" line="401"/>
+        <location filename="../man_applet.cpp" line="418"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
@@ -8894,14 +9376,22 @@ Do you want to delete the file and continue?</source>
 <context>
     <name>NewPasswdDlg</name>
     <message>
-        <location filename="../new_passwd_dlg.ui" line="14"/>
         <source>New Password Window</source>
-        <translation>新しいパスワードウィンドウ</translation>
+        <translation type="vanished">新しいパスワードウィンドウ</translation>
+    </message>
+    <message>
+        <source>New Password Input</source>
+        <translation type="vanished">新しいパスワード入力</translation>
+    </message>
+    <message>
+        <location filename="../new_passwd_dlg.ui" line="14"/>
+        <source>New Password</source>
+        <translation>新しいパスワード</translation>
     </message>
     <message>
         <location filename="../new_passwd_dlg.ui" line="22"/>
-        <source>New Password Input</source>
-        <translation>新しいパスワード入力</translation>
+        <source>Enter New Password</source>
+        <translation>新しいパスワードを入力</translation>
     </message>
     <message>
         <location filename="../new_passwd_dlg.ui" line="66"/>
@@ -8930,8 +9420,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../new_passwd_dlg.cpp" line="44"/>
-        <source>Enter a confirm password</source>
+        <source>Confirm the password</source>
         <translation>確認用パスワードを入力してください</translation>
+    </message>
+    <message>
+        <source>Enter a confirm password</source>
+        <translation type="vanished">確認用パスワードを入力してください</translation>
     </message>
     <message>
         <location filename="../new_passwd_dlg.cpp" line="50"/>
@@ -9040,14 +9534,8 @@ Do you want to delete the file and continue?</source>
         <translation>属性のみ</translation>
     </message>
     <message>
-        <location filename="../object_view_dlg.cpp" line="126"/>
-        <location filename="../object_view_dlg.cpp" line="127"/>
-        <location filename="../object_view_dlg.cpp" line="128"/>
-        <location filename="../object_view_dlg.cpp" line="345"/>
-        <location filename="../object_view_dlg.cpp" line="346"/>
-        <location filename="../object_view_dlg.cpp" line="347"/>
         <source>NA</source>
-        <translation>NA</translation>
+        <translation type="vanished">NA</translation>
     </message>
     <message>
         <location filename="../object_view_dlg.cpp" line="140"/>
@@ -9066,14 +9554,12 @@ Do you want to delete the file and continue?</source>
         <translation>編集</translation>
     </message>
     <message>
-        <location filename="../object_view_dlg.cpp" line="519"/>
         <source>%1 Detail Information</source>
-        <translation>%1 詳細情報</translation>
+        <translation type="vanished">%1 詳細情報</translation>
     </message>
     <message>
-        <location filename="../object_view_dlg.cpp" line="591"/>
         <source>Certificate Common</source>
-        <translation>証明書一般</translation>
+        <translation type="vanished">証明書一般</translation>
     </message>
     <message>
         <location filename="../object_view_dlg.cpp" line="616"/>
@@ -9081,7 +9567,11 @@ Do you want to delete the file and continue?</source>
         <translation>X509証明書</translation>
     </message>
     <message>
-        <location filename="../object_view_dlg.cpp" line="652"/>
+        <location filename="../object_view_dlg.cpp" line="821"/>
+        <source>EdDSA (Edwards) Public Key</source>
+        <translation>EdDSA (Edwards) 公開鍵</translation>
+    </message>
+    <message>
         <location filename="../object_view_dlg.cpp" line="862"/>
         <location filename="../object_view_dlg.cpp" line="1069"/>
         <source>Key Common</source>
@@ -9091,6 +9581,31 @@ Do you want to delete the file and continue?</source>
         <location filename="../object_view_dlg.cpp" line="677"/>
         <source>Public Key</source>
         <translation>公開鍵</translation>
+    </message>
+    <message>
+        <location filename="../object_view_dlg.cpp" line="126"/>
+        <location filename="../object_view_dlg.cpp" line="127"/>
+        <location filename="../object_view_dlg.cpp" line="128"/>
+        <location filename="../object_view_dlg.cpp" line="345"/>
+        <location filename="../object_view_dlg.cpp" line="346"/>
+        <location filename="../object_view_dlg.cpp" line="347"/>
+        <source>N/A</source>
+        <translation>該当なし</translation>
+    </message>
+    <message>
+        <location filename="../object_view_dlg.cpp" line="519"/>
+        <source>%1 Details</source>
+        <translation>%1 詳細</translation>
+    </message>
+    <message>
+        <location filename="../object_view_dlg.cpp" line="591"/>
+        <source>Common Certificate Attributes</source>
+        <translation>証明書共通属性</translation>
+    </message>
+    <message>
+        <location filename="../object_view_dlg.cpp" line="652"/>
+        <source>Common Key Attributes</source>
+        <translation>鍵共通属性</translation>
     </message>
     <message>
         <location filename="../object_view_dlg.cpp" line="707"/>
@@ -9113,9 +9628,8 @@ Do you want to delete the file and continue?</source>
         <translation>DH公開鍵</translation>
     </message>
     <message>
-        <location filename="../object_view_dlg.cpp" line="821"/>
         <source>EC_EDWARDS Public Key</source>
-        <translation>EC_EDWARDS公開鍵</translation>
+        <translation type="vanished">EC_EDWARDS公開鍵</translation>
     </message>
     <message>
         <location filename="../object_view_dlg.cpp" line="887"/>
@@ -9220,6 +9734,11 @@ Do you want to delete the file and continue?</source>
         <source>OpenSession execution failure [%1:%2]</source>
         <translation>OpenSession実行失敗 [%1:%2]</translation>
     </message>
+    <message>
+        <location filename="../open_session_dlg.cpp" line="100"/>
+        <source>WaitForSlotEvent Ret: %1</source>
+        <translation>WaitForSlotEvent 結果: %1</translation>
+    </message>
 </context>
 <context>
     <name>OperStateDlg</name>
@@ -9230,6 +9749,7 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../oper_state_dlg.ui" line="14"/>
         <location filename="../oper_state_dlg.ui" line="48"/>
+        <location filename="../oper_state_dlg.ui" line="213"/>
         <source>Operation State</source>
         <translation>オペレーション状態</translation>
     </message>
@@ -9279,9 +9799,8 @@ Do you want to delete the file and continue?</source>
         <translation>オペレーション状態の取得</translation>
     </message>
     <message>
-        <location filename="../oper_state_dlg.ui" line="213"/>
         <source>Oper State</source>
-        <translation>オペレーション状態</translation>
+        <translation type="vanished">オペレーション状態</translation>
     </message>
     <message>
         <source>    s</source>
@@ -9303,9 +9822,19 @@ Do you want to delete the file and continue?</source>
         <translation>16進数値</translation>
     </message>
     <message>
+        <location filename="../oper_state_dlg.cpp" line="75"/>
+        <source>GetFunctionStatus: %1</source>
+        <translation>GetFunctionStatus: %1</translation>
+    </message>
+    <message>
         <location filename="../oper_state_dlg.cpp" line="80"/>
         <source>GetFunctionStatus execution successful</source>
         <translation>GetFunctionStatus実行成功</translation>
+    </message>
+    <message>
+        <location filename="../oper_state_dlg.cpp" line="93"/>
+        <source>CancelFunction: %1</source>
+        <translation>CancelFunction: %1</translation>
     </message>
     <message>
         <location filename="../oper_state_dlg.cpp" line="98"/>
@@ -9313,9 +9842,19 @@ Do you want to delete the file and continue?</source>
         <translation>CancelFunction実行成功</translation>
     </message>
     <message>
+        <location filename="../oper_state_dlg.cpp" line="118"/>
+        <source>GetOperationState: %1</source>
+        <translation>GetOperationState: %1</translation>
+    </message>
+    <message>
         <location filename="../oper_state_dlg.cpp" line="139"/>
         <source>Enter a state</source>
         <translation>状態値を入力してください</translation>
+    </message>
+    <message>
+        <location filename="../oper_state_dlg.cpp" line="156"/>
+        <source>SetOperationState: %1</source>
+        <translation>SetOperationState: %1</translation>
     </message>
     <message>
         <location filename="../oper_state_dlg.cpp" line="160"/>
@@ -9378,9 +9917,13 @@ Do you want to delete the file and continue?</source>
         <translation>Coefficient(IQMP)</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.ui" line="837"/>
         <source>Modules(N)</source>
-        <translation>Modules(N)</translation>
+        <translation type="vanished">Modules(N)</translation>
+    </message>
+    <message>
+        <location filename="../pri_key_info_dlg.ui" line="837"/>
+        <source>Modulus(N)</source>
+        <translation>Modulus(N)</translation>
     </message>
     <message>
         <location filename="../pri_key_info_dlg.ui" line="1033"/>
@@ -9444,6 +9987,21 @@ Do you want to delete the file and continue?</source>
         <translation>Raw</translation>
     </message>
     <message>
+        <location filename="../pri_key_info_dlg.ui" line="2498"/>
+        <source>Raw Private Key</source>
+        <translation>Raw秘密鍵</translation>
+    </message>
+    <message>
+        <location filename="../pri_key_info_dlg.ui" line="2632"/>
+        <source>Raw Public Key</source>
+        <translation>Raw公開鍵</translation>
+    </message>
+    <message>
+        <location filename="../pri_key_info_dlg.ui" line="2714"/>
+        <source>Check Public Key</source>
+        <translation>公開鍵確認</translation>
+    </message>
+    <message>
         <location filename="../pri_key_info_dlg.ui" line="2748"/>
         <source>Export</source>
         <translation>エクスポート</translation>
@@ -9463,19 +10021,16 @@ Do you want to delete the file and continue?</source>
         <translation>名前</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.ui" line="2498"/>
         <source>Raw PrivateKey</source>
-        <translation>Raw秘密鍵</translation>
+        <translation type="vanished">Raw秘密鍵</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.ui" line="2632"/>
         <source>Raw PublicKey</source>
-        <translation>Raw公開鍵</translation>
+        <translation type="vanished">Raw公開鍵</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.ui" line="2714"/>
         <source>Check PublicKey</source>
-        <translation>公開鍵チェック</translation>
+        <translation type="vanished">公開鍵チェック</translation>
     </message>
     <message>
         <source>Key Information</source>
@@ -9487,17 +10042,29 @@ Do you want to delete the file and continue?</source>
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="978"/>
         <source>PublicKey is valid</source>
+        <translation type="vanished">公開鍵は有効です</translation>
+    </message>
+    <message>
+        <source>PublicKey is invalid</source>
+        <translation type="vanished">公開鍵は無効です</translation>
+    </message>
+    <message>
+        <location filename="../pri_key_info_dlg.cpp" line="978"/>
+        <source>The public key is valid</source>
         <translation>公開鍵は有効です</translation>
     </message>
     <message>
         <location filename="../pri_key_info_dlg.cpp" line="980"/>
-        <source>PublicKey is invalid</source>
+        <source>The public key is invalid</source>
         <translation>公開鍵は無効です</translation>
     </message>
     <message>
         <location filename="../pri_key_info_dlg.cpp" line="1146"/>
+        <source>Private key algorithm(%1) is not supported</source>
+        <translation>(%1) 秘密鍵アルゴリズムはサポートしていません</translation>
+    </message>
+    <message>
         <location filename="../pri_key_info_dlg.cpp" line="1301"/>
         <source>Private key algorithm(%1) not supported</source>
         <translation>(%1) 秘密鍵アルゴリズムはサポートしていません</translation>
@@ -9526,106 +10093,114 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">すべてのファイル(*.*)</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="446"/>
         <source>Cert Files</source>
-        <translation>証明書ファイル</translation>
+        <translation type="vanished">証明書ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="451"/>
+        <location filename="../man_applet.cpp" line="462"/>
         <source>CRL Files</source>
         <translation>CRLファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="456"/>
+        <location filename="../man_applet.cpp" line="467"/>
         <source>CSR Files</source>
         <translation>CSRファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="461"/>
-        <location filename="../man_applet.cpp" line="521"/>
+        <location filename="../man_applet.cpp" line="532"/>
         <source>PrivateKey Files</source>
         <translation>秘密鍵ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="467"/>
+        <location filename="../man_applet.cpp" line="478"/>
         <source>DLL Files</source>
         <translation>DLLファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="470"/>
+        <location filename="../man_applet.cpp" line="457"/>
+        <source>Certificate Files</source>
+        <translation>証明書ファイル</translation>
+    </message>
+    <message>
+        <location filename="../man_applet.cpp" line="472"/>
+        <source>Private Key Files</source>
+        <translation>秘密鍵ファイル</translation>
+    </message>
+    <message>
+        <location filename="../man_applet.cpp" line="481"/>
         <source>SO Files</source>
         <translation>SOファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="476"/>
+        <location filename="../man_applet.cpp" line="487"/>
         <source>Text Files</source>
         <translation>テキストファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="481"/>
+        <location filename="../man_applet.cpp" line="492"/>
         <source>BER Files</source>
         <translation>BERファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="486"/>
+        <location filename="../man_applet.cpp" line="497"/>
         <source>Config Files</source>
         <translation>設定ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="491"/>
-        <location filename="../man_applet.cpp" line="529"/>
+        <location filename="../man_applet.cpp" line="502"/>
+        <location filename="../man_applet.cpp" line="540"/>
         <source>PFX Files</source>
         <translation>PFXファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="496"/>
+        <location filename="../man_applet.cpp" line="507"/>
         <source>Binary Files</source>
         <translation>バイナリファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="501"/>
+        <location filename="../man_applet.cpp" line="512"/>
         <source>PKCS7 Files</source>
         <translation>PKCS7ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="506"/>
+        <location filename="../man_applet.cpp" line="517"/>
         <source>JSON Files</source>
         <translation>JSONファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="511"/>
+        <location filename="../man_applet.cpp" line="522"/>
         <source>License Files</source>
         <translation>ライセンスファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="516"/>
+        <location filename="../man_applet.cpp" line="527"/>
         <source>DH Parameter Files</source>
         <translation>DHパラメータファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="525"/>
+        <location filename="../man_applet.cpp" line="536"/>
         <source>PKCS8 Files</source>
         <translation>PKCS7ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="534"/>
+        <location filename="../man_applet.cpp" line="545"/>
         <source>All Files (*.*)</source>
         <translation>すべてのファイル(*.*)</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="630"/>
-        <location filename="../man_applet.cpp" line="655"/>
+        <location filename="../man_applet.cpp" line="641"/>
+        <location filename="../man_applet.cpp" line="666"/>
         <source>Open %1</source>
         <translation>%1を開く</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="680"/>
-        <location filename="../man_applet.cpp" line="710"/>
+        <location filename="../man_applet.cpp" line="691"/>
+        <location filename="../man_applet.cpp" line="721"/>
         <source>Save %1</source>
         <translation>%1を保存</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="731"/>
+        <location filename="../man_applet.cpp" line="742"/>
         <source>Open Directory</source>
         <translation>ディレクトリを開く</translation>
     </message>
@@ -9675,14 +10250,22 @@ Do you want to delete the file and continue?</source>
         <translation>DER PKCS8情報 (*.pk8)</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="42"/>
         <source>PEM PKCS8 Encrypt (*.key)</source>
-        <translation>PEM PKCS8暗号化 (*.pk8)</translation>
+        <translation type="vanished">PEM PKCS8暗号化 (*.pk8)</translation>
+    </message>
+    <message>
+        <source>DER PKCS8 Encrypt (*.der)</source>
+        <translation type="vanished">DER PKCS8暗号化 (*.pk8)</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="42"/>
+        <source>PEM PKCS8 Encrypted (*.key)</source>
+        <translation>PEM PKCS8 暗号化 (*.key)</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="44"/>
-        <source>DER PKCS8 Encrypt (*.der)</source>
-        <translation>DER PKCS8暗号化 (*.pk8)</translation>
+        <source>DER PKCS8 Encrypted (*.der)</source>
+        <translation>DER PKCS8 暗号化 (*.der)</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="46"/>
@@ -9808,9 +10391,8 @@ Do you want to delete the file and continue?</source>
         <translation>Seed設定</translation>
     </message>
     <message>
-        <location filename="../rand_dlg.ui" line="342"/>
         <source>Random length</source>
-        <translation>ランダム長</translation>
+        <translation type="vanished">ランダム長</translation>
     </message>
     <message>
         <source>Session</source>
@@ -9836,6 +10418,21 @@ Do you want to delete the file and continue?</source>
         <translation>スロット情報</translation>
     </message>
     <message>
+        <location filename="../rand_dlg.ui" line="272"/>
+        <source>Clear Seed</source>
+        <translation>Seedクリア</translation>
+    </message>
+    <message>
+        <location filename="../rand_dlg.ui" line="342"/>
+        <source>Random Length</source>
+        <translation>ランダム長</translation>
+    </message>
+    <message>
+        <location filename="../rand_dlg.ui" line="459"/>
+        <source>Clear Random</source>
+        <translation>ランダムクリア</translation>
+    </message>
+    <message>
         <location filename="../rand_dlg.ui" line="466"/>
         <source>Generate Random</source>
         <translation>ランダム生成</translation>
@@ -9851,14 +10448,12 @@ Do you want to delete the file and continue?</source>
         <translation>SEEDタイプ</translation>
     </message>
     <message>
-        <location filename="../rand_dlg.ui" line="272"/>
         <source>Seed Clear</source>
-        <translation>SEEDクリア</translation>
+        <translation type="vanished">SEEDクリア</translation>
     </message>
     <message>
-        <location filename="../rand_dlg.ui" line="459"/>
         <source>Random Clear</source>
-        <translation>ランダムクリア</translation>
+        <translation type="vanished">ランダムクリア</translation>
     </message>
     <message>
         <location filename="../rand_dlg.cpp" line="33"/>
@@ -9866,8 +10461,12 @@ Do you want to delete the file and continue?</source>
         <translation>16進数値</translation>
     </message>
     <message>
-        <location filename="../rand_dlg.cpp" line="86"/>
         <source>Please enter length</source>
+        <translation type="vanished">長さを入力してください</translation>
+    </message>
+    <message>
+        <location filename="../rand_dlg.cpp" line="86"/>
+        <source>Please enter a length</source>
         <translation>長さを入力してください</translation>
     </message>
     <message>
@@ -9996,14 +10595,12 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Set PIN</translation>
     </message>
     <message>
-        <location filename="../set_pin_dlg.cpp" line="61"/>
         <source>Please enter old PIN</source>
-        <translation>旧PINを入力してください</translation>
+        <translation type="vanished">旧PINを入力してください</translation>
     </message>
     <message>
-        <location filename="../set_pin_dlg.cpp" line="69"/>
         <source>Please enter new PIN</source>
-        <translation>新しいPINを入力してください</translation>
+        <translation type="vanished">新しいPINを入力してください</translation>
     </message>
     <message>
         <location filename="../set_pin_dlg.cpp" line="77"/>
@@ -10013,6 +10610,16 @@ Do you want to delete the file and continue?</source>
     <message>
         <source>New PIN and PIN confirm values are different</source>
         <translation type="vanished">新しいPINと確認用PINが異なります</translation>
+    </message>
+    <message>
+        <location filename="../set_pin_dlg.cpp" line="61"/>
+        <source>Please enter the current PIN</source>
+        <translation>現在のPINを入力してください</translation>
+    </message>
+    <message>
+        <location filename="../set_pin_dlg.cpp" line="69"/>
+        <source>Please enter a new PIN</source>
+        <translation>新しいPINを入力してください</translation>
     </message>
     <message>
         <location filename="../set_pin_dlg.cpp" line="107"/>
@@ -10038,19 +10645,16 @@ Do you want to delete the file and continue?</source>
         <translation>自動アップデートチェック</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="37"/>
         <source>Use log tab at startup</source>
-        <translation>起動時にログタブを使用</translation>
+        <translation type="vanished">起動時にログタブを使用</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="87"/>
         <source>Find Max Objects</source>
-        <translation>検索最大オブジェクト数</translation>
+        <translation type="vanished">検索最大オブジェクト数</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="94"/>
         <source>Counts</source>
-        <translation>回数</translation>
+        <translation type="vanished">回数</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="140"/>
@@ -10058,9 +10662,8 @@ Do you want to delete the file and continue?</source>
         <translation>再起動が必要です</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="162"/>
         <source>Display object valid values</source>
-        <translation>有効なオブジェクト値を表示</translation>
+        <translation type="vanished">有効なオブジェクト値を表示</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="183"/>
@@ -10082,6 +10685,16 @@ Do you want to delete the file and continue?</source>
         <translation>Hex値の幅を固定</translation>
     </message>
     <message>
+        <location filename="../settings_dlg.ui" line="359"/>
+        <source>Size of each file read (chunk size)</source>
+        <translation>ファイルを一度に読み込むサイズ(チャンクサイズ)</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.ui" line="366"/>
+        <source>File Read Chunk Size</source>
+        <translation>ファイル読み込みチャンクサイズ</translation>
+    </message>
+    <message>
         <location filename="../settings_dlg.ui" line="420"/>
         <source>OK</source>
         <translation>OK</translation>
@@ -10097,9 +10710,13 @@ Do you want to delete the file and continue?</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.cpp" line="75"/>
         <source>This font(%1) is not available</source>
-        <translation>このフォント(%1)は無効です</translation>
+        <translation type="vanished">このフォント(%1)は無効です</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.cpp" line="75"/>
+        <source>This font (%1) is not available</source>
+        <translation>このフォント(%1)は使用できません</translation>
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="99"/>
@@ -10122,6 +10739,26 @@ Do you want to delete the file and continue?</source>
         <translation>設定</translation>
     </message>
     <message>
+        <location filename="../settings_dlg.ui" line="37"/>
+        <source>Show log tab at startup</source>
+        <translation>起動時にログタブを表示</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.ui" line="87"/>
+        <source>Max objects to find</source>
+        <translation>検索する最大オブジェクト数</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.ui" line="94"/>
+        <source>objects</source>
+        <translation>個</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.ui" line="162"/>
+        <source>Show only valid object values</source>
+        <translation>有効なオブジェクト値のみ表示</translation>
+    </message>
+    <message>
         <location filename="../settings_dlg.ui" line="194"/>
         <source>Language (requires restart )</source>
         <translation>言語(再起動が必要)</translation>
@@ -10132,14 +10769,12 @@ Do you want to delete the file and continue?</source>
         <translation>ログレベル</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="366"/>
         <source>File Read Size</source>
-        <translation>ファイル読み込みサイズ</translation>
+        <translation type="vanished">ファイル読み込みサイズ</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="359"/>
         <source>The size of the file to be read at one time</source>
-        <translation>一度に読み込むファイルブロックサイズ</translation>
+        <translation type="vanished">一度に読み込むファイルブロックサイズ</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="44"/>
@@ -10169,9 +10804,19 @@ Do you want to delete the file and continue?</source>
         <translation>アルゴリズム</translation>
     </message>
     <message>
+        <location filename="../sign_dlg.ui" line="48"/>
+        <source>Create Signature</source>
+        <translation>署名作成</translation>
+    </message>
+    <message>
         <location filename="../sign_dlg.ui" line="171"/>
         <source>Key Type</source>
         <translation>鍵タイプ</translation>
+    </message>
+    <message>
+        <location filename="../sign_dlg.ui" line="406"/>
+        <source>Length</source>
+        <translation>長さ</translation>
     </message>
     <message>
         <location filename="../sign_dlg.ui" line="1680"/>
@@ -10184,9 +10829,8 @@ Do you want to delete the file and continue?</source>
         <translation>対象</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.ui" line="48"/>
         <source>Make Signature</source>
-        <translation>署名作成</translation>
+        <translation type="vanished">署名作成</translation>
     </message>
     <message>
         <source>Session</source>
@@ -10197,9 +10841,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ログイン</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.ui" line="406"/>
         <source>Len</source>
-        <translation>長さ</translation>
+        <translation type="vanished">長さ</translation>
     </message>
     <message>
         <location filename="../sign_dlg.ui" line="435"/>
@@ -10287,9 +10930,8 @@ Do you want to delete the file and continue?</source>
         <translation>署名</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="151"/>
         <source>Select a key from HSM Man</source>
-        <translation>HSM管理で鍵を選択してください</translation>
+        <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../sign_dlg.cpp" line="120"/>
@@ -10297,6 +10939,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../sign_dlg.cpp" line="153"/>
         <source>Hex value</source>
         <translation>16進数値</translation>
+    </message>
+    <message>
+        <location filename="../sign_dlg.cpp" line="151"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>HSMマネージャーから鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../sign_dlg.cpp" line="152"/>
@@ -10313,9 +10960,13 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">SignInit失敗(%1)</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="447"/>
         <source>failed to run SignInit(%1)</source>
-        <translation>SignInit失敗(%1)</translation>
+        <translation type="vanished">SignInit失敗(%1)</translation>
+    </message>
+    <message>
+        <location filename="../sign_dlg.cpp" line="447"/>
+        <source>SignInit execution failure [%1]</source>
+        <translation>SignInit実行失敗 [%1]</translation>
     </message>
     <message>
         <location filename="../sign_dlg.cpp" line="466"/>
@@ -10326,6 +10977,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../sign_dlg.cpp" line="484"/>
+        <location filename="../sign_dlg.cpp" line="702"/>
         <source>SignUpdate execution failure [%1]</source>
         <translation>SignUpdate実行失敗 [%1]</translation>
     </message>
@@ -10363,9 +11015,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ファイルの読み込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="702"/>
         <source>SignUpdate execution failure: %1</source>
-        <translation>SignUpdate実行失敗: %1</translation>
+        <translation type="vanished">SignUpdate実行失敗: %1</translation>
     </message>
     <message>
         <location filename="../sign_dlg.cpp" line="748"/>
@@ -10584,9 +11235,8 @@ Do you want to delete the file and continue?</source>
         <translation>暗号化された鍵の値</translation>
     </message>
     <message>
-        <location filename="../unwrap_key_dlg.ui" line="286"/>
         <source>Unwrap Key properties ( Decryption Key )</source>
-        <translation>復号鍵の特性 ( 復号鍵 )</translation>
+        <translation type="vanished">復号鍵の特性 ( 復号鍵 )</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.ui" line="316"/>
@@ -10693,9 +11343,8 @@ Do you want to delete the file and continue?</source>
         <translation>Derive</translation>
     </message>
     <message>
-        <location filename="../unwrap_key_dlg.ui" line="166"/>
         <source>Input Clear</source>
-        <translation>入力クリア</translation>
+        <translation type="vanished">入力クリア</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.ui" line="173"/>
@@ -10732,6 +11381,16 @@ Do you want to delete the file and continue?</source>
         <translation>スロット情報</translation>
     </message>
     <message>
+        <location filename="../unwrap_key_dlg.ui" line="166"/>
+        <source>Clear Input</source>
+        <translation>入力クリア</translation>
+    </message>
+    <message>
+        <location filename="../unwrap_key_dlg.ui" line="286"/>
+        <source>Unwrapping Key Properties (Decryption Key)</source>
+        <translation>アンラップ鍵のプロパティ (復号鍵)</translation>
+    </message>
+    <message>
         <location filename="../unwrap_key_dlg.ui" line="1021"/>
         <source>Destroyable</source>
         <translation>Destroyable</translation>
@@ -10742,9 +11401,8 @@ Do you want to delete the file and continue?</source>
         <translation>Copyable</translation>
     </message>
     <message>
-        <location filename="../unwrap_key_dlg.cpp" line="112"/>
         <source>Select a key from HSM Man</source>
-        <translation>HSM管理で鍵を選択してください</translation>
+        <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.cpp" line="114"/>
@@ -10760,19 +11418,32 @@ Do you want to delete the file and continue?</source>
         <translation>16進数値</translation>
     </message>
     <message>
+        <location filename="../unwrap_key_dlg.cpp" line="112"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>HSMマネージャーから鍵を選択してください</translation>
+    </message>
+    <message>
         <location filename="../unwrap_key_dlg.cpp" line="113"/>
         <source>ObjectID</source>
         <translation>オブジェクトID</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.cpp" line="267"/>
-        <source>Enter wrapped key value</source>
-        <translation>暗号化された鍵の値を入力してください</translation>
+        <source>Enter the wrapped key value</source>
+        <translation>ラップされた鍵の値を入力してください</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.cpp" line="294"/>
+        <source>Select an unwrapping key</source>
+        <translation>アンラップ鍵を選択してください</translation>
+    </message>
+    <message>
+        <source>Enter wrapped key value</source>
+        <translation type="vanished">暗号化された鍵の値を入力してください</translation>
+    </message>
+    <message>
         <source>Select unwrap key</source>
-        <translation>復号鍵を選択してください</translation>
+        <translation type="vanished">復号鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.cpp" line="538"/>
@@ -10828,9 +11499,8 @@ Do you want to delete the file and continue?</source>
         <translation>MGF1</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.ui" line="430"/>
         <source>Len</source>
-        <translation>長さ</translation>
+        <translation type="vanished">長さ</translation>
     </message>
     <message>
         <location filename="../verify_dlg.ui" line="447"/>
@@ -10872,6 +11542,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../verify_dlg.ui" line="188"/>
         <source>Key Type</source>
         <translation>鍵タイプ</translation>
+    </message>
+    <message>
+        <location filename="../verify_dlg.ui" line="430"/>
+        <source>Length</source>
+        <translation>長さ</translation>
     </message>
     <message>
         <location filename="../verify_dlg.ui" line="699"/>
@@ -10990,9 +11665,8 @@ Do you want to delete the file and continue?</source>
         <translation>自動初期化</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="156"/>
         <source>Select a key from HSM Man</source>
-        <translation>HSM管理で鍵を選択してください</translation>
+        <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../verify_dlg.cpp" line="122"/>
@@ -11000,6 +11674,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../verify_dlg.cpp" line="158"/>
         <source>Hex value</source>
         <translation>16進数値</translation>
+    </message>
+    <message>
+        <location filename="../verify_dlg.cpp" line="156"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>HSMマネージャーから鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../verify_dlg.cpp" line="157"/>
@@ -11028,6 +11707,11 @@ Do you want to delete the file and continue?</source>
         <translation>VerifyUpdate実行失敗 [%1]</translation>
     </message>
     <message>
+        <location filename="../verify_dlg.cpp" line="491"/>
+        <source>Please enter a signature.</source>
+        <translation>署名を入力してください。</translation>
+    </message>
+    <message>
         <location filename="../verify_dlg.cpp" line="594"/>
         <location filename="../verify_dlg.cpp" line="684"/>
         <location filename="../verify_dlg.cpp" line="906"/>
@@ -11044,9 +11728,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">署名値を入力してください</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="491"/>
         <source>Enter signature</source>
-        <translation>署名値を入力してください</translation>
+        <translation type="vanished">署名値を入力してください</translation>
     </message>
     <message>
         <location filename="../verify_dlg.cpp" line="510"/>
@@ -11197,8 +11880,17 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../wrap_key_dlg.ui" line="543"/>
+        <source>Key to Wrap (Target Key to Be Encrypted)</source>
+        <translation>ラップする鍵 (暗号化される対象鍵)</translation>
+    </message>
+    <message>
+        <location filename="../wrap_key_dlg.ui" line="905"/>
+        <source>Clear Output</source>
+        <translation>結果クリア</translation>
+    </message>
+    <message>
         <source>Wrapped Key ( Target key to be encrypted )</source>
-        <translation>暗号化される鍵 ( 暗号化の対象となる鍵 )</translation>
+        <translation type="vanished">暗号化される鍵 ( 暗号化の対象となる鍵 )</translation>
     </message>
     <message>
         <location filename="../wrap_key_dlg.ui" line="743"/>
@@ -11206,9 +11898,8 @@ Do you want to delete the file and continue?</source>
         <translation>結果</translation>
     </message>
     <message>
-        <location filename="../wrap_key_dlg.ui" line="905"/>
         <source>Output Clear</source>
-        <translation>出力クリア</translation>
+        <translation type="vanished">出力クリア</translation>
     </message>
     <message>
         <location filename="../wrap_key_dlg.ui" line="912"/>
@@ -11240,8 +11931,27 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../wrap_key_dlg.cpp" line="68"/>
         <location filename="../wrap_key_dlg.cpp" line="70"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>HSMマネージャーから鍵を選択してください</translation>
+    </message>
+    <message>
+        <location filename="../wrap_key_dlg.cpp" line="142"/>
+        <source>Select an object</source>
+        <translation>オブジェクトを選択してください</translation>
+    </message>
+    <message>
+        <location filename="../wrap_key_dlg.cpp" line="190"/>
+        <source>WrapKey execution successful</source>
+        <translation>WrapKey実行成功</translation>
+    </message>
+    <message>
+        <location filename="../wrap_key_dlg.cpp" line="237"/>
+        <source>There is no result data</source>
+        <translation>結果データがありません</translation>
+    </message>
+    <message>
         <source>Select a key from HSM Man</source>
-        <translation>HSM管理で鍵を選択してください</translation>
+        <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
         <location filename="../wrap_key_dlg.cpp" line="132"/>
@@ -11249,9 +11959,8 @@ Do you want to delete the file and continue?</source>
         <translation>暗号化に使うオブジェクトを選択してください</translation>
     </message>
     <message>
-        <location filename="../wrap_key_dlg.cpp" line="142"/>
         <source>Select object</source>
-        <translation>オブジェクトを選択してください</translation>
+        <translation type="vanished">オブジェクトを選択してください</translation>
     </message>
     <message>
         <location filename="../wrap_key_dlg.cpp" line="164"/>
@@ -11260,9 +11969,8 @@ Do you want to delete the file and continue?</source>
         <translation>WrapKey実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../wrap_key_dlg.cpp" line="237"/>
         <source>No result data</source>
-        <translation>結果データがありません</translation>
+        <translation type="vanished">結果データがありません</translation>
     </message>
     <message>
         <location filename="../wrap_key_dlg.cpp" line="345"/>

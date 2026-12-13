@@ -42,14 +42,18 @@
         <translation>Über %1</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="25"/>
+        <location filename="../about_dlg.cpp" line="24"/>
         <source>%1 [Version %2]</source>
         <translation>%1 [Version %2]</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="27"/>
+        <location filename="../about_dlg.cpp" line="114"/>
+        <source>Third-party software included in this application:</source>
+        <translation>In dieser Anwendung enthaltene Drittanbieter-Software:</translation>
+    </message>
+    <message>
         <source>%1 [Unlicensed Version %2]</source>
-        <translation>%1 [Unlicensed Version %2]</translation>
+        <translation type="vanished">%1 [Unlicensed Version %2]</translation>
     </message>
     <message>
         <source>This program is a freeware tool created using open source.If you do not use this for commercial purposes, you can use it freely </source>
@@ -84,9 +88,8 @@
         <translation type="vanished">Dieses Programm ist mit Software unter folgenden abweichenden Lizenzen verknüpft.</translation>
     </message>
     <message>
-        <location filename="../about_dlg.cpp" line="118"/>
         <source>Third party software that may be contained in this application.</source>
-        <translation>Software von Drittanbietern, die in dieser Anwendung enthalten sein kann.</translation>
+        <translation type="vanished">Software von Drittanbietern, die in dieser Anwendung enthalten sein kann.</translation>
     </message>
     <message>
         <source>%1 [Ver %2]</source>
@@ -115,9 +118,8 @@
         <translation>CAVP</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg.ui" line="25"/>
         <source>Cryptography Algorithm Validation Program</source>
-        <translation>Cryptography Algorithm Valication Program</translation>
+        <translation type="vanished">Cryptography Algorithm Valication Program</translation>
     </message>
     <message>
         <source>Login</source>
@@ -250,6 +252,11 @@
     <message>
         <source>Altorithm</source>
         <translation type="vanished">Algorithmus</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg.ui" line="25"/>
+        <source>Cryptographic Algorithm Validation Program</source>
+        <translation>Cryptographic Algorithm Validation Program (CAVP)</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.ui" line="976"/>
@@ -432,35 +439,71 @@
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="825"/>
-        <source>Enter a tgId</source>
-        <translation>Bitte tgId eingeben</translation>
+        <source>Enter a tgId value</source>
+        <translation>Bitte tgId-Wert eingeben</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="835"/>
-        <source>Enter a tcId</source>
-        <translation>Bitte tcId eingeben</translation>
+        <source>Enter a tcId value</source>
+        <translation>Bitte tcId-Wert eingeben</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="925"/>
-        <source>Enter a full length</source>
+        <source>Enter the full length</source>
         <translation>Bitte Gesamtlänge eingeben</translation>
     </message>
     <message>
         <location filename="../cavp_dlg.cpp" line="933"/>
-        <source>Enter a content</source>
+        <source>Enter the content</source>
         <translation>Bitte Inhalt eingeben</translation>
     </message>
     <message>
+        <location filename="../cavp_dlg.cpp" line="3993"/>
+        <location filename="../cavp_dlg.cpp" line="4105"/>
+        <location filename="../cavp_dlg.cpp" line="4343"/>
+        <source>Invalid algorithm: %1</source>
+        <translation>Ungültiger Algorithmus: %1</translation>
+    </message>
+    <message>
         <location filename="../cavp_dlg.cpp" line="4228"/>
+        <source>File %1 saved successfully</source>
+        <translation>Datei %1 erfolgreich gespeichert</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg.cpp" line="4302"/>
+        <source>Invalid Algorithm: %1</source>
+        <translation>Ungültiger Algorithmus: %1</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg.cpp" line="4735"/>
+        <source>Invalid mode: %1</source>
+        <translation>Ungültiger Modus: %1</translation>
+    </message>
+    <message>
+        <source>Enter a tgId</source>
+        <translation type="vanished">Bitte tgId eingeben</translation>
+    </message>
+    <message>
+        <source>Enter a tcId</source>
+        <translation type="vanished">Bitte tcId eingeben</translation>
+    </message>
+    <message>
+        <source>Enter a full length</source>
+        <translation type="vanished">Bitte Gesamtlänge eingeben</translation>
+    </message>
+    <message>
+        <source>Enter a content</source>
+        <translation type="vanished">Bitte Inhalt eingeben</translation>
+    </message>
+    <message>
         <source>%1 file saved successfully</source>
-        <translation>Datei %1 erfolgreich gespeichert.</translation>
+        <translation type="vanished">Datei %1 erfolgreich gespeichert.</translation>
     </message>
     <message>
         <source>%1 file save successfully</source>
         <translation type="vanished">Datei %1 erfolgreich gespeichert.</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg.cpp" line="4735"/>
         <location filename="../cavp_dlg.cpp" line="5016"/>
         <source>Invalid Mode: %1</source>
         <translation>Ungültiger Modus: %1</translation>
@@ -474,19 +517,27 @@
         <translation>Ungültiger Testtyp: %1</translation>
     </message>
     <message>
+        <source>Select requested file</source>
+        <translation type="vanished">Bitte Anfragedatei auswählen</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg2.cpp" line="116"/>
+        <source>SYM execution failed [%1]</source>
+        <translation>SYM-Ausführung fehlgeschlagen [%1]</translation>
+    </message>
+    <message>
+        <source>CAVP completed[Rsp: %1]</source>
+        <translation type="vanished">CAVP abgeschlossen [Antwort: %1]</translation>
+    </message>
+    <message>
         <location filename="../cavp_dlg2.cpp" line="28"/>
         <location filename="../cavp_dlg2.cpp" line="140"/>
         <location filename="../cavp_dlg2.cpp" line="315"/>
         <location filename="../cavp_dlg2.cpp" line="423"/>
         <location filename="../cavp_dlg2.cpp" line="534"/>
         <location filename="../cavp_dlg2.cpp" line="780"/>
-        <source>Select requested file</source>
+        <source>Select a request file</source>
         <translation>Bitte Anfragedatei auswählen</translation>
-    </message>
-    <message>
-        <location filename="../cavp_dlg2.cpp" line="116"/>
-        <source>SYM execution failed [%1]</source>
-        <translation>SYM-Ausführung fehlgeschlagen [%1]</translation>
     </message>
     <message>
         <location filename="../cavp_dlg2.cpp" line="130"/>
@@ -495,8 +546,8 @@
         <location filename="../cavp_dlg2.cpp" line="523"/>
         <location filename="../cavp_dlg2.cpp" line="769"/>
         <location filename="../cavp_dlg2.cpp" line="1015"/>
-        <source>CAVP completed[Rsp: %1]</source>
-        <translation>CAVP abgeschlossen [Antwort: %1]</translation>
+        <source>CAVP completed[Response: %1]</source>
+        <translation>CAVP abgeschlossen[Antwort: %1]</translation>
     </message>
     <message>
         <location filename="../cavp_dlg2.cpp" line="404"/>
@@ -516,8 +567,17 @@
         <location filename="../cavp_dlg2.cpp" line="705"/>
         <location filename="../cavp_dlg2.cpp" line="724"/>
         <location filename="../cavp_dlg2.cpp" line="744"/>
+        <source>ECC execution failed [%1]</source>
+        <translation>ECC fehlgeschlagen [%1]</translation>
+    </message>
+    <message>
+        <location filename="../cavp_dlg2.cpp" line="936"/>
+        <source>Select an RSA private key for DET</source>
+        <translation>Bitte privaten RSA-Schlüssel für DET auswählen</translation>
+    </message>
+    <message>
         <source>ECC execution fail [%1]</source>
-        <translation>ECC-Ausführung fehlgeschlagen [%1]</translation>
+        <translation type="vanished">ECC-Ausführung fehlgeschlagen [%1]</translation>
     </message>
     <message>
         <location filename="../cavp_dlg2.cpp" line="861"/>
@@ -527,9 +587,8 @@
         <translation>RSA-Ausführung fehlgeschlagen [%1]</translation>
     </message>
     <message>
-        <location filename="../cavp_dlg2.cpp" line="936"/>
         <source>Select RSA private key for DET</source>
-        <translation>Bitte privaten RSA-Schlüssel für DET auswählen</translation>
+        <translation type="vanished">Bitte privaten RSA-Schlüssel für DET auswählen</translation>
     </message>
 </context>
 <context>
@@ -575,8 +634,12 @@
     </message>
     <message>
         <location filename="../csr_info_dlg.ui" line="272"/>
-        <source>View PubKey</source>
+        <source>View Public Key</source>
         <translation>Öffentlichen Schlüssel anzeigen</translation>
+    </message>
+    <message>
+        <source>View PubKey</source>
+        <translation type="vanished">Öffentlichen Schlüssel anzeigen</translation>
     </message>
     <message>
         <location filename="../csr_info_dlg.ui" line="251"/>
@@ -769,8 +832,12 @@
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="295"/>
-        <source>View PubKey</source>
+        <source>View Public Key</source>
         <translation>Öffentlichen Schlüssel anzeigen</translation>
+    </message>
+    <message>
+        <source>View PubKey</source>
+        <translation type="vanished">Öffentlichen Schlüssel anzeigen</translation>
     </message>
     <message>
         <location filename="../cert_info_dlg.ui" line="302"/>
@@ -1017,7 +1084,7 @@
     <message>
         <location filename="../close_session_dlg.cpp" line="116"/>
         <source>CloseSession(%1) failed [%2]</source>
-        <translation>CloseSessions(%1) fehlgeschlagen[%2]</translation>
+        <translation>CloseSession(%1) fehlgeschlagen[%2]</translation>
     </message>
     <message>
         <source>CloseSession(%1) successful</source>
@@ -1122,13 +1189,22 @@
         <translation>Kein Objekt vorhanden</translation>
     </message>
     <message>
+        <location filename="../copy_object_dlg.cpp" line="166"/>
+        <source>The source object handle was not found.</source>
+        <translation>Das Handle des Quellobjekts wurde nicht gefunden.</translation>
+    </message>
+    <message>
+        <location filename="../copy_object_dlg.cpp" line="234"/>
+        <source>CopyObject execution successful [New object handle: %1]</source>
+        <translation>CopyObject erfolgreich [Neues Objekt-Handle: %1]</translation>
+    </message>
+    <message>
         <source>There is no handler for the source.</source>
         <translation type="vanished">Kein Handle für die Quelle vorhanden</translation>
     </message>
     <message>
-        <location filename="../copy_object_dlg.cpp" line="166"/>
         <source>No handle found for the source.</source>
-        <translation>Kein Handle für die Quelle vorhanden</translation>
+        <translation type="vanished">Kein Handle für die Quelle vorhanden</translation>
     </message>
     <message>
         <location filename="../copy_object_dlg.cpp" line="213"/>
@@ -1136,17 +1212,15 @@
         <translation>CopyObject fehlgeschlagen [%1]</translation>
     </message>
     <message>
-        <location filename="../copy_object_dlg.cpp" line="234"/>
         <source>CopyObject successful [New Object Handle: %1]</source>
-        <translation>CopyObject erfolgreich [neues Ziel-Handle:%1]</translation>
+        <translation type="vanished">CopyObject erfolgreich [neues Ziel-Handle:%1]</translation>
     </message>
 </context>
 <context>
     <name>CreateDSAPriKeyDlg</name>
     <message>
-        <location filename="../create_dsa_pri_key_dlg.ui" line="14"/>
         <source>Create dsa private key</source>
-        <translation>Privaten DSA-Schlüssel erstellen</translation>
+        <translation type="vanished">Privaten DSA-Schlüssel erstellen</translation>
     </message>
     <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="68"/>
@@ -1177,6 +1251,11 @@
         <translation>ID</translation>
     </message>
     <message>
+        <location filename="../create_dsa_pri_key_dlg.ui" line="14"/>
+        <source>Create DSA private key</source>
+        <translation>Privaten DSA-Schlüssel erstellen</translation>
+    </message>
+    <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="22"/>
         <source>Create DSA Private Key</source>
         <translation>Privaten DSA-Schlüssel erstellen</translation>
@@ -1187,9 +1266,29 @@
         <translation>Privater Schlüssel</translation>
     </message>
     <message>
+        <location filename="../create_dsa_pri_key_dlg.ui" line="296"/>
+        <source>Generate Key</source>
+        <translation>Schlüssel erzeugen</translation>
+    </message>
+    <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="327"/>
         <source>Key value</source>
         <translation>Schlüsselwert</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pri_key_dlg.ui" line="334"/>
+        <source>Subprime (Q)</source>
+        <translation>Subprime (Q)</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pri_key_dlg.ui" line="400"/>
+        <source>Base (G)</source>
+        <translation>Base (G)</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pri_key_dlg.ui" line="419"/>
+        <source>Prime (P)</source>
+        <translation>Prime (P)</translation>
     </message>
     <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="746"/>
@@ -1210,19 +1309,16 @@
         <translation type="vanished">Erstellen des privaten DSA-Schlüssels fehlgeschlagen(%1)</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pri_key_dlg.ui" line="334"/>
         <source>Subprime(Q)</source>
-        <translation>Subprime(Q)</translation>
+        <translation type="vanished">Subprime(Q)</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pri_key_dlg.ui" line="400"/>
         <source>Base(G)</source>
-        <translation>Base(G)</translation>
+        <translation type="vanished">Base(G)</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pri_key_dlg.ui" line="419"/>
         <source>Prime(P)</source>
-        <translation>Prime(P)</translation>
+        <translation type="vanished">Prime(P)</translation>
     </message>
     <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="208"/>
@@ -1245,9 +1341,8 @@
         <translation>Schlüsselwert</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pri_key_dlg.ui" line="296"/>
         <source>Gen Key</source>
-        <translation>Schlüssel erzeugen</translation>
+        <translation type="vanished">Schlüssel erzeugen</translation>
     </message>
     <message>
         <location filename="../create_dsa_pri_key_dlg.ui" line="279"/>
@@ -1318,9 +1413,8 @@
 <context>
     <name>CreateDSAPubKeyDlg</name>
     <message>
-        <location filename="../create_dsa_pub_key_dlg.ui" line="14"/>
         <source>Create dsa public key</source>
-        <translation>Öffentlichen DSA-Schlüssel erstellen</translation>
+        <translation type="vanished">Öffentlichen DSA-Schlüssel erstellen</translation>
     </message>
     <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="65"/>
@@ -1355,19 +1449,16 @@
         <translation type="vanished">Informationen</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pub_key_dlg.ui" line="375"/>
         <source>Subprime(Q)</source>
-        <translation>Subprime(Q)</translation>
+        <translation type="vanished">Subprime(Q)</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pub_key_dlg.ui" line="441"/>
         <source>Prime(P)</source>
-        <translation>Prime(P)</translation>
+        <translation type="vanished">Prime(P)</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pub_key_dlg.ui" line="448"/>
         <source>Base(G)</source>
-        <translation>Base(G)</translation>
+        <translation type="vanished">Base(G)</translation>
     </message>
     <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="455"/>
@@ -1414,9 +1505,8 @@
         <translation>Schlüssellänge</translation>
     </message>
     <message>
-        <location filename="../create_dsa_pub_key_dlg.ui" line="282"/>
         <source>Gen Key</source>
-        <translation>Schlüssel erzeugen</translation>
+        <translation type="vanished">Schlüssel erzeugen</translation>
     </message>
     <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="289"/>
@@ -1429,9 +1519,34 @@
         <translation>Subject</translation>
     </message>
     <message>
+        <location filename="../create_dsa_pub_key_dlg.ui" line="14"/>
+        <source>Create DSA public key</source>
+        <translation>Öffentlichen DSA-Schlüssel erstellen</translation>
+    </message>
+    <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="82"/>
         <source>Slot Info</source>
         <translation>Slot-Informationen</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pub_key_dlg.ui" line="282"/>
+        <source>Generate Key</source>
+        <translation>Schlüssel erzeugen</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pub_key_dlg.ui" line="375"/>
+        <source>Subprime (Q)</source>
+        <translation>Subprime (Q)</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pub_key_dlg.ui" line="441"/>
+        <source>Prime (P)</source>
+        <translation>Prime (P)</translation>
+    </message>
+    <message>
+        <location filename="../create_dsa_pub_key_dlg.ui" line="448"/>
+        <source>Base (G)</source>
+        <translation>Base (G)</translation>
     </message>
     <message>
         <location filename="../create_dsa_pub_key_dlg.ui" line="640"/>
@@ -1676,9 +1791,8 @@
         <translation type="vanished">Entpacken</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.ui" line="14"/>
         <source>Create ec private key</source>
-        <translation>Privaten EC-Schlüssel erstellen</translation>
+        <translation type="vanished">Privaten EC-Schlüssel erstellen</translation>
     </message>
     <message>
         <source>fail to create EC private key(%1)</source>
@@ -1710,9 +1824,8 @@
         <translation>SignRecover</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.ui" line="282"/>
         <source>Gen Key</source>
-        <translation>Schlüssel erzeugen</translation>
+        <translation type="vanished">Schlüssel erzeugen</translation>
     </message>
     <message>
         <location filename="../create_ec_pri_key_dlg.ui" line="48"/>
@@ -1740,9 +1853,19 @@
         <translation>Informationen zum öffentlichen Schlüssel</translation>
     </message>
     <message>
+        <location filename="../create_ec_pri_key_dlg.ui" line="14"/>
+        <source>Create EC private key</source>
+        <translation>Privaten EC-Schlüssel erstellen</translation>
+    </message>
+    <message>
         <location filename="../create_ec_pri_key_dlg.ui" line="225"/>
         <source>Use SPKI</source>
         <translation>SPKI verwenden</translation>
+    </message>
+    <message>
+        <location filename="../create_ec_pri_key_dlg.ui" line="282"/>
+        <source>Generate Key</source>
+        <translation>Schlüssel erzeugen</translation>
     </message>
     <message>
         <location filename="../create_ec_pri_key_dlg.ui" line="582"/>
@@ -1755,9 +1878,13 @@
         <translation>Destroyable</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="71"/>
         <source>Create EDDSA private key</source>
-        <translation>Privaten EDDSA-Schlüssel erstellen</translation>
+        <translation type="vanished">Privaten EDDSA-Schlüssel erstellen</translation>
+    </message>
+    <message>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="71"/>
+        <source>Create EdDSA private key</source>
+        <translation>Privaten EdDSA-Schlüssel erstellen</translation>
     </message>
     <message>
         <location filename="../create_ec_pri_key_dlg.cpp" line="75"/>
@@ -1867,9 +1994,8 @@
         <translation type="vanished">Verpacken</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.ui" line="14"/>
         <source>Create ec public key</source>
-        <translation>Öffentlichen EC-Schlüssel erstellen</translation>
+        <translation type="vanished">Öffentlichen EC-Schlüssel erstellen</translation>
     </message>
     <message>
         <location filename="../create_ec_pub_key_dlg.ui" line="585"/>
@@ -1906,9 +2032,8 @@
         <translation>Öffentlichen ECDSA-Schlüssel erstellen</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.ui" line="255"/>
         <source>Gen Key</source>
-        <translation>Schlüssel erzeugen</translation>
+        <translation type="vanished">Schlüssel erzeugen</translation>
     </message>
     <message>
         <location filename="../create_ec_pub_key_dlg.ui" line="262"/>
@@ -1926,9 +2051,19 @@
         <translation>Subject</translation>
     </message>
     <message>
+        <location filename="../create_ec_pub_key_dlg.ui" line="14"/>
+        <source>Create EC public key</source>
+        <translation>Öffentlichen EC-Schlüssel erstellen</translation>
+    </message>
+    <message>
         <location filename="../create_ec_pub_key_dlg.ui" line="122"/>
         <source>Slot Info</source>
         <translation>Slot-Informationen</translation>
+    </message>
+    <message>
+        <location filename="../create_ec_pub_key_dlg.ui" line="255"/>
+        <source>Generate Key</source>
+        <translation>Schlüssel erzeugen</translation>
     </message>
     <message>
         <location filename="../create_ec_pub_key_dlg.ui" line="531"/>
@@ -1946,9 +2081,13 @@
         <translation>Copyable</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.cpp" line="74"/>
         <source>Create EDDSA public key</source>
-        <translation>Öffentlichen EDDSA-Schlüssel erstellen</translation>
+        <translation type="vanished">Öffentlichen EDDSA-Schlüssel erstellen</translation>
+    </message>
+    <message>
+        <location filename="../create_ec_pub_key_dlg.cpp" line="74"/>
+        <source>Create EdDSA public key</source>
+        <translation>Öffentlichen EdDSA-Schlüssel erstellen</translation>
     </message>
     <message>
         <location filename="../create_ec_pub_key_dlg.cpp" line="78"/>
@@ -2210,8 +2349,12 @@
         <translation>Privater Schlüssel</translation>
     </message>
     <message>
-        <location filename="../create_pqc_pri_key_dlg.ui" line="244"/>
         <source>Gen Key</source>
+        <translation type="vanished">Schlüssel erzeugen</translation>
+    </message>
+    <message>
+        <location filename="../create_pqc_pri_key_dlg.ui" line="244"/>
+        <source>Generate Key</source>
         <translation>Schlüssel erzeugen</translation>
     </message>
     <message>
@@ -2422,8 +2565,12 @@
         <translation>Parametersatz</translation>
     </message>
     <message>
-        <location filename="../create_pqc_pub_key_dlg.ui" line="231"/>
         <source>Gen Key</source>
+        <translation type="vanished">Schlüssel erzeugen</translation>
+    </message>
+    <message>
+        <location filename="../create_pqc_pub_key_dlg.ui" line="231"/>
+        <source>Generate Key</source>
         <translation>Schlüssel erzeugen</translation>
     </message>
     <message>
@@ -2667,9 +2814,8 @@
         <translation type="vanished">Ableiten</translation>
     </message>
     <message>
-        <location filename="../create_rsa_pri_key_dlg.ui" line="417"/>
         <source>Modules</source>
-        <translation>Modules</translation>
+        <translation type="vanished">Modules</translation>
     </message>
     <message>
         <source>Sign</source>
@@ -2732,9 +2878,8 @@
         <translation>E</translation>
     </message>
     <message>
-        <location filename="../create_rsa_pri_key_dlg.ui" line="300"/>
         <source>Gen Key</source>
-        <translation>Schlüssel erzeugen</translation>
+        <translation type="vanished">Schlüssel erzeugen</translation>
     </message>
     <message>
         <location filename="../create_rsa_pri_key_dlg.ui" line="329"/>
@@ -2750,6 +2895,16 @@
         <location filename="../create_rsa_pri_key_dlg.ui" line="225"/>
         <source>Use SPKI</source>
         <translation>SPKI verwenden</translation>
+    </message>
+    <message>
+        <location filename="../create_rsa_pri_key_dlg.ui" line="300"/>
+        <source>Generate Key</source>
+        <translation>Schlüssel erzeugen</translation>
+    </message>
+    <message>
+        <location filename="../create_rsa_pri_key_dlg.ui" line="417"/>
+        <source>Modulus</source>
+        <translation>Modulus</translation>
     </message>
     <message>
         <location filename="../create_rsa_pri_key_dlg.ui" line="1016"/>
@@ -2833,9 +2988,8 @@
         <translation>Slot-Informationen</translation>
     </message>
     <message>
-        <location filename="../create_rsa_pub_key_dlg.ui" line="404"/>
         <source>Modules</source>
-        <translation>Modules</translation>
+        <translation type="vanished">Modules</translation>
     </message>
     <message>
         <location filename="../create_rsa_pub_key_dlg.ui" line="204"/>
@@ -2910,9 +3064,8 @@
         <translation>E</translation>
     </message>
     <message>
-        <location filename="../create_rsa_pub_key_dlg.ui" line="308"/>
         <source>Gen Key</source>
-        <translation>Schlüssel erzeugen</translation>
+        <translation type="vanished">Schlüssel erzeugen</translation>
     </message>
     <message>
         <location filename="../create_rsa_pub_key_dlg.ui" line="275"/>
@@ -2928,6 +3081,16 @@
         <location filename="../create_rsa_pub_key_dlg.ui" line="169"/>
         <source>Subject</source>
         <translation>Subject</translation>
+    </message>
+    <message>
+        <location filename="../create_rsa_pub_key_dlg.ui" line="308"/>
+        <source>Generate Key</source>
+        <translation>Schlüssel erzeugen</translation>
+    </message>
+    <message>
+        <location filename="../create_rsa_pub_key_dlg.ui" line="404"/>
+        <source>Modulus</source>
+        <translation>Modulus</translation>
     </message>
     <message>
         <location filename="../create_rsa_pub_key_dlg.ui" line="570"/>
@@ -2990,6 +3153,11 @@
         <translation>Algorithmus</translation>
     </message>
     <message>
+        <location filename="../decrypt_dlg.ui" line="297"/>
+        <source>Param (IV)</source>
+        <translation>Parameter (IV)</translation>
+    </message>
+    <message>
         <location filename="../decrypt_dlg.ui" line="736"/>
         <source>Label</source>
         <translation>Bezeichnung</translation>
@@ -3023,6 +3191,11 @@
         <translation>Quelle</translation>
     </message>
     <message>
+        <location filename="../decrypt_dlg.ui" line="561"/>
+        <source>Tag Length</source>
+        <translation>Tag-Länge</translation>
+    </message>
+    <message>
         <location filename="../decrypt_dlg.ui" line="604"/>
         <source>Source Length</source>
         <translation>Quelllänge</translation>
@@ -3042,6 +3215,26 @@
         <location filename="../decrypt_dlg.ui" line="1971"/>
         <source>C</source>
         <translation>C</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.ui" line="1087"/>
+        <source>Source Path</source>
+        <translation>Quellpfad</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.ui" line="1452"/>
+        <source>Run in Thread</source>
+        <translation>In Thread ausführen</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.ui" line="1475"/>
+        <source>Destination Path</source>
+        <translation>Zielpfad</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.ui" line="1524"/>
+        <source>Destination Information</source>
+        <translation>Zielinformationen</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.ui" line="1835"/>
@@ -3127,9 +3320,8 @@
         <translation>Dateieingabe</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="1087"/>
         <source>Src File Path</source>
-        <translation>Pfad der Quelldatei</translation>
+        <translation type="vanished">Pfad der Quelldatei</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.ui" line="1113"/>
@@ -3163,19 +3355,16 @@
         <translation>Ausführungsstatus</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="1452"/>
         <source>RunThread</source>
-        <translation>Thread ausführen</translation>
+        <translation type="vanished">Thread ausführen</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="1475"/>
         <source>Dst File Path</source>
-        <translation>Pfad der Zieldatei</translation>
+        <translation type="vanished">Pfad der Zieldatei</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="1524"/>
         <source>Dst Information</source>
-        <translation>Informationen zur Zieldatei</translation>
+        <translation type="vanished">Informationen zur Zieldatei</translation>
     </message>
     <message>
         <source>Output Clear</source>
@@ -3187,9 +3376,8 @@
         <translation>Automatisch initialisieren</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="157"/>
         <source>Select a key from HSM Man</source>
-        <translation>Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
+        <translation type="vanished">Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.cpp" line="115"/>
@@ -3198,6 +3386,11 @@
         <location filename="../decrypt_dlg.cpp" line="159"/>
         <source>Hex value</source>
         <translation>Hexadezimalwert</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.cpp" line="157"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>Bitte Schlüssel im HSM-Manager auswählen</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.cpp" line="158"/>
@@ -3252,14 +3445,12 @@
         <translation type="vanished">Bitte Daten eingeben</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="840"/>
         <source>Decrypt execution failure [%1]</source>
-        <translation>Decrypt fehlgeschlagen [%1]</translation>
+        <translation type="vanished">Decrypt fehlgeschlagen [%1]</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="854"/>
         <source>Decrypt execution failure2 [%1]</source>
-        <translation>Decrypt fehlgeschlagen2 [%1]</translation>
+        <translation type="vanished">Decrypt fehlgeschlagen2 [%1]</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.cpp" line="907"/>
@@ -3300,6 +3491,16 @@ Do you want to delete the file and continue?</source>
         <translation>Init muss ausgeführt werden</translation>
     </message>
     <message>
+        <location filename="../decrypt_dlg.cpp" line="840"/>
+        <source>Decrypt execution failure: %1</source>
+        <translation>Decrypt fehlgeschlagen: %1</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.cpp" line="854"/>
+        <source>Decrypt execution failure(output): %1</source>
+        <translation>Decrypt fehlgeschlagen (Ausgabe): %1</translation>
+    </message>
+    <message>
         <location filename="../decrypt_dlg.cpp" line="889"/>
         <location filename="../decrypt_dlg.cpp" line="1134"/>
         <source>Find source file</source>
@@ -3322,14 +3523,12 @@ Do you want to delete the file and continue?</source>
         <translation>Die Zieldatei (%1) ist bereits vorhanden. Löschen und fortfahren?</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="297"/>
         <source>Param(IV)</source>
-        <translation>Parameter (IV)</translation>
+        <translation type="vanished">Parameter (IV)</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.ui" line="561"/>
         <source>ReqTag Len</source>
-        <translation>Angeforderte Tag-Länge</translation>
+        <translation type="vanished">Angeforderte Tag-Länge</translation>
     </message>
     <message>
         <location filename="../decrypt_dlg.ui" line="581"/>
@@ -3364,6 +3563,11 @@ Do you want to delete the file and continue?</source>
         <translation>Zielobjekt</translation>
     </message>
     <message>
+        <location filename="../del_object_dlg.ui" line="297"/>
+        <source>Delete All</source>
+        <translation>Alle löschen</translation>
+    </message>
+    <message>
         <source>Login</source>
         <translation type="vanished">Anmelden</translation>
     </message>
@@ -3372,9 +3576,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Ziel löschen</translation>
     </message>
     <message>
-        <location filename="../del_object_dlg.ui" line="297"/>
         <source>DeleteAll</source>
-        <translation>Alle löschen</translation>
+        <translation type="vanished">Alle löschen</translation>
     </message>
     <message>
         <location filename="../del_object_dlg.ui" line="270"/>
@@ -3409,12 +3612,16 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../del_object_dlg.cpp" line="111"/>
         <source>DestroyObject execution successful</source>
-        <translation>DestoryObject erfolgreich</translation>
+        <translation>DestroyObject erfolgreich</translation>
     </message>
     <message>
         <location filename="../del_object_dlg.cpp" line="187"/>
+        <source>Invalid object type[%1]</source>
+        <translation>Ungültiger Objekttyp[%1]</translation>
+    </message>
+    <message>
         <source>invalid object type[%1]</source>
-        <translation>Ungültiger Objekttyp [%1]</translation>
+        <translation type="vanished">Ungültiger Objekttyp [%1]</translation>
     </message>
     <message>
         <location filename="../del_object_dlg.cpp" line="235"/>
@@ -3566,9 +3773,8 @@ Do you want to delete the file and continue?</source>
         <translation>ID</translation>
     </message>
     <message>
-        <location filename="../derive_key_dlg.ui" line="835"/>
         <source>KeySize</source>
-        <translation>Schlüssellänge</translation>
+        <translation type="vanished">Schlüssellänge</translation>
     </message>
     <message>
         <location filename="../derive_key_dlg.ui" line="1086"/>
@@ -3579,6 +3785,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../derive_key_dlg.ui" line="1066"/>
         <source>EndDate</source>
         <translation>EndDate</translation>
+    </message>
+    <message>
+        <location filename="../derive_key_dlg.ui" line="835"/>
+        <source>Key Size</source>
+        <translation>Schlüsselgröße</translation>
     </message>
     <message>
         <location filename="../derive_key_dlg.ui" line="932"/>
@@ -3606,9 +3817,13 @@ Do you want to delete the file and continue?</source>
         <translation>Kein Objekt vorhanden</translation>
     </message>
     <message>
-        <location filename="../derive_key_dlg.cpp" line="190"/>
         <source>Select a key from HSM Man</source>
-        <translation>Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
+        <translation type="vanished">Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
+    </message>
+    <message>
+        <location filename="../derive_key_dlg.cpp" line="190"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>Bitte Schlüssel im HSM-Manager auswählen</translation>
     </message>
     <message>
         <location filename="../derive_key_dlg.cpp" line="191"/>
@@ -3760,9 +3975,8 @@ Do you want to delete the file and continue?</source>
         <translation>Auswählen</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.ui" line="1462"/>
         <source>Initialize automatically</source>
-        <translation>Automatisch initialisieren</translation>
+        <translation type="vanished">Automatisch initialisieren</translation>
     </message>
     <message>
         <location filename="../digest_dlg.ui" line="1516"/>
@@ -3851,13 +4065,13 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Ausgabe leeren</translation>
     </message>
     <message>
+        <location filename="../digest_dlg.ui" line="1462"/>
         <source>Init automatically</source>
-        <translation type="vanished">Automatisch initialisieren</translation>
+        <translation>Automatisch initialisieren</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="123"/>
         <source>Select a key from HSM Man</source>
-        <translation>Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
+        <translation type="vanished">Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="124"/>
@@ -3887,20 +4101,19 @@ Do you want to delete the file and continue?</source>
         <translation>DigestInit fehlgeschlagen [%1]</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="407"/>
         <source>Enter input value.</source>
-        <translation>Bitte Eingabewert eingeben</translation>
+        <translation type="vanished">Bitte Eingabewert eingeben</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="430"/>
         <location filename="../digest_dlg.cpp" line="646"/>
         <source>DigestUpdate execution failure [%1]</source>
-        <translation>DecryptUpdate fehlgeschlagen [%1]</translation>
+        <translation>DigestUpdate fehlgeschlagen [%1]</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="457"/>
         <source>DigestFinal execution failure [%1]</source>
-        <translation>DecryptFinal fehlgeschlagen [%1]</translation>
+        <translation>DigestFinal fehlgeschlagen [%1]</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="493"/>
@@ -3908,9 +4121,8 @@ Do you want to delete the file and continue?</source>
         <translation>Für diese Funktion ist eine Lizenz erforderlich.</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="513"/>
         <source>Enter input value</source>
-        <translation>Bitte Eingabewert eingeben</translation>
+        <translation type="vanished">Bitte Eingabewert eingeben</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="525"/>
@@ -3930,6 +4142,21 @@ Do you want to delete the file and continue?</source>
         <location filename="../digest_dlg.cpp" line="738"/>
         <source>Init execution is required</source>
         <translation>Init muss ausgeführt werden</translation>
+    </message>
+    <message>
+        <location filename="../digest_dlg.cpp" line="123"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>Bitte Schlüssel im HSM-Manager auswählen</translation>
+    </message>
+    <message>
+        <location filename="../digest_dlg.cpp" line="407"/>
+        <source>Enter an input value.</source>
+        <translation>Bitte Eingabewert eingeben.</translation>
+    </message>
+    <message>
+        <location filename="../digest_dlg.cpp" line="513"/>
+        <source>Enter an input value</source>
+        <translation>Bitte Eingabewert eingeben</translation>
     </message>
     <message>
         <location filename="../digest_dlg.cpp" line="563"/>
@@ -4011,20 +4238,32 @@ Do you want to delete the file and continue?</source>
         <translation>Attributtyp</translation>
     </message>
     <message>
+        <source>Enter the handle value of the source</source>
+        <translation type="vanished">Bitte Handle-Wert der Quelle eingeben</translation>
+    </message>
+    <message>
+        <source>GetAttributeValue2 execution failure [%1]</source>
+        <translation type="vanished">GetAttributeValue2 fehlgeschlagen [%1]</translation>
+    </message>
+    <message>
+        <source>SetAttributeValue2 execution failure [%1]</source>
+        <translation type="vanished">SetAttributeValue2 fehlgeschlagen [%1]</translation>
+    </message>
+    <message>
         <location filename="../edit_attribute_dlg.cpp" line="305"/>
         <location filename="../edit_attribute_dlg.cpp" line="340"/>
-        <source>Enter the handle value of the source</source>
-        <translation>Bitte Handle-Wert der Quelle eingeben</translation>
+        <source>Enter the source object handle</source>
+        <translation>Bitte Handle des Quellobjekts eingeben</translation>
     </message>
     <message>
         <location filename="../edit_attribute_dlg.cpp" line="321"/>
-        <source>GetAttributeValue2 execution failure [%1]</source>
-        <translation>GetAttributeValue2 fehlgeschlagen [%1]</translation>
+        <source>GetAttributeValue2 execution failure: %1</source>
+        <translation>GetAttributeValue2 fehlgeschlagen: %1</translation>
     </message>
     <message>
         <location filename="../edit_attribute_dlg.cpp" line="364"/>
-        <source>SetAttributeValue2 execution failure [%1]</source>
-        <translation>SetAttributeValue2 fehlgeschlagen [%1]</translation>
+        <source>SetAttributeValue2 execution failure: %1</source>
+        <translation>SetAttributeValue2 fehlgeschlagen: %1</translation>
     </message>
     <message>
         <location filename="../edit_attribute_dlg.cpp" line="369"/>
@@ -4213,8 +4452,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="783"/>
+        <source>failed to get attribute values: %1</source>
+        <translation>Abrufen der Attributwerte fehlgeschlagen: %1</translation>
+    </message>
+    <message>
         <source>failed to get attribute values(%1)</source>
-        <translation>Abrufen des Attributs fehlgeschlagen(%1)</translation>
+        <translation type="vanished">Abrufen des Attributs fehlgeschlagen(%1)</translation>
     </message>
     <message>
         <source>fail to get attribute values(%1)</source>
@@ -4228,12 +4471,12 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="1250"/>
         <source>SetAttributeValue execution failure [%1]</source>
-        <translation>SetAttributeValue2 fehlgeschlagen [%1]</translation>
+        <translation>SetAttributeValue fehlgeschlagen [%1]</translation>
     </message>
     <message>
         <location filename="../edit_attribute_list_dlg.cpp" line="1254"/>
         <source>SetAttributeValue execution successful</source>
-        <translation>SetAttributeValue2 erfolgreich</translation>
+        <translation>SetAttributeValue erfolgreich</translation>
     </message>
 </context>
 <context>
@@ -4437,9 +4680,8 @@ Do you want to delete the file and continue?</source>
         <translation>Automatisch initialisieren</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="154"/>
         <source>Select a key from HSM Man</source>
-        <translation>Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
+        <translation type="vanished">Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="119"/>
@@ -4448,6 +4690,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../encrypt_dlg.cpp" line="156"/>
         <source>Hex value</source>
         <translation>Hexadezimalwert</translation>
+    </message>
+    <message>
+        <location filename="../encrypt_dlg.cpp" line="154"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>Bitte Schlüssel im HSM-Manager auswählen</translation>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="155"/>
@@ -4499,14 +4746,12 @@ Do you want to delete the file and continue?</source>
         <translation>Init muss ausgeführt werden</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="791"/>
         <source>Encrypt execution failure [%1]</source>
-        <translation>Encrypt fehlgeschlagen [%1]</translation>
+        <translation type="vanished">Encrypt fehlgeschlagen [%1]</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="806"/>
         <source>Encrypt execution failure2 [%1]</source>
-        <translation>Encrypt fehlgeschlagen2 [%1]</translation>
+        <translation type="vanished">Encrypt fehlgeschlagen2 [%1]</translation>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="857"/>
@@ -4549,6 +4794,16 @@ Do you want to delete the file and continue?</source>
         <location filename="../encrypt_dlg.cpp" line="1102"/>
         <source>Find source file</source>
         <translation>Bitte Quelldatei auswählen</translation>
+    </message>
+    <message>
+        <location filename="../encrypt_dlg.cpp" line="791"/>
+        <source>Encrypt execution failure: %1</source>
+        <translation>Encrypt fehlgeschlagen: %1</translation>
+    </message>
+    <message>
+        <location filename="../encrypt_dlg.cpp" line="806"/>
+        <source>Encrypt execution failure(output): %1</source>
+        <translation>Encrypt fehlgeschlagen (Ausgabe): %1</translation>
     </message>
     <message>
         <location filename="../encrypt_dlg.cpp" line="913"/>
@@ -4600,11 +4855,11 @@ Do you want to delete the file and continue?</source>
 <context>
     <name>ExportDlg</name>
     <message>
-        <location filename="../export_dlg.ui" line="14"/>
         <source>Export Window</source>
-        <translation>Exportfenster</translation>
+        <translation type="vanished">Exportfenster</translation>
     </message>
     <message>
+        <location filename="../export_dlg.ui" line="14"/>
         <location filename="../export_dlg.ui" line="22"/>
         <source>Export</source>
         <translation>Exportieren</translation>
@@ -5445,9 +5700,8 @@ Do you want to delete the file and continue?</source>
         <translation>Zertifikatsliste</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.ui" line="231"/>
         <source>Check KeyPair</source>
-        <translation>Schlüsselpaar prüfen</translation>
+        <translation type="vanished">Schlüsselpaar prüfen</translation>
     </message>
     <message>
         <location filename="../hsm_man_dlg.ui" line="332"/>
@@ -5472,9 +5726,13 @@ Do you want to delete the file and continue?</source>
         <translation>Exportieren</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.ui" line="14"/>
         <source>HSM Manage</source>
-        <translation>HSM-Verwaltung</translation>
+        <translation type="vanished">HSM-Verwaltung</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.ui" line="14"/>
+        <source>HSM Manager</source>
+        <translation>HSM-Manager</translation>
     </message>
     <message>
         <location filename="../hsm_man_dlg.ui" line="101"/>
@@ -5492,6 +5750,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../hsm_man_dlg.cpp" line="299"/>
         <source>Object View</source>
         <translation>Objekt anzeigen</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.ui" line="231"/>
+        <source>Check Key Pair</source>
+        <translation>Schlüsselpaar prüfen</translation>
     </message>
     <message>
         <location filename="../hsm_man_dlg.ui" line="305"/>
@@ -5645,6 +5908,42 @@ Do you want to delete the file and continue?</source>
         <translation>Abrufen der Zertifikatsinformationen fehlgeschlagen: %1</translation>
     </message>
     <message>
+        <location filename="../hsm_man_dlg.cpp" line="931"/>
+        <location filename="../hsm_man_dlg.cpp" line="1032"/>
+        <source>The certificate has been deleted</source>
+        <translation>Das Zertifikat wurde gelöscht</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="996"/>
+        <source>Do you want to delete the certificate and the key pair that share the same CKA_ID?</source>
+        <translation>Zertifikat und Schlüsselpaar mit derselben CKA_ID löschen?</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="1005"/>
+        <source>failed to get private key handle: %1</source>
+        <translation>Abrufen des Handles des privaten Schlüssels fehlgeschlagen: %1</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="1012"/>
+        <source>failed to get public key handle: %1</source>
+        <translation>Abrufen des Handles des öffentlichen Schlüssels fehlgeschlagen: %1</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="1114"/>
+        <source>The public key has been deleted</source>
+        <translation>Der öffentliche Schlüssel wurde gelöscht</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="1286"/>
+        <source>The private key has been deleted</source>
+        <translation>Der private Schlüssel wurde gelöscht</translation>
+    </message>
+    <message>
+        <location filename="../hsm_man_dlg.cpp" line="1456"/>
+        <source>The secret key has been deleted</source>
+        <translation>Der geheime Schlüssel wurde gelöscht</translation>
+    </message>
+    <message>
         <source>Are you sure to delete the ceritificate</source>
         <translation type="vanished">Zertifikat wirklich löschen?</translation>
     </message>
@@ -5654,15 +5953,12 @@ Do you want to delete the file and continue?</source>
         <translation>Zertifikat wirklich löschen?</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="931"/>
-        <location filename="../hsm_man_dlg.cpp" line="1032"/>
         <source>The certificate is deleted</source>
-        <translation>Zertifikat wurde gelöscht</translation>
+        <translation type="vanished">Zertifikat wurde gelöscht</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="996"/>
         <source>Do you want to delete a certificate and key pair with the same CKA_ID?</source>
-        <translation>Alle Schlüsselpaare mit derselben CKA_ID wie das Zertifikat löschen?</translation>
+        <translation type="vanished">Alle Schlüsselpaare mit derselben CKA_ID wie das Zertifikat löschen?</translation>
     </message>
     <message>
         <source>fail to get private handle: %1</source>
@@ -5683,9 +5979,8 @@ Do you want to delete the file and continue?</source>
         <translation>Öffentlichen Schlüssel wirklich löschen?</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="1114"/>
         <source>The public key is deleted</source>
-        <translation>Öffentlicher Schlüssel wurde gelöscht</translation>
+        <translation type="vanished">Öffentlicher Schlüssel wurde gelöscht</translation>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1316"/>
@@ -5698,19 +5993,16 @@ Do you want to delete the file and continue?</source>
         <translation>Privaten Schlüssel wirklich löschen?</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="1005"/>
         <source>failed to get private handle: %1</source>
-        <translation>Abrufen des Handles für den privaten Schlüssel fehlgeschlagen: %1</translation>
+        <translation type="vanished">Abrufen des Handles für den privaten Schlüssel fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="1012"/>
         <source>failed to get public handle: %1</source>
-        <translation>Abrufen des Handles für den öffentlichen Schlüssel fehlgeschlagen: %1</translation>
+        <translation type="vanished">Abrufen des Handles für den öffentlichen Schlüssel fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="1286"/>
         <source>The private key is deleted</source>
-        <translation>Privater Schlüssel wurde gelöscht</translation>
+        <translation type="vanished">Privater Schlüssel wurde gelöscht</translation>
     </message>
     <message>
         <location filename="../hsm_man_dlg.cpp" line="1450"/>
@@ -5718,17 +6010,15 @@ Do you want to delete the file and continue?</source>
         <translation>Geheimen Schlüssel wirklich löschen?</translation>
     </message>
     <message>
-        <location filename="../hsm_man_dlg.cpp" line="1456"/>
         <source>The secret key is deleted</source>
-        <translation>Geheimer Schlüssel wurde gelöscht</translation>
+        <translation type="vanished">Geheimer Schlüssel wurde gelöscht</translation>
     </message>
 </context>
 <context>
     <name>ImportCertDlg</name>
     <message>
-        <location filename="../import_cert_dlg.ui" line="165"/>
         <source>Cert Path</source>
-        <translation>Zertifikatspfad</translation>
+        <translation type="vanished">Zertifikatspfad</translation>
     </message>
     <message>
         <source>Login</source>
@@ -5821,6 +6111,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../import_cert_dlg.ui" line="48"/>
         <source>Import Certificate</source>
         <translation>Zertifikat importieren</translation>
+    </message>
+    <message>
+        <location filename="../import_cert_dlg.ui" line="165"/>
+        <source>Certificate Path</source>
+        <translation>Zertifikatspfad</translation>
     </message>
     <message>
         <location filename="../import_cert_dlg.ui" line="236"/>
@@ -6026,9 +6321,8 @@ Do you want to delete the file and continue?</source>
         <translation>PFX importieren</translation>
     </message>
     <message>
-        <location filename="../import_pfx_dlg.cpp" line="328"/>
         <source>Select a pfx file</source>
-        <translation>Bitte PFX-Datei auswählen</translation>
+        <translation type="vanished">Bitte PFX-Datei auswählen</translation>
     </message>
     <message>
         <location filename="../import_pfx_dlg.cpp" line="338"/>
@@ -6041,9 +6335,13 @@ Do you want to delete the file and continue?</source>
         <translation>Dekodieren der PFX-Datei fehlgeschlagen</translation>
     </message>
     <message>
-        <location filename="../import_pfx_dlg.cpp" line="101"/>
         <source>Find a PFX</source>
-        <translation>Bitte PFX auswählen</translation>
+        <translation type="vanished">Bitte PFX auswählen</translation>
+    </message>
+    <message>
+        <location filename="../import_pfx_dlg.cpp" line="101"/>
+        <source>Find a PFX file</source>
+        <translation>PFX-Datei suchen</translation>
     </message>
     <message>
         <location filename="../import_pfx_dlg.cpp" line="103"/>
@@ -6067,6 +6365,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../import_pfx_dlg.cpp" line="115"/>
         <source>DN value</source>
         <translation>DN-Wert</translation>
+    </message>
+    <message>
+        <location filename="../import_pfx_dlg.cpp" line="328"/>
+        <source>Select a PFX file</source>
+        <translation>Bitte PFX-Datei auswählen</translation>
     </message>
     <message>
         <location filename="../import_pfx_dlg.cpp" line="467"/>
@@ -6097,8 +6400,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../import_pfx_dlg.cpp" line="1379"/>
+        <source>failed to create RSA public key: %1</source>
+        <translation>Erstellen des öffentlichen RSA-Schlüssels fehlgeschlagen: %1</translation>
+    </message>
+    <message>
         <source>failed to create RSA public key(%1)</source>
-        <translation>Erstellen des öffentlichen RSA-Schlüssels fehlgeschlagen(%1)</translation>
+        <translation type="vanished">Erstellen des öffentlichen RSA-Schlüssels fehlgeschlagen(%1)</translation>
     </message>
     <message>
         <source>fail to create RSA public key(%1)</source>
@@ -6248,6 +6555,16 @@ Do you want to delete the file and continue?</source>
         <translation>Slot-Informationen</translation>
     </message>
     <message>
+        <location filename="../import_pri_key_dlg.ui" line="169"/>
+        <source>Encrypted Private Key</source>
+        <translation>Verschlüsselter privater Schlüssel</translation>
+    </message>
+    <message>
+        <location filename="../import_pri_key_dlg.ui" line="176"/>
+        <source>Also save the public key derived from the private key</source>
+        <translation>Aus dem privaten Schlüssel abgeleiteten öffentlichen Schlüssel ebenfalls speichern</translation>
+    </message>
+    <message>
         <location filename="../import_pri_key_dlg.ui" line="295"/>
         <source>Private Key</source>
         <translation>Privater Schlüssel</translation>
@@ -6361,9 +6678,8 @@ Do you want to delete the file and continue?</source>
         <translation>EndDate</translation>
     </message>
     <message>
-        <location filename="../import_pri_key_dlg.ui" line="169"/>
         <source>Encrypted PrivateKey</source>
-        <translation>Verschlüsselter privater Schlüssel</translation>
+        <translation type="vanished">Verschlüsselter privater Schlüssel</translation>
     </message>
     <message>
         <location filename="../import_pri_key_dlg.ui" line="265"/>
@@ -6414,9 +6730,8 @@ Do you want to delete the file and continue?</source>
         <translation>Privaten Schlüssel importieren</translation>
     </message>
     <message>
-        <location filename="../import_pri_key_dlg.ui" line="176"/>
         <source>Save public key from private key</source>
-        <translation>Öffentlichen Schlüssel aus privatem Schlüssel speichern</translation>
+        <translation type="vanished">Öffentlichen Schlüssel aus privatem Schlüssel speichern</translation>
     </message>
     <message>
         <location filename="../import_pri_key_dlg.ui" line="329"/>
@@ -6453,6 +6768,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../import_pri_key_dlg.cpp" line="100"/>
+        <location filename="../import_pri_key_dlg.cpp" line="280"/>
         <source>Find a private key</source>
         <translation>Bitte privaten Schlüssel auswählen</translation>
     </message>
@@ -6476,9 +6792,8 @@ Do you want to delete the file and continue?</source>
         <translation>Hexadezimalwert</translation>
     </message>
     <message>
-        <location filename="../import_pri_key_dlg.cpp" line="280"/>
         <source>find a private key</source>
-        <translation>Bitte privaten Schlüssel auswählen</translation>
+        <translation type="vanished">Bitte privaten Schlüssel auswählen</translation>
     </message>
     <message>
         <location filename="../import_pri_key_dlg.cpp" line="288"/>
@@ -6530,6 +6845,11 @@ Do you want to delete the file and continue?</source>
         <translation>Slot-Informationen</translation>
     </message>
     <message>
+        <location filename="../init_pin_dlg.ui" line="165"/>
+        <source>Confirm PIN</source>
+        <translation>PIN bestätigen</translation>
+    </message>
+    <message>
         <location filename="../init_pin_dlg.ui" line="185"/>
         <source>PIN</source>
         <translation>PIN</translation>
@@ -6543,9 +6863,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Anmelden</translation>
     </message>
     <message>
-        <location filename="../init_pin_dlg.ui" line="165"/>
         <source>PIN Confirm</source>
-        <translation>PIN bestätigen</translation>
+        <translation type="vanished">PIN bestätigen</translation>
     </message>
     <message>
         <location filename="../init_pin_dlg.ui" line="14"/>
@@ -6567,9 +6886,8 @@ Do you want to delete the file and continue?</source>
         <translation>Bitte PIN eingeben</translation>
     </message>
     <message>
-        <location filename="../init_pin_dlg.cpp" line="69"/>
         <source>Enter a confirm PIN</source>
-        <translation>Bitte Bestätigungs-PIN eingeben</translation>
+        <translation type="vanished">Bitte Bestätigungs-PIN eingeben</translation>
     </message>
     <message>
         <location filename="../init_pin_dlg.cpp" line="77"/>
@@ -6579,6 +6897,11 @@ Do you want to delete the file and continue?</source>
     <message>
         <source>PIN and PIN confirm values are different</source>
         <translation type="vanished">PIN und Bestätigung stimmen nicht überein</translation>
+    </message>
+    <message>
+        <location filename="../init_pin_dlg.cpp" line="69"/>
+        <source>Confirm the PIN</source>
+        <translation>Bitte PIN bestätigen</translation>
     </message>
     <message>
         <location filename="../init_pin_dlg.cpp" line="97"/>
@@ -6649,14 +6972,18 @@ Do you want to delete the file and continue?</source>
         <translation>Bitte PIN eingeben</translation>
     </message>
     <message>
-        <location filename="../init_token_dlg.cpp" line="80"/>
         <source>PIN and PIN confirm values are different</source>
-        <translation>PIN und Bestätigung stimmen nicht überein</translation>
+        <translation type="vanished">PIN und Bestätigung stimmen nicht überein</translation>
     </message>
     <message>
         <location filename="../init_token_dlg.cpp" line="62"/>
         <source>Please enter a label</source>
         <translation>Bitte Bezeichnung eingeben</translation>
+    </message>
+    <message>
+        <location filename="../init_token_dlg.cpp" line="80"/>
+        <source>PINs do not match</source>
+        <translation>Die PINs stimmen nicht überein</translation>
     </message>
     <message>
         <location filename="../init_token_dlg.cpp" line="103"/>
@@ -6677,8 +7004,9 @@ Do you want to delete the file and continue?</source>
         <translation>Aktuelle Lizenz</translation>
     </message>
     <message>
+        <location filename="../lcn_info_dlg.ui" line="158"/>
         <source>Issue Date</source>
-        <translation type="vanished">Ausstellungsdatum</translation>
+        <translation>Ausstellungsdatum</translation>
     </message>
     <message>
         <source>CryptokiMan License Information</source>
@@ -6691,9 +7019,8 @@ Do you want to delete the file and continue?</source>
         <translation>E-Mail</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="272"/>
         <source>Expire Date</source>
-        <translation>Ablaufdatum</translation>
+        <translation type="vanished">Ablaufdatum</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="283"/>
@@ -6701,9 +7028,8 @@ Do you want to delete the file and continue?</source>
         <translation>Nachricht</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="317"/>
         <source>CryptokiMan</source>
-        <translation>CryptokiMan</translation>
+        <translation type="vanished">CryptokiMan</translation>
     </message>
     <message>
         <source>Do stop showing this message for the time being</source>
@@ -6746,6 +7072,16 @@ Do you want to delete the file and continue?</source>
         <translation>CryptokiStudio-Lizenzinformationen</translation>
     </message>
     <message>
+        <location filename="../lcn_info_dlg.ui" line="272"/>
+        <source>Expiration Date</source>
+        <translation>Ablaufdatum</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.ui" line="317"/>
+        <source>CryptokiStudio</source>
+        <translation>CryptokiStudio</translation>
+    </message>
+    <message>
         <location filename="../lcn_info_dlg.ui" line="326"/>
         <source>Don&apos;t show this message again for now</source>
         <translation>Diese Meldung vorerst nicht mehr anzeigen</translation>
@@ -6781,28 +7117,25 @@ Do you want to delete the file and continue?</source>
         <translation>Bitte Lizenzschlüssel eingeben</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="571"/>
         <source>failed to get license %1 : %2</source>
-        <translation>Abrufen der Lizenz fehlgeschlagen %1 : %2</translation>
+        <translation type="vanished">Abrufen der Lizenz fehlgeschlagen %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="705"/>
         <source>failed to renew license %1 : %2</source>
-        <translation>Erneuern der Lizenz fehlgeschlagen %1 : %2</translation>
+        <translation type="vanished">Erneuern der Lizenz fehlgeschlagen %1 : %2</translation>
     </message>
     <message>
         <source>This CryptokiMan is unlicensed version</source>
         <translation type="vanished">CryptokiMan ist eine nicht lizenzierte Version</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="131"/>
+        <location filename="../lcn_info_dlg.cpp" line="135"/>
         <source>[Expired:%1]</source>
         <translation>[Ablaufdatum : %1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="139"/>
         <source>[No license]</source>
-        <translation>[Keine Lizenz]</translation>
+        <translation type="vanished">[Keine Lizenz]</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="223"/>
@@ -6815,8 +7148,23 @@ Do you want to delete the file and continue?</source>
         <translation>Parsen der Lizenz fehlgeschlagen [%1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="592"/>
         <source>license is not valid [%1]</source>
+        <translation type="vanished">Die Lizenz ist ungültig [%1]</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="121"/>
+        <location filename="../lcn_info_dlg.cpp" line="126"/>
+        <source>This is %1 edition</source>
+        <translation>Dies ist die %1-Edition</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="571"/>
+        <source>Failed to get license %1: %2</source>
+        <translation>Abrufen der Lizenz fehlgeschlagen %1: %2</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="592"/>
+        <source>The license is invalid [%1]</source>
         <translation>Die Lizenz ist ungültig [%1]</translation>
     </message>
     <message>
@@ -6842,13 +7190,42 @@ Do you want to delete the file and continue?</source>
         <translation>Kostenlose Lizenz anfordern?</translation>
     </message>
     <message>
+        <location filename="../lcn_info_dlg.cpp" line="657"/>
+        <source>Failed to get free license %1: %2</source>
+        <translation>Abrufen der kostenlosen Lizenz fehlgeschlagen %1: %2</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="693"/>
+        <source>No license is currently installed.</source>
+        <translation>Derzeit ist keine Lizenz installiert.</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="705"/>
+        <source>Failed to renew license %1: %2</source>
+        <translation>Erneuern der Lizenz fehlgeschlagen %1: %2</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="729"/>
+        <source>The license is invalid : %1</source>
+        <translation>Die Lizenz ist ungültig : %1</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="748"/>
+        <source>Do you want to remove invalid license information?</source>
+        <translation>Ungültige Lizenzinformationen entfernen?</translation>
+    </message>
+    <message>
+        <location filename="../lcn_info_dlg.cpp" line="755"/>
+        <source>Invalid license settings have been removed.</source>
+        <translation>Ungültige Lizenzeinstellungen wurden entfernt.</translation>
+    </message>
+    <message>
         <source>Enter a email</source>
         <translation type="vanished">Bitte E-Mail-Adresse eingeben</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="657"/>
         <source>failed to get free license %1 : %2</source>
-        <translation>Abrufen der kostenlosen Lizenz fehlgeschlagen %1 : %2</translation>
+        <translation type="vanished">Abrufen der kostenlosen Lizenz fehlgeschlagen %1 : %2</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="670"/>
@@ -6856,9 +7233,8 @@ Do you want to delete the file and continue?</source>
         <translation>Die kostenlose Lizenz wurde ausgestellt. Jetzt neu starten?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="693"/>
         <source>There is currently no license</source>
-        <translation>Derzeit ist keine Lizenz vorhanden</translation>
+        <translation type="vanished">Derzeit ist keine Lizenz vorhanden</translation>
     </message>
     <message>
         <location filename="../lcn_info_dlg.cpp" line="765"/>
@@ -6866,29 +7242,24 @@ Do you want to delete the file and continue?</source>
         <translation>Durchsuchen</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="729"/>
         <source>License is invalid : %1</source>
-        <translation>Die Lizenz ist ungültig: %1</translation>
+        <translation type="vanished">Die Lizenz ist ungültig: %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="117"/>
         <source>This is a licensed version of CryptokiStudio</source>
-        <translation>CryptokiStudio ist eine lizenzierte Version</translation>
+        <translation type="vanished">CryptokiStudio ist eine lizenzierte Version</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="122"/>
         <source>This is an unlicensed version of CryptokiStudio</source>
-        <translation>CryptokiStudio ist eine nicht lizenzierte Version</translation>
+        <translation type="vanished">CryptokiStudio ist eine nicht lizenzierte Version</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="748"/>
         <source>Are you sure you want to remove invalid license information?</source>
-        <translation>Ungültige Lizenzinformationen entfernen?</translation>
+        <translation type="vanished">Ungültige Lizenzinformationen entfernen?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="755"/>
         <source>Remove invalid license settings</source>
-        <translation>Ungültige Lizenzeinstellungen entfernen</translation>
+        <translation type="vanished">Ungültige Lizenzeinstellungen entfernen</translation>
     </message>
     <message>
         <source>license is not valid:%1</source>
@@ -6899,9 +7270,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Derzeit ist keine Lizenz vorhanden</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.ui" line="158"/>
         <source>Issued Date</source>
-        <translation>Ausstellungsdatum</translation>
+        <translation type="vanished">Ausstellungsdatum</translation>
     </message>
     <message>
         <source>The current license is longer period</source>
@@ -6978,9 +7348,13 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Sitzung</translation>
     </message>
     <message>
-        <location filename="../login_dlg.cpp" line="73"/>
         <source>OpenSession is required</source>
-        <translation>OpenSession ist erforderlich</translation>
+        <translation type="vanished">OpenSession ist erforderlich</translation>
+    </message>
+    <message>
+        <location filename="../login_dlg.cpp" line="73"/>
+        <source>Open a session first</source>
+        <translation>Bitte zuerst eine Sitzung öffnen</translation>
     </message>
     <message>
         <location filename="../login_dlg.cpp" line="81"/>
@@ -7069,9 +7443,8 @@ Do you want to delete the file and continue?</source>
         <translation>Entladen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="229"/>
         <source>Unload cryptoki library</source>
-        <translation>Cryptoki-Bibliothek entladen</translation>
+        <translation type="vanished">Cryptoki-Bibliothek entladen</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="235"/>
@@ -7196,9 +7569,8 @@ Do you want to delete the file and continue?</source>
         <translation>Privaten ECDSA-Schlüssel erstellen</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="154"/>
         <source>Create EDDSA Public Key</source>
-        <translation>Öffentlichen EDDSA-Schlüssel erstellen</translation>
+        <translation type="vanished">Öffentlichen EDDSA-Schlüssel erstellen</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="407"/>
@@ -7206,9 +7578,8 @@ Do you want to delete the file and continue?</source>
         <translation>Öffentlichen PKCS11-EDDSA-Schlüssel erstellen</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="161"/>
         <source>Create EDDSA Private Key</source>
-        <translation>Privaten EDDSA-Schlüssel erstellen</translation>
+        <translation type="vanished">Privaten EDDSA-Schlüssel erstellen</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="415"/>
@@ -7217,6 +7588,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="476"/>
+        <location filename="../mainwindow.cpp" line="2762"/>
         <location filename="../mainwindows2.cpp" line="217"/>
         <source>Edit Attribute List</source>
         <translation>Attributliste bearbeiten</translation>
@@ -7231,14 +7603,12 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Objekte suchen</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="280"/>
         <source>HSM Manage</source>
-        <translation>HSM-Verwaltung</translation>
+        <translation type="vanished">HSM-Verwaltung</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="581"/>
         <source>HSM Management</source>
-        <translation>HSM-Verwaltung</translation>
+        <translation type="vanished">HSM-Verwaltung</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="701"/>
@@ -7303,6 +7673,51 @@ Do you want to delete the file and continue?</source>
         <translation>[%1] ist keine gültige Bibliothek: %2</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="156"/>
+        <source>Information</source>
+        <translation>Informationen</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="178"/>
+        <source>Information and Log</source>
+        <translation>Informationen und Log</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="220"/>
+        <source>Open Cryptoki library</source>
+        <translation>Cryptoki-Bibliothek öffnen</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="229"/>
+        <source>Unload Cryptoki library</source>
+        <translation>Cryptoki-Bibliothek entladen</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="404"/>
+        <source>Creating an EdDSA public key</source>
+        <translation>Einen öffentlichen EdDSA-Schlüssel erstellen</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="412"/>
+        <source>Creating an EdDSA private key</source>
+        <translation>Einen privaten EdDSA-Schlüssel erstellen</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="704"/>
+        <source>Look up PKCS#11 type names</source>
+        <translation>PKCS#11-Typnamen nachschlagen</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="720"/>
+        <source>Cryptographic Algorithm Validation Program</source>
+        <translation>Cryptographic Algorithm Validation Program (CAVP)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="766"/>
+        <source>Pause log</source>
+        <translation>Log anhalten</translation>
+    </message>
+    <message>
         <location filename="../mainwindow.cpp" line="774"/>
         <source>CryptokiStudio Settings</source>
         <translation>CryptokiStudio-Einstellungen</translation>
@@ -7311,6 +7726,21 @@ Do you want to delete the file and continue?</source>
         <location filename="../mainwindow.cpp" line="789"/>
         <source>CryptokiStudio manual</source>
         <translation>CryptokiStudio-Handbuch</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="795"/>
+        <source>Report a Bug or Issue</source>
+        <translation>Fehler oder Problem melden</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="801"/>
+        <source>Q&amp;A</source>
+        <translation>Q&amp;A</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="804"/>
+        <source>Questions and Answers</source>
+        <translation>Fragen und Antworten</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="807"/>
@@ -7515,6 +7945,8 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="645"/>
+        <location filename="../mainwindow.cpp" line="648"/>
+        <location filename="../mainwindows2.cpp" line="308"/>
         <source>Initialize Token</source>
         <translation>Token initialisieren</translation>
     </message>
@@ -7592,38 +8024,66 @@ Do you want to delete the file and continue?</source>
         <translation>&amp;Ansicht</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="18"/>
         <source>File ToolBar</source>
+        <translation type="vanished">Datei-Symbolleiste</translation>
+    </message>
+    <message>
+        <source>Module ToolBar</source>
+        <translation type="vanished">Modul-Symbolleiste</translation>
+    </message>
+    <message>
+        <source>Object ToolBar</source>
+        <translation type="vanished">Objekt-Symbolleiste</translation>
+    </message>
+    <message>
+        <source>Cryptogram ToolBar</source>
+        <translation type="vanished">Kryptografie-Symbolleiste</translation>
+    </message>
+    <message>
+        <source>Import ToolBar</source>
+        <translation type="vanished">Import-Symbolleiste</translation>
+    </message>
+    <message>
+        <source>Tools ToolBar</source>
+        <translation type="vanished">Werkzeug-Symbolleiste</translation>
+    </message>
+    <message>
+        <source>Help ToolBar</source>
+        <translation type="vanished">Hilfe-Symbolleiste</translation>
+    </message>
+    <message>
+        <location filename="../mainwindows2.cpp" line="18"/>
+        <source>File Toolbar</source>
         <translation>Datei-Symbolleiste</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="21"/>
-        <source>Module ToolBar</source>
+        <source>Module Toolbar</source>
         <translation>Modul-Symbolleiste</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="22"/>
-        <source>Object ToolBar</source>
+        <source>Object Toolbar</source>
         <translation>Objekt-Symbolleiste</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="23"/>
-        <source>Cryptogram ToolBar</source>
+        <source>Cryptography Toolbar</source>
         <translation>Kryptografie-Symbolleiste</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="24"/>
-        <source>Import ToolBar</source>
+        <source>Import Toolbar</source>
         <translation>Import-Symbolleiste</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="25"/>
-        <source>Tools ToolBar</source>
+        <source>Tools Toolbar</source>
         <translation>Werkzeug-Symbolleiste</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="26"/>
-        <source>Help ToolBar</source>
+        <source>Help Toolbar</source>
         <translation>Hilfe-Symbolleiste</translation>
     </message>
     <message>
@@ -7637,6 +8097,16 @@ Do you want to delete the file and continue?</source>
         <translation>Öffnen</translation>
     </message>
     <message>
+        <location filename="../mainwindows2.cpp" line="154"/>
+        <source>Create EdDSA Public Key</source>
+        <translation>Öffentlichen EdDSA-Schlüssel erstellen</translation>
+    </message>
+    <message>
+        <location filename="../mainwindows2.cpp" line="161"/>
+        <source>Create EdDSA Private Key</source>
+        <translation>Privaten EdDSA-Schlüssel erstellen</translation>
+    </message>
+    <message>
         <location filename="../mainwindows2.cpp" line="182"/>
         <source>Create PQC Public Key</source>
         <translation>Öffentlichen PQC-Schlüssel erstellen</translation>
@@ -7645,6 +8115,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../mainwindows2.cpp" line="189"/>
         <source>Create PQC Private Key</source>
         <translation>Privaten PQC-Schlüssel erstellen</translation>
+    </message>
+    <message>
+        <location filename="../mainwindows2.cpp" line="1229"/>
+        <source>Reset the toolbar to its default layout?</source>
+        <translation>Symbolleiste auf das Standardlayout zurücksetzen?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="460"/>
@@ -7702,9 +8177,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Privaten Schlüssel importieren</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="308"/>
         <source>Init Token</source>
-        <translation>Token initialisieren</translation>
+        <translation type="vanished">Token initialisieren</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="653"/>
@@ -7728,9 +8202,8 @@ Do you want to delete the file and continue?</source>
         <translation>Ausgangszustand</translation>
     </message>
     <message>
-        <location filename="../mainwindows2.cpp" line="1229"/>
         <source>Would you like to change to the initial toolbar view?</source>
-        <translation>Die Symbolleisten wurden zurückgesetzt. Jetzt neu starten, um die Änderung zu übernehmen?</translation>
+        <translation type="vanished">Die Symbolleisten wurden zurückgesetzt. Jetzt neu starten, um die Änderung zu übernehmen?</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="1240"/>
@@ -7793,9 +8266,8 @@ Do you want to delete the file and continue?</source>
         <translation>Signatur</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="156"/>
         <source>information</source>
-        <translation>Informationen</translation>
+        <translation type="vanished">Informationen</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="212"/>
@@ -7803,9 +8275,8 @@ Do you want to delete the file and continue?</source>
         <translation>Neues Fenster öffnen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="220"/>
         <source>Open cryptoki library</source>
-        <translation>Cryptoki-Bibliothek öffnen</translation>
+        <translation type="vanished">Cryptoki-Bibliothek öffnen</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="264"/>
@@ -7871,6 +8342,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="366"/>
+        <location filename="../mainwindow.cpp" line="455"/>
         <source>PKCS11 C_CreateObject</source>
         <translation>PKCS11 C_CreateObject</translation>
     </message>
@@ -7933,9 +8405,8 @@ Do you want to delete the file and continue?</source>
         <translation>Privaten PKCS11-PQC-Schlüssel erstellen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="455"/>
         <source>PKCS11 C_CreateKey</source>
-        <translation>PKCS11 C_CreateKey</translation>
+        <translation type="vanished">PKCS11 C_CreateKey</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="463"/>
@@ -7971,6 +8442,8 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="578"/>
+        <location filename="../mainwindow.cpp" line="581"/>
+        <location filename="../mainwindows2.cpp" line="280"/>
         <source>HSM Manager</source>
         <translation>HSM-Manager</translation>
     </message>
@@ -7980,9 +8453,8 @@ Do you want to delete the file and continue?</source>
         <translation>Privaten Schlüssel importieren</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="648"/>
         <source>Initialize token</source>
-        <translation>Token initialisieren</translation>
+        <translation type="vanished">Token initialisieren</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="680"/>
@@ -8000,9 +8472,8 @@ Do you want to delete the file and continue?</source>
         <translation>Abgeleiteter Schlüssel</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="704"/>
         <source>Type name information</source>
-        <translation>Typnameninformationen</translation>
+        <translation type="vanished">Typnameninformationen</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="712"/>
@@ -8016,9 +8487,8 @@ Do you want to delete the file and continue?</source>
         <translation>CAVP</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="720"/>
         <source>Cryptography Algorithm Validation Program</source>
-        <translation>Cryptography Algorithm Valication Program</translation>
+        <translation type="vanished">Cryptography Algorithm Valication Program</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="755"/>
@@ -8030,7 +8500,7 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Log</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3373"/>
+        <location filename="../mainwindow.cpp" line="3370"/>
         <source>Mechanism</source>
         <translation>Algorithmus</translation>
     </message>
@@ -8040,14 +8510,12 @@ Do you want to delete the file and continue?</source>
         <translation>Wirklich beenden?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="404"/>
         <source>Creating an EDDSA Public key</source>
-        <translation>Öffentlichen EDDSA-Schlüssel erstellen</translation>
+        <translation type="vanished">Öffentlichen EDDSA-Schlüssel erstellen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="412"/>
         <source>Creating an EDDSA Private key</source>
-        <translation>Privaten EDDSA-Schlüssel erstellen</translation>
+        <translation type="vanished">Privaten EDDSA-Schlüssel erstellen</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="763"/>
@@ -8090,9 +8558,8 @@ Do you want to delete the file and continue?</source>
         <translation>Objekt anzeigen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2762"/>
         <source>Edit AttributeList</source>
-        <translation>Attributliste bearbeiten</translation>
+        <translation type="vanished">Attributliste bearbeiten</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2769"/>
@@ -8100,84 +8567,80 @@ Do you want to delete the file and continue?</source>
         <translation>Zertifikat exportieren</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2776"/>
         <source>Export PublicKey</source>
-        <translation>Öffentlichen Schlüssel exportieren</translation>
+        <translation type="vanished">Öffentlichen Schlüssel exportieren</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2777"/>
         <source>View PublicKey</source>
-        <translation>Öffentlichen Schlüssel anzeigen</translation>
+        <translation type="vanished">Öffentlichen Schlüssel anzeigen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2784"/>
         <source>Export PrivateKey</source>
-        <translation>Privaten Schlüssel exportieren</translation>
+        <translation type="vanished">Privaten Schlüssel exportieren</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="2785"/>
         <source>View PrivateKey</source>
-        <translation>Privaten Schlüssel anzeigen</translation>
+        <translation type="vanished">Privaten Schlüssel anzeigen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3373"/>
+        <location filename="../mainwindow.cpp" line="3370"/>
         <source>MinSize</source>
         <translation>Minimale Größe</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3373"/>
+        <location filename="../mainwindow.cpp" line="3370"/>
         <source>MaxSize</source>
         <translation>Maximale Größe</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3373"/>
+        <location filename="../mainwindow.cpp" line="3370"/>
         <source>Flags</source>
         <translation>Flags</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3522"/>
+        <location filename="../mainwindow.cpp" line="3519"/>
         <source>Class</source>
         <translation>Klasse</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3522"/>
+        <location filename="../mainwindow.cpp" line="3519"/>
         <source>Object Size</source>
         <translation>Objektgröße</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3522"/>
-        <location filename="../mainwindow.cpp" line="4906"/>
-        <location filename="../mainwindow.cpp" line="4987"/>
-        <location filename="../mainwindow.cpp" line="5054"/>
-        <location filename="../mainwindow.cpp" line="5121"/>
-        <location filename="../mainwindow.cpp" line="5188"/>
+        <location filename="../mainwindow.cpp" line="3519"/>
+        <location filename="../mainwindow.cpp" line="4903"/>
+        <location filename="../mainwindow.cpp" line="4984"/>
+        <location filename="../mainwindow.cpp" line="5051"/>
+        <location filename="../mainwindow.cpp" line="5118"/>
+        <location filename="../mainwindow.cpp" line="5185"/>
         <source>Handle</source>
         <translation>Handle</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3777"/>
-        <location filename="../mainwindow.cpp" line="3878"/>
-        <location filename="../mainwindow.cpp" line="3980"/>
-        <location filename="../mainwindow.cpp" line="4078"/>
-        <location filename="../mainwindow.cpp" line="4162"/>
-        <location filename="../mainwindow.cpp" line="4906"/>
-        <location filename="../mainwindow.cpp" line="4987"/>
-        <location filename="../mainwindow.cpp" line="5054"/>
-        <location filename="../mainwindow.cpp" line="5121"/>
-        <location filename="../mainwindow.cpp" line="5188"/>
+        <location filename="../mainwindow.cpp" line="3774"/>
+        <location filename="../mainwindow.cpp" line="3875"/>
+        <location filename="../mainwindow.cpp" line="3977"/>
+        <location filename="../mainwindow.cpp" line="4075"/>
+        <location filename="../mainwindow.cpp" line="4159"/>
+        <location filename="../mainwindow.cpp" line="4903"/>
+        <location filename="../mainwindow.cpp" line="4984"/>
+        <location filename="../mainwindow.cpp" line="5051"/>
+        <location filename="../mainwindow.cpp" line="5118"/>
+        <location filename="../mainwindow.cpp" line="5185"/>
         <source>Label</source>
         <translation>Bezeichnung</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3373"/>
-        <location filename="../mainwindow.cpp" line="3777"/>
-        <location filename="../mainwindow.cpp" line="3878"/>
-        <location filename="../mainwindow.cpp" line="3980"/>
-        <location filename="../mainwindow.cpp" line="4078"/>
-        <location filename="../mainwindow.cpp" line="4906"/>
-        <location filename="../mainwindow.cpp" line="4987"/>
-        <location filename="../mainwindow.cpp" line="5054"/>
-        <location filename="../mainwindow.cpp" line="5121"/>
+        <location filename="../mainwindow.cpp" line="3370"/>
+        <location filename="../mainwindow.cpp" line="3774"/>
+        <location filename="../mainwindow.cpp" line="3875"/>
+        <location filename="../mainwindow.cpp" line="3977"/>
+        <location filename="../mainwindow.cpp" line="4075"/>
+        <location filename="../mainwindow.cpp" line="4903"/>
+        <location filename="../mainwindow.cpp" line="4984"/>
+        <location filename="../mainwindow.cpp" line="5051"/>
+        <location filename="../mainwindow.cpp" line="5118"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
@@ -8197,27 +8660,47 @@ Do you want to delete the file and continue?</source>
         <translation>Protokollierung wird angehalten</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3777"/>
-        <location filename="../mainwindow.cpp" line="4906"/>
+        <location filename="../mainwindow.cpp" line="2776"/>
+        <source>Export Public Key</source>
+        <translation>Öffentlichen Schlüssel exportieren</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2777"/>
+        <source>View Public Key</source>
+        <translation>Öffentlichen Schlüssel anzeigen</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2784"/>
+        <source>Export Private Key</source>
+        <translation>Privaten Schlüssel exportieren</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="2785"/>
+        <source>View Private Key</source>
+        <translation>Privaten Schlüssel anzeigen</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="3774"/>
+        <location filename="../mainwindow.cpp" line="4903"/>
         <source>Subject</source>
         <translation>Subject</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3777"/>
-        <location filename="../mainwindow.cpp" line="3878"/>
-        <location filename="../mainwindow.cpp" line="3980"/>
-        <location filename="../mainwindow.cpp" line="4078"/>
-        <location filename="../mainwindow.cpp" line="4162"/>
+        <location filename="../mainwindow.cpp" line="3774"/>
+        <location filename="../mainwindow.cpp" line="3875"/>
+        <location filename="../mainwindow.cpp" line="3977"/>
+        <location filename="../mainwindow.cpp" line="4075"/>
+        <location filename="../mainwindow.cpp" line="4159"/>
         <source>Object</source>
         <translation>Ziel</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3878"/>
-        <location filename="../mainwindow.cpp" line="3980"/>
-        <location filename="../mainwindow.cpp" line="4078"/>
-        <location filename="../mainwindow.cpp" line="4987"/>
-        <location filename="../mainwindow.cpp" line="5054"/>
-        <location filename="../mainwindow.cpp" line="5121"/>
+        <location filename="../mainwindow.cpp" line="3875"/>
+        <location filename="../mainwindow.cpp" line="3977"/>
+        <location filename="../mainwindow.cpp" line="4075"/>
+        <location filename="../mainwindow.cpp" line="4984"/>
+        <location filename="../mainwindow.cpp" line="5051"/>
+        <location filename="../mainwindow.cpp" line="5118"/>
         <source>KeyType</source>
         <translation>Schlüsseltyp</translation>
     </message>
@@ -8270,9 +8753,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Verschlüsseln</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="178"/>
         <source>Information And Log Window</source>
-        <translation>Informations- und Logfenster</translation>
+        <translation type="vanished">Informations- und Logfenster</translation>
     </message>
     <message>
         <location filename="../mainwindows2.cpp" line="168"/>
@@ -8300,25 +8782,21 @@ Do you want to delete the file and continue?</source>
         <translation>Log leeren</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="766"/>
         <source>Halt log</source>
-        <translation>Log anhalten</translation>
+        <translation type="vanished">Log anhalten</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="795"/>
         <location filename="../mainwindow.cpp" line="798"/>
         <source>Bug or Issue Report</source>
         <translation>Fehler oder Problem melden</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="801"/>
         <source>Q and A</source>
-        <translation>Frage stellen</translation>
+        <translation type="vanished">Frage stellen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="804"/>
         <source>Question and Answer</source>
-        <translation>Fragen und Antworten</translation>
+        <translation type="vanished">Fragen und Antworten</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="779"/>
@@ -8331,14 +8809,14 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Die Lizenz wurde geändert. Jetzt neu starten, um sie zu übernehmen?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4162"/>
-        <location filename="../mainwindow.cpp" line="5188"/>
+        <location filename="../mainwindow.cpp" line="4159"/>
+        <location filename="../mainwindow.cpp" line="5185"/>
         <source>Application</source>
         <translation>Anwendung</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4162"/>
-        <location filename="../mainwindow.cpp" line="5188"/>
+        <location filename="../mainwindow.cpp" line="4159"/>
+        <location filename="../mainwindow.cpp" line="5185"/>
         <source>ObjectID</source>
         <translation>Objekt-ID</translation>
     </message>
@@ -8526,8 +9004,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../make_csr_dlg.cpp" line="460"/>
-        <source>Enter DN</source>
+        <source>Enter a DN</source>
         <translation>Bitte DN eingeben</translation>
+    </message>
+    <message>
+        <source>Enter DN</source>
+        <translation type="vanished">Bitte DN eingeben</translation>
     </message>
     <message>
         <source>Insert DN</source>
@@ -8568,34 +9050,34 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Die Lizenz ist ungültig: %1</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="315"/>
+        <location filename="../man_applet.cpp" line="314"/>
         <source>There is an invalid format character: %1</source>
         <translation>Ungültiges Zeichenformat vorhanden: %1</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="350"/>
-        <location filename="../man_applet.cpp" line="365"/>
+        <location filename="../man_applet.cpp" line="361"/>
+        <location filename="../man_applet.cpp" line="376"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="375"/>
-        <location filename="../man_applet.cpp" line="389"/>
-        <location filename="../man_applet.cpp" line="405"/>
-        <location filename="../man_applet.cpp" line="429"/>
+        <location filename="../man_applet.cpp" line="386"/>
+        <location filename="../man_applet.cpp" line="400"/>
+        <location filename="../man_applet.cpp" line="416"/>
+        <location filename="../man_applet.cpp" line="440"/>
         <source>Yes</source>
         <translation>Ja</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="376"/>
-        <location filename="../man_applet.cpp" line="406"/>
-        <location filename="../man_applet.cpp" line="430"/>
+        <location filename="../man_applet.cpp" line="387"/>
+        <location filename="../man_applet.cpp" line="417"/>
+        <location filename="../man_applet.cpp" line="441"/>
         <source>No</source>
         <translation>Nein</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="390"/>
-        <location filename="../man_applet.cpp" line="407"/>
+        <location filename="../man_applet.cpp" line="401"/>
+        <location filename="../man_applet.cpp" line="418"/>
         <source>Cancel</source>
         <translation>Abbrechen</translation>
     </message>
@@ -8894,13 +9376,21 @@ Do you want to delete the file and continue?</source>
 <context>
     <name>NewPasswdDlg</name>
     <message>
-        <location filename="../new_passwd_dlg.ui" line="14"/>
         <source>New Password Window</source>
-        <translation>Fenster für neues Passwort</translation>
+        <translation type="vanished">Fenster für neues Passwort</translation>
+    </message>
+    <message>
+        <source>New Password Input</source>
+        <translation type="vanished">Neues Passwort eingeben</translation>
+    </message>
+    <message>
+        <location filename="../new_passwd_dlg.ui" line="14"/>
+        <source>New Password</source>
+        <translation>Neues Passwort</translation>
     </message>
     <message>
         <location filename="../new_passwd_dlg.ui" line="22"/>
-        <source>New Password Input</source>
+        <source>Enter New Password</source>
         <translation>Neues Passwort eingeben</translation>
     </message>
     <message>
@@ -8930,8 +9420,12 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../new_passwd_dlg.cpp" line="44"/>
+        <source>Confirm the password</source>
+        <translation>Bitte Passwort bestätigen</translation>
+    </message>
+    <message>
         <source>Enter a confirm password</source>
-        <translation>Bitte Bestätigungspasswort eingeben</translation>
+        <translation type="vanished">Bitte Bestätigungspasswort eingeben</translation>
     </message>
     <message>
         <location filename="../new_passwd_dlg.cpp" line="50"/>
@@ -9040,14 +9534,8 @@ Do you want to delete the file and continue?</source>
         <translation>Nur Attribute</translation>
     </message>
     <message>
-        <location filename="../object_view_dlg.cpp" line="126"/>
-        <location filename="../object_view_dlg.cpp" line="127"/>
-        <location filename="../object_view_dlg.cpp" line="128"/>
-        <location filename="../object_view_dlg.cpp" line="345"/>
-        <location filename="../object_view_dlg.cpp" line="346"/>
-        <location filename="../object_view_dlg.cpp" line="347"/>
         <source>NA</source>
-        <translation>NA</translation>
+        <translation type="vanished">NA</translation>
     </message>
     <message>
         <location filename="../object_view_dlg.cpp" line="140"/>
@@ -9066,14 +9554,12 @@ Do you want to delete the file and continue?</source>
         <translation>Bearbeiten</translation>
     </message>
     <message>
-        <location filename="../object_view_dlg.cpp" line="519"/>
         <source>%1 Detail Information</source>
-        <translation>Details zu %1</translation>
+        <translation type="vanished">Details zu %1</translation>
     </message>
     <message>
-        <location filename="../object_view_dlg.cpp" line="591"/>
         <source>Certificate Common</source>
-        <translation>Zertifikat allgemein</translation>
+        <translation type="vanished">Zertifikat allgemein</translation>
     </message>
     <message>
         <location filename="../object_view_dlg.cpp" line="616"/>
@@ -9081,7 +9567,11 @@ Do you want to delete the file and continue?</source>
         <translation>X509-Zertifikat</translation>
     </message>
     <message>
-        <location filename="../object_view_dlg.cpp" line="652"/>
+        <location filename="../object_view_dlg.cpp" line="821"/>
+        <source>EdDSA (Edwards) Public Key</source>
+        <translation>Öffentlicher EdDSA-Schlüssel (Edwards)</translation>
+    </message>
+    <message>
         <location filename="../object_view_dlg.cpp" line="862"/>
         <location filename="../object_view_dlg.cpp" line="1069"/>
         <source>Key Common</source>
@@ -9091,6 +9581,31 @@ Do you want to delete the file and continue?</source>
         <location filename="../object_view_dlg.cpp" line="677"/>
         <source>Public Key</source>
         <translation>Öffentlicher Schlüssel</translation>
+    </message>
+    <message>
+        <location filename="../object_view_dlg.cpp" line="126"/>
+        <location filename="../object_view_dlg.cpp" line="127"/>
+        <location filename="../object_view_dlg.cpp" line="128"/>
+        <location filename="../object_view_dlg.cpp" line="345"/>
+        <location filename="../object_view_dlg.cpp" line="346"/>
+        <location filename="../object_view_dlg.cpp" line="347"/>
+        <source>N/A</source>
+        <translation>k. A.</translation>
+    </message>
+    <message>
+        <location filename="../object_view_dlg.cpp" line="519"/>
+        <source>%1 Details</source>
+        <translation>%1 – Details</translation>
+    </message>
+    <message>
+        <location filename="../object_view_dlg.cpp" line="591"/>
+        <source>Common Certificate Attributes</source>
+        <translation>Allgemeine Zertifikatsattribute</translation>
+    </message>
+    <message>
+        <location filename="../object_view_dlg.cpp" line="652"/>
+        <source>Common Key Attributes</source>
+        <translation>Allgemeine Schlüsselattribute</translation>
     </message>
     <message>
         <location filename="../object_view_dlg.cpp" line="707"/>
@@ -9113,9 +9628,8 @@ Do you want to delete the file and continue?</source>
         <translation>Öffentlicher DH-Schlüssel</translation>
     </message>
     <message>
-        <location filename="../object_view_dlg.cpp" line="821"/>
         <source>EC_EDWARDS Public Key</source>
-        <translation>Öffentlicher EC_EDWARDS-Schlüssel</translation>
+        <translation type="vanished">Öffentlicher EC_EDWARDS-Schlüssel</translation>
     </message>
     <message>
         <location filename="../object_view_dlg.cpp" line="887"/>
@@ -9220,6 +9734,11 @@ Do you want to delete the file and continue?</source>
         <source>OpenSession execution failure [%1:%2]</source>
         <translation>OpenSession fehlgeschlagen [%1:%2]</translation>
     </message>
+    <message>
+        <location filename="../open_session_dlg.cpp" line="100"/>
+        <source>WaitForSlotEvent Ret: %1</source>
+        <translation>WaitForSlotEvent Rückgabe: %1</translation>
+    </message>
 </context>
 <context>
     <name>OperStateDlg</name>
@@ -9230,6 +9749,7 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../oper_state_dlg.ui" line="14"/>
         <location filename="../oper_state_dlg.ui" line="48"/>
+        <location filename="../oper_state_dlg.ui" line="213"/>
         <source>Operation State</source>
         <translation>Operationsstatus</translation>
     </message>
@@ -9279,9 +9799,8 @@ Do you want to delete the file and continue?</source>
         <translation>Operationsstatus abrufen</translation>
     </message>
     <message>
-        <location filename="../oper_state_dlg.ui" line="213"/>
         <source>Oper State</source>
-        <translation>Operationsstatus</translation>
+        <translation type="vanished">Operationsstatus</translation>
     </message>
     <message>
         <source>    s</source>
@@ -9303,9 +9822,19 @@ Do you want to delete the file and continue?</source>
         <translation>Hexadezimalwert</translation>
     </message>
     <message>
+        <location filename="../oper_state_dlg.cpp" line="75"/>
+        <source>GetFunctionStatus: %1</source>
+        <translation>GetFunctionStatus: %1</translation>
+    </message>
+    <message>
         <location filename="../oper_state_dlg.cpp" line="80"/>
         <source>GetFunctionStatus execution successful</source>
         <translation>GetFunctionStatus erfolgreich</translation>
+    </message>
+    <message>
+        <location filename="../oper_state_dlg.cpp" line="93"/>
+        <source>CancelFunction: %1</source>
+        <translation>CancelFunction: %1</translation>
     </message>
     <message>
         <location filename="../oper_state_dlg.cpp" line="98"/>
@@ -9313,9 +9842,19 @@ Do you want to delete the file and continue?</source>
         <translation>CancelFunction erfolgreich</translation>
     </message>
     <message>
+        <location filename="../oper_state_dlg.cpp" line="118"/>
+        <source>GetOperationState: %1</source>
+        <translation>GetOperationState: %1</translation>
+    </message>
+    <message>
         <location filename="../oper_state_dlg.cpp" line="139"/>
         <source>Enter a state</source>
         <translation>Bitte Statuswert eingeben</translation>
+    </message>
+    <message>
+        <location filename="../oper_state_dlg.cpp" line="156"/>
+        <source>SetOperationState: %1</source>
+        <translation>SetOperationState: %1</translation>
     </message>
     <message>
         <location filename="../oper_state_dlg.cpp" line="160"/>
@@ -9378,9 +9917,13 @@ Do you want to delete the file and continue?</source>
         <translation>Coefficient(IQMP)</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.ui" line="837"/>
         <source>Modules(N)</source>
-        <translation>Modules(N)</translation>
+        <translation type="vanished">Modules(N)</translation>
+    </message>
+    <message>
+        <location filename="../pri_key_info_dlg.ui" line="837"/>
+        <source>Modulus(N)</source>
+        <translation>Modulus(N)</translation>
     </message>
     <message>
         <location filename="../pri_key_info_dlg.ui" line="1033"/>
@@ -9444,6 +9987,21 @@ Do you want to delete the file and continue?</source>
         <translation>Raw</translation>
     </message>
     <message>
+        <location filename="../pri_key_info_dlg.ui" line="2498"/>
+        <source>Raw Private Key</source>
+        <translation>Raw privater Schlüssel</translation>
+    </message>
+    <message>
+        <location filename="../pri_key_info_dlg.ui" line="2632"/>
+        <source>Raw Public Key</source>
+        <translation>Raw öffentlicher Schlüssel</translation>
+    </message>
+    <message>
+        <location filename="../pri_key_info_dlg.ui" line="2714"/>
+        <source>Check Public Key</source>
+        <translation>Öffentlichen Schlüssel prüfen</translation>
+    </message>
+    <message>
         <location filename="../pri_key_info_dlg.ui" line="2748"/>
         <source>Export</source>
         <translation>Exportieren</translation>
@@ -9463,19 +10021,16 @@ Do you want to delete the file and continue?</source>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.ui" line="2498"/>
         <source>Raw PrivateKey</source>
-        <translation>Roher privater Schlüssel</translation>
+        <translation type="vanished">Roher privater Schlüssel</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.ui" line="2632"/>
         <source>Raw PublicKey</source>
-        <translation>Roher öffentlicher Schlüssel</translation>
+        <translation type="vanished">Roher öffentlicher Schlüssel</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.ui" line="2714"/>
         <source>Check PublicKey</source>
-        <translation>Öffentlichen Schlüssel prüfen</translation>
+        <translation type="vanished">Öffentlichen Schlüssel prüfen</translation>
     </message>
     <message>
         <source>Key Information</source>
@@ -9487,17 +10042,29 @@ Do you want to delete the file and continue?</source>
         <translation>Schließen</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="978"/>
         <source>PublicKey is valid</source>
+        <translation type="vanished">Der öffentliche Schlüssel ist gültig</translation>
+    </message>
+    <message>
+        <source>PublicKey is invalid</source>
+        <translation type="vanished">Der öffentliche Schlüssel ist ungültig</translation>
+    </message>
+    <message>
+        <location filename="../pri_key_info_dlg.cpp" line="978"/>
+        <source>The public key is valid</source>
         <translation>Der öffentliche Schlüssel ist gültig</translation>
     </message>
     <message>
         <location filename="../pri_key_info_dlg.cpp" line="980"/>
-        <source>PublicKey is invalid</source>
+        <source>The public key is invalid</source>
         <translation>Der öffentliche Schlüssel ist ungültig</translation>
     </message>
     <message>
         <location filename="../pri_key_info_dlg.cpp" line="1146"/>
+        <source>Private key algorithm(%1) is not supported</source>
+        <translation>Der Algorithmus (%1) für private Schlüssel wird nicht unterstützt</translation>
+    </message>
+    <message>
         <location filename="../pri_key_info_dlg.cpp" line="1301"/>
         <source>Private key algorithm(%1) not supported</source>
         <translation>Der Algorithmus (%1) für private Schlüssel wird nicht unterstützt</translation>
@@ -9526,106 +10093,114 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Alle Dateien(*.*)</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="446"/>
         <source>Cert Files</source>
-        <translation>Zertifikatsdateien</translation>
+        <translation type="vanished">Zertifikatsdateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="451"/>
+        <location filename="../man_applet.cpp" line="462"/>
         <source>CRL Files</source>
         <translation>CRL-Dateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="456"/>
+        <location filename="../man_applet.cpp" line="467"/>
         <source>CSR Files</source>
         <translation>CSR-Dateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="461"/>
-        <location filename="../man_applet.cpp" line="521"/>
+        <location filename="../man_applet.cpp" line="532"/>
         <source>PrivateKey Files</source>
         <translation>Dateien mit privaten Schlüsseln</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="467"/>
+        <location filename="../man_applet.cpp" line="478"/>
         <source>DLL Files</source>
         <translation>DLL-Dateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="470"/>
+        <location filename="../man_applet.cpp" line="457"/>
+        <source>Certificate Files</source>
+        <translation>Zertifikatsdateien</translation>
+    </message>
+    <message>
+        <location filename="../man_applet.cpp" line="472"/>
+        <source>Private Key Files</source>
+        <translation>Dateien mit privaten Schlüsseln</translation>
+    </message>
+    <message>
+        <location filename="../man_applet.cpp" line="481"/>
         <source>SO Files</source>
         <translation>SO-Dateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="476"/>
+        <location filename="../man_applet.cpp" line="487"/>
         <source>Text Files</source>
         <translation>Textdateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="481"/>
+        <location filename="../man_applet.cpp" line="492"/>
         <source>BER Files</source>
         <translation>BER-Dateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="486"/>
+        <location filename="../man_applet.cpp" line="497"/>
         <source>Config Files</source>
         <translation>Konfigurationsdateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="491"/>
-        <location filename="../man_applet.cpp" line="529"/>
+        <location filename="../man_applet.cpp" line="502"/>
+        <location filename="../man_applet.cpp" line="540"/>
         <source>PFX Files</source>
         <translation>PFX-Dateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="496"/>
+        <location filename="../man_applet.cpp" line="507"/>
         <source>Binary Files</source>
         <translation>Binärdateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="501"/>
+        <location filename="../man_applet.cpp" line="512"/>
         <source>PKCS7 Files</source>
         <translation>PKCS7-Dateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="506"/>
+        <location filename="../man_applet.cpp" line="517"/>
         <source>JSON Files</source>
         <translation>JSON-Dateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="511"/>
+        <location filename="../man_applet.cpp" line="522"/>
         <source>License Files</source>
         <translation>Lizenzdateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="516"/>
+        <location filename="../man_applet.cpp" line="527"/>
         <source>DH Parameter Files</source>
         <translation>DH-Parameterdateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="525"/>
+        <location filename="../man_applet.cpp" line="536"/>
         <source>PKCS8 Files</source>
         <translation>PKCS7-Dateien</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="534"/>
+        <location filename="../man_applet.cpp" line="545"/>
         <source>All Files (*.*)</source>
         <translation>Alle Dateien(*.*)</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="630"/>
-        <location filename="../man_applet.cpp" line="655"/>
+        <location filename="../man_applet.cpp" line="641"/>
+        <location filename="../man_applet.cpp" line="666"/>
         <source>Open %1</source>
         <translation>%1 öffnen</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="680"/>
-        <location filename="../man_applet.cpp" line="710"/>
+        <location filename="../man_applet.cpp" line="691"/>
+        <location filename="../man_applet.cpp" line="721"/>
         <source>Save %1</source>
         <translation>%1 speichern</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="731"/>
+        <location filename="../man_applet.cpp" line="742"/>
         <source>Open Directory</source>
         <translation>Verzeichnis öffnen</translation>
     </message>
@@ -9675,14 +10250,22 @@ Do you want to delete the file and continue?</source>
         <translation>DER PKCS8-Informationen (*.pk8)</translation>
     </message>
     <message>
-        <location filename="../export_dlg.cpp" line="42"/>
         <source>PEM PKCS8 Encrypt (*.key)</source>
-        <translation>PEM PKCS8 verschlüsselt (*.pk8)</translation>
+        <translation type="vanished">PEM PKCS8 verschlüsselt (*.pk8)</translation>
+    </message>
+    <message>
+        <source>DER PKCS8 Encrypt (*.der)</source>
+        <translation type="vanished">DER PKCS8 verschlüsselt (*.pk8)</translation>
+    </message>
+    <message>
+        <location filename="../export_dlg.cpp" line="42"/>
+        <source>PEM PKCS8 Encrypted (*.key)</source>
+        <translation>PEM PKCS8 verschlüsselt (*.key)</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="44"/>
-        <source>DER PKCS8 Encrypt (*.der)</source>
-        <translation>DER PKCS8 verschlüsselt (*.pk8)</translation>
+        <source>DER PKCS8 Encrypted (*.der)</source>
+        <translation>DER PKCS8 verschlüsselt (*.der)</translation>
     </message>
     <message>
         <location filename="../export_dlg.cpp" line="46"/>
@@ -9808,9 +10391,8 @@ Do you want to delete the file and continue?</source>
         <translation>Seed festlegen</translation>
     </message>
     <message>
-        <location filename="../rand_dlg.ui" line="342"/>
         <source>Random length</source>
-        <translation>Zufallslänge</translation>
+        <translation type="vanished">Zufallslänge</translation>
     </message>
     <message>
         <source>Session</source>
@@ -9836,6 +10418,21 @@ Do you want to delete the file and continue?</source>
         <translation>Slot-Informationen</translation>
     </message>
     <message>
+        <location filename="../rand_dlg.ui" line="272"/>
+        <source>Clear Seed</source>
+        <translation>Seed leeren</translation>
+    </message>
+    <message>
+        <location filename="../rand_dlg.ui" line="342"/>
+        <source>Random Length</source>
+        <translation>Zufallslänge</translation>
+    </message>
+    <message>
+        <location filename="../rand_dlg.ui" line="459"/>
+        <source>Clear Random</source>
+        <translation>Zufallswert leeren</translation>
+    </message>
+    <message>
         <location filename="../rand_dlg.ui" line="466"/>
         <source>Generate Random</source>
         <translation>Zufallswert erzeugen</translation>
@@ -9851,14 +10448,12 @@ Do you want to delete the file and continue?</source>
         <translation>SEED-Typ</translation>
     </message>
     <message>
-        <location filename="../rand_dlg.ui" line="272"/>
         <source>Seed Clear</source>
-        <translation>SEED leeren</translation>
+        <translation type="vanished">SEED leeren</translation>
     </message>
     <message>
-        <location filename="../rand_dlg.ui" line="459"/>
         <source>Random Clear</source>
-        <translation>Zufallswert leeren</translation>
+        <translation type="vanished">Zufallswert leeren</translation>
     </message>
     <message>
         <location filename="../rand_dlg.cpp" line="33"/>
@@ -9866,8 +10461,12 @@ Do you want to delete the file and continue?</source>
         <translation>Hexadezimalwert</translation>
     </message>
     <message>
-        <location filename="../rand_dlg.cpp" line="86"/>
         <source>Please enter length</source>
+        <translation type="vanished">Bitte Länge eingeben</translation>
+    </message>
+    <message>
+        <location filename="../rand_dlg.cpp" line="86"/>
+        <source>Please enter a length</source>
         <translation>Bitte Länge eingeben</translation>
     </message>
     <message>
@@ -9996,14 +10595,12 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Set PIN</translation>
     </message>
     <message>
-        <location filename="../set_pin_dlg.cpp" line="61"/>
         <source>Please enter old PIN</source>
-        <translation>Bitte alte PIN eingeben</translation>
+        <translation type="vanished">Bitte alte PIN eingeben</translation>
     </message>
     <message>
-        <location filename="../set_pin_dlg.cpp" line="69"/>
         <source>Please enter new PIN</source>
-        <translation>Bitte neue PIN eingeben</translation>
+        <translation type="vanished">Bitte neue PIN eingeben</translation>
     </message>
     <message>
         <location filename="../set_pin_dlg.cpp" line="77"/>
@@ -10013,6 +10610,16 @@ Do you want to delete the file and continue?</source>
     <message>
         <source>New PIN and PIN confirm values are different</source>
         <translation type="vanished">Neue PIN und Bestätigung stimmen nicht überein</translation>
+    </message>
+    <message>
+        <location filename="../set_pin_dlg.cpp" line="61"/>
+        <source>Please enter the current PIN</source>
+        <translation>Bitte aktuelle PIN eingeben</translation>
+    </message>
+    <message>
+        <location filename="../set_pin_dlg.cpp" line="69"/>
+        <source>Please enter a new PIN</source>
+        <translation>Bitte neue PIN eingeben</translation>
     </message>
     <message>
         <location filename="../set_pin_dlg.cpp" line="107"/>
@@ -10038,19 +10645,16 @@ Do you want to delete the file and continue?</source>
         <translation>Automatisch nach Updates suchen</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="37"/>
         <source>Use log tab at startup</source>
-        <translation>Log-Tab beim Start verwenden</translation>
+        <translation type="vanished">Log-Tab beim Start verwenden</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="87"/>
         <source>Find Max Objects</source>
-        <translation>Maximale Anzahl gesuchter Objekte</translation>
+        <translation type="vanished">Maximale Anzahl gesuchter Objekte</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="94"/>
         <source>Counts</source>
-        <translation>Anzahl</translation>
+        <translation type="vanished">Anzahl</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="140"/>
@@ -10058,9 +10662,8 @@ Do you want to delete the file and continue?</source>
         <translation>Neustart erforderlich</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="162"/>
         <source>Display object valid values</source>
-        <translation>Gültige Objektwerte anzeigen</translation>
+        <translation type="vanished">Gültige Objektwerte anzeigen</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="183"/>
@@ -10082,6 +10685,16 @@ Do you want to delete the file and continue?</source>
         <translation>Breite der Hexwerte fixieren</translation>
     </message>
     <message>
+        <location filename="../settings_dlg.ui" line="359"/>
+        <source>Size of each file read (chunk size)</source>
+        <translation>Größe pro Dateilesevorgang (Chunk-Größe)</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.ui" line="366"/>
+        <source>File Read Chunk Size</source>
+        <translation>Chunk-Größe beim Dateilesen</translation>
+    </message>
+    <message>
         <location filename="../settings_dlg.ui" line="420"/>
         <source>OK</source>
         <translation>OK</translation>
@@ -10097,9 +10710,13 @@ Do you want to delete the file and continue?</source>
         <translation>Abbrechen</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.cpp" line="75"/>
         <source>This font(%1) is not available</source>
-        <translation>Diese Schriftart (%1) ist ungültig</translation>
+        <translation type="vanished">Diese Schriftart (%1) ist ungültig</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.cpp" line="75"/>
+        <source>This font (%1) is not available</source>
+        <translation>Diese Schriftart (%1) ist nicht verfügbar</translation>
     </message>
     <message>
         <location filename="../settings_dlg.cpp" line="99"/>
@@ -10122,6 +10739,26 @@ Do you want to delete the file and continue?</source>
         <translation>Einstellungen</translation>
     </message>
     <message>
+        <location filename="../settings_dlg.ui" line="37"/>
+        <source>Show log tab at startup</source>
+        <translation>Log-Tab beim Start anzeigen</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.ui" line="87"/>
+        <source>Max objects to find</source>
+        <translation>Maximale Anzahl zu suchender Objekte</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.ui" line="94"/>
+        <source>objects</source>
+        <translation>Objekte</translation>
+    </message>
+    <message>
+        <location filename="../settings_dlg.ui" line="162"/>
+        <source>Show only valid object values</source>
+        <translation>Nur gültige Objektwerte anzeigen</translation>
+    </message>
+    <message>
         <location filename="../settings_dlg.ui" line="194"/>
         <source>Language (requires restart )</source>
         <translation>Sprache (Neustart erforderlich)</translation>
@@ -10132,14 +10769,12 @@ Do you want to delete the file and continue?</source>
         <translation>Log-Stufe</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="366"/>
         <source>File Read Size</source>
-        <translation>Lesegröße für Dateien</translation>
+        <translation type="vanished">Lesegröße für Dateien</translation>
     </message>
     <message>
-        <location filename="../settings_dlg.ui" line="359"/>
         <source>The size of the file to be read at one time</source>
-        <translation>Blockgröße beim Lesen von Dateien</translation>
+        <translation type="vanished">Blockgröße beim Lesen von Dateien</translation>
     </message>
     <message>
         <location filename="../settings_dlg.ui" line="44"/>
@@ -10169,9 +10804,19 @@ Do you want to delete the file and continue?</source>
         <translation>Algorithmus</translation>
     </message>
     <message>
+        <location filename="../sign_dlg.ui" line="48"/>
+        <source>Create Signature</source>
+        <translation>Signatur erstellen</translation>
+    </message>
+    <message>
         <location filename="../sign_dlg.ui" line="171"/>
         <source>Key Type</source>
         <translation>Schlüsseltyp</translation>
+    </message>
+    <message>
+        <location filename="../sign_dlg.ui" line="406"/>
+        <source>Length</source>
+        <translation>Länge</translation>
     </message>
     <message>
         <location filename="../sign_dlg.ui" line="1680"/>
@@ -10184,9 +10829,8 @@ Do you want to delete the file and continue?</source>
         <translation>Ziel</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.ui" line="48"/>
         <source>Make Signature</source>
-        <translation>Signatur erstellen</translation>
+        <translation type="vanished">Signatur erstellen</translation>
     </message>
     <message>
         <source>Session</source>
@@ -10197,9 +10841,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Anmelden</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.ui" line="406"/>
         <source>Len</source>
-        <translation>Länge</translation>
+        <translation type="vanished">Länge</translation>
     </message>
     <message>
         <location filename="../sign_dlg.ui" line="435"/>
@@ -10287,9 +10930,8 @@ Do you want to delete the file and continue?</source>
         <translation>Signatur</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="151"/>
         <source>Select a key from HSM Man</source>
-        <translation>Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
+        <translation type="vanished">Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
     </message>
     <message>
         <location filename="../sign_dlg.cpp" line="120"/>
@@ -10297,6 +10939,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../sign_dlg.cpp" line="153"/>
         <source>Hex value</source>
         <translation>Hexadezimalwert</translation>
+    </message>
+    <message>
+        <location filename="../sign_dlg.cpp" line="151"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>Bitte Schlüssel im HSM-Manager auswählen</translation>
     </message>
     <message>
         <location filename="../sign_dlg.cpp" line="152"/>
@@ -10313,9 +10960,13 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">SignInit fehlgeschlagen(%1)</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="447"/>
         <source>failed to run SignInit(%1)</source>
-        <translation>SignInit fehlgeschlagen(%1)</translation>
+        <translation type="vanished">SignInit fehlgeschlagen(%1)</translation>
+    </message>
+    <message>
+        <location filename="../sign_dlg.cpp" line="447"/>
+        <source>SignInit execution failure [%1]</source>
+        <translation>SignInit fehlgeschlagen [%1]</translation>
     </message>
     <message>
         <location filename="../sign_dlg.cpp" line="466"/>
@@ -10326,6 +10977,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../sign_dlg.cpp" line="484"/>
+        <location filename="../sign_dlg.cpp" line="702"/>
         <source>SignUpdate execution failure [%1]</source>
         <translation>SignUpdate fehlgeschlagen [%1]</translation>
     </message>
@@ -10363,9 +11015,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Lesen der Datei fehlgeschlagen: %1</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="702"/>
         <source>SignUpdate execution failure: %1</source>
-        <translation>SignUpdate fehlgeschlagen: %1</translation>
+        <translation type="vanished">SignUpdate fehlgeschlagen: %1</translation>
     </message>
     <message>
         <location filename="../sign_dlg.cpp" line="748"/>
@@ -10584,9 +11235,8 @@ Do you want to delete the file and continue?</source>
         <translation>Verschlüsselter Schlüsselwert</translation>
     </message>
     <message>
-        <location filename="../unwrap_key_dlg.ui" line="286"/>
         <source>Unwrap Key properties ( Decryption Key )</source>
-        <translation>Eigenschaften des Entschlüsselungsschlüssels ( Entschlüsselungsschlüssel )</translation>
+        <translation type="vanished">Eigenschaften des Entschlüsselungsschlüssels ( Entschlüsselungsschlüssel )</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.ui" line="316"/>
@@ -10693,9 +11343,8 @@ Do you want to delete the file and continue?</source>
         <translation>Derive</translation>
     </message>
     <message>
-        <location filename="../unwrap_key_dlg.ui" line="166"/>
         <source>Input Clear</source>
-        <translation>Eingabe leeren</translation>
+        <translation type="vanished">Eingabe leeren</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.ui" line="173"/>
@@ -10732,6 +11381,16 @@ Do you want to delete the file and continue?</source>
         <translation>Slot-Informationen</translation>
     </message>
     <message>
+        <location filename="../unwrap_key_dlg.ui" line="166"/>
+        <source>Clear Input</source>
+        <translation>Eingabe leeren</translation>
+    </message>
+    <message>
+        <location filename="../unwrap_key_dlg.ui" line="286"/>
+        <source>Unwrapping Key Properties (Decryption Key)</source>
+        <translation>Eigenschaften des Unwrapping-Schlüssels (Entschlüsselungsschlüssel)</translation>
+    </message>
+    <message>
         <location filename="../unwrap_key_dlg.ui" line="1021"/>
         <source>Destroyable</source>
         <translation>Destroyable</translation>
@@ -10742,9 +11401,8 @@ Do you want to delete the file and continue?</source>
         <translation>Copyable</translation>
     </message>
     <message>
-        <location filename="../unwrap_key_dlg.cpp" line="112"/>
         <source>Select a key from HSM Man</source>
-        <translation>Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
+        <translation type="vanished">Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.cpp" line="114"/>
@@ -10760,19 +11418,32 @@ Do you want to delete the file and continue?</source>
         <translation>Hexadezimalwert</translation>
     </message>
     <message>
+        <location filename="../unwrap_key_dlg.cpp" line="112"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>Bitte Schlüssel im HSM-Manager auswählen</translation>
+    </message>
+    <message>
         <location filename="../unwrap_key_dlg.cpp" line="113"/>
         <source>ObjectID</source>
         <translation>Objekt-ID</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.cpp" line="267"/>
-        <source>Enter wrapped key value</source>
-        <translation>Bitte verschlüsselten Schlüsselwert eingeben</translation>
+        <source>Enter the wrapped key value</source>
+        <translation>Bitte Wert des gewrappten Schlüssels eingeben</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.cpp" line="294"/>
+        <source>Select an unwrapping key</source>
+        <translation>Bitte Unwrapping-Schlüssel auswählen</translation>
+    </message>
+    <message>
+        <source>Enter wrapped key value</source>
+        <translation type="vanished">Bitte verschlüsselten Schlüsselwert eingeben</translation>
+    </message>
+    <message>
         <source>Select unwrap key</source>
-        <translation>Bitte Entschlüsselungsschlüssel auswählen</translation>
+        <translation type="vanished">Bitte Entschlüsselungsschlüssel auswählen</translation>
     </message>
     <message>
         <location filename="../unwrap_key_dlg.cpp" line="538"/>
@@ -10828,9 +11499,8 @@ Do you want to delete the file and continue?</source>
         <translation>MGF1</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.ui" line="430"/>
         <source>Len</source>
-        <translation>Länge</translation>
+        <translation type="vanished">Länge</translation>
     </message>
     <message>
         <location filename="../verify_dlg.ui" line="447"/>
@@ -10872,6 +11542,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../verify_dlg.ui" line="188"/>
         <source>Key Type</source>
         <translation>Schlüsseltyp</translation>
+    </message>
+    <message>
+        <location filename="../verify_dlg.ui" line="430"/>
+        <source>Length</source>
+        <translation>Länge</translation>
     </message>
     <message>
         <location filename="../verify_dlg.ui" line="699"/>
@@ -10990,9 +11665,8 @@ Do you want to delete the file and continue?</source>
         <translation>Automatisch initialisieren</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="156"/>
         <source>Select a key from HSM Man</source>
-        <translation>Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
+        <translation type="vanished">Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
     </message>
     <message>
         <location filename="../verify_dlg.cpp" line="122"/>
@@ -11000,6 +11674,11 @@ Do you want to delete the file and continue?</source>
         <location filename="../verify_dlg.cpp" line="158"/>
         <source>Hex value</source>
         <translation>Hexadezimalwert</translation>
+    </message>
+    <message>
+        <location filename="../verify_dlg.cpp" line="156"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>Bitte Schlüssel im HSM-Manager auswählen</translation>
     </message>
     <message>
         <location filename="../verify_dlg.cpp" line="157"/>
@@ -11028,6 +11707,11 @@ Do you want to delete the file and continue?</source>
         <translation>VerifyUpdate fehlgeschlagen [%1]</translation>
     </message>
     <message>
+        <location filename="../verify_dlg.cpp" line="491"/>
+        <source>Please enter a signature.</source>
+        <translation>Bitte Signatur eingeben.</translation>
+    </message>
+    <message>
         <location filename="../verify_dlg.cpp" line="594"/>
         <location filename="../verify_dlg.cpp" line="684"/>
         <location filename="../verify_dlg.cpp" line="906"/>
@@ -11044,9 +11728,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Bitte Signaturwert eingeben</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="491"/>
         <source>Enter signature</source>
-        <translation>Bitte Signaturwert eingeben</translation>
+        <translation type="vanished">Bitte Signaturwert eingeben</translation>
     </message>
     <message>
         <location filename="../verify_dlg.cpp" line="510"/>
@@ -11197,8 +11880,17 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../wrap_key_dlg.ui" line="543"/>
+        <source>Key to Wrap (Target Key to Be Encrypted)</source>
+        <translation>Zu wrappender Schlüssel (zu verschlüsselnder Zielschlüssel)</translation>
+    </message>
+    <message>
+        <location filename="../wrap_key_dlg.ui" line="905"/>
+        <source>Clear Output</source>
+        <translation>Ergebnis leeren</translation>
+    </message>
+    <message>
         <source>Wrapped Key ( Target key to be encrypted )</source>
-        <translation>Zu verschlüsselnder Schlüssel ( Zielschlüssel der Verschlüsselung )</translation>
+        <translation type="vanished">Zu verschlüsselnder Schlüssel ( Zielschlüssel der Verschlüsselung )</translation>
     </message>
     <message>
         <location filename="../wrap_key_dlg.ui" line="743"/>
@@ -11206,9 +11898,8 @@ Do you want to delete the file and continue?</source>
         <translation>Ergebnis</translation>
     </message>
     <message>
-        <location filename="../wrap_key_dlg.ui" line="905"/>
         <source>Output Clear</source>
-        <translation>Ausgabe leeren</translation>
+        <translation type="vanished">Ausgabe leeren</translation>
     </message>
     <message>
         <location filename="../wrap_key_dlg.ui" line="912"/>
@@ -11240,8 +11931,27 @@ Do you want to delete the file and continue?</source>
     <message>
         <location filename="../wrap_key_dlg.cpp" line="68"/>
         <location filename="../wrap_key_dlg.cpp" line="70"/>
+        <source>Select a key from HSM Manager</source>
+        <translation>Bitte Schlüssel im HSM-Manager auswählen</translation>
+    </message>
+    <message>
+        <location filename="../wrap_key_dlg.cpp" line="142"/>
+        <source>Select an object</source>
+        <translation>Bitte Objekt auswählen</translation>
+    </message>
+    <message>
+        <location filename="../wrap_key_dlg.cpp" line="190"/>
+        <source>WrapKey execution successful</source>
+        <translation>WrapKey erfolgreich</translation>
+    </message>
+    <message>
+        <location filename="../wrap_key_dlg.cpp" line="237"/>
+        <source>There is no result data</source>
+        <translation>Keine Ergebnisdaten vorhanden</translation>
+    </message>
+    <message>
         <source>Select a key from HSM Man</source>
-        <translation>Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
+        <translation type="vanished">Bitte Schlüssel in der HSM-Verwaltung auswählen</translation>
     </message>
     <message>
         <location filename="../wrap_key_dlg.cpp" line="132"/>
@@ -11249,9 +11959,8 @@ Do you want to delete the file and continue?</source>
         <translation>Bitte Objekt für die Verschlüsselung auswählen</translation>
     </message>
     <message>
-        <location filename="../wrap_key_dlg.cpp" line="142"/>
         <source>Select object</source>
-        <translation>Bitte Objekt auswählen</translation>
+        <translation type="vanished">Bitte Objekt auswählen</translation>
     </message>
     <message>
         <location filename="../wrap_key_dlg.cpp" line="164"/>
@@ -11260,9 +11969,8 @@ Do you want to delete the file and continue?</source>
         <translation>WrapKey fehlgeschlagen [%1]</translation>
     </message>
     <message>
-        <location filename="../wrap_key_dlg.cpp" line="237"/>
         <source>No result data</source>
-        <translation>Keine Ergebnisdaten vorhanden</translation>
+        <translation type="vanished">Keine Ergebnisdaten vorhanden</translation>
     </message>
     <message>
         <location filename="../wrap_key_dlg.cpp" line="345"/>
