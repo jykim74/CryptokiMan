@@ -65,9 +65,9 @@ void WrapKeyDlg::initUI()
     connect( mViewBtn, SIGNAL(clicked()), this, SLOT(clickView()));
 
     mWrappingObjectText->setPlaceholderText( tr("ObjectID" ));
-    mWrappingLabelText->setPlaceholderText( tr( "Select a key from HSM Man" ));
+    mWrappingLabelText->setPlaceholderText( tr( "Select a key from HSM Manager" ));
     mObjectText->setPlaceholderText( tr("ObjectID") );
-    mLabelText->setPlaceholderText( tr( "Select a key from HSM Man" ));
+    mLabelText->setPlaceholderText( tr( "Select a key from HSM Manager" ));
 
     initialize();
 }
@@ -139,7 +139,7 @@ void WrapKeyDlg::clickWrapKey()
         clickSelect();
         if( mObjectText->text().length() < 1 )
         {
-            manApplet->warningBox( tr( "Select object" ), this );
+            manApplet->warningBox( tr( "Select an object" ), this );
             return;
         }
     }
@@ -187,7 +187,7 @@ void WrapKeyDlg::clickWrapKey()
     if( pData ) JS_free( pData );
     JS_BIN_reset( &binWrapped );
 
-    manApplet->messageLog( "WrapKey execution successful", this );
+    manApplet->messageLog( tr("WrapKey execution successful"), this );
 }
 
 void WrapKeyDlg::wrappingTypeChanged( int index )
@@ -234,7 +234,7 @@ void WrapKeyDlg::clickSaveFile()
 
     if( strOutput.length() < 1 )
     {
-        manApplet->warningBox( tr( "No result data"), this );
+        manApplet->warningBox( tr( "There is no result data"), this );
         return;
     }
 

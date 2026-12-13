@@ -123,9 +123,9 @@ void ObjectViewDlg::initUI()
     mObjectToolBox->setItemEnabled( 2, false );
     mObjectToolBox->setItemEnabled( 3, false );
 
-    mObjectToolBox->setItemText( 1, tr("NA"));
-    mObjectToolBox->setItemText( 2, tr("NA"));
-    mObjectToolBox->setItemText( 3, tr("NA"));
+    mObjectToolBox->setItemText( 1, tr("N/A"));
+    mObjectToolBox->setItemText( 2, tr("N/A"));
+    mObjectToolBox->setItemText( 3, tr("N/A"));
 }
 
 void ObjectViewDlg::editCommonObjectValue()
@@ -342,9 +342,9 @@ void ObjectViewDlg::clickReload()
     mObjectToolBox->setItemEnabled( 2, false );
     mObjectToolBox->setItemEnabled( 3, false );
 
-    mObjectToolBox->setItemText( 1, tr("NA"));
-    mObjectToolBox->setItemText( 2, tr("NA"));
-    mObjectToolBox->setItemText( 3, tr("NA"));
+    mObjectToolBox->setItemText( 1, tr("N/A"));
+    mObjectToolBox->setItemText( 2, tr("N/A"));
+    mObjectToolBox->setItemText( 3, tr("N/A"));
 
     setObject( hObject );
 }
@@ -516,7 +516,7 @@ void ObjectViewDlg::setObject( long hObject )
     mObjectText->setText( QString("%1").arg( hObject ));
 
     long uClass = stringAttribute( ATTR_VAL_LONG, CKA_CLASS, hObject, &ret ).toLong();
-    mObjectLabel->setText( tr( "%1 Detail Information" ).arg( JS_PKCS11_GetCKOName(uClass)));
+    mObjectLabel->setText( tr( "%1 Details" ).arg( JS_PKCS11_GetCKOName(uClass)));
 
     for( int i = 0; i < kCommonAttList.size(); i++ )
     {
@@ -588,7 +588,7 @@ void ObjectViewDlg::setCertificate( long hObject )
     bool bVal = manApplet->settingsMgr()->displayValid();
 
     mObjectToolBox->setItemEnabled( 1, true );
-    mObjectToolBox->setItemText( 1, tr("Certificate Common") );
+    mObjectToolBox->setItemText( 1, tr("Common Certificate Attributes") );
     mObjectToolBox->setItemIcon( 1, QIcon( ":/images/cert.png" ));
 
     for( int i = 0; i < kCommonCertAttList.size(); i++ )
@@ -649,7 +649,7 @@ void ObjectViewDlg::setPublicKey( long hObject )
     bool bVal = manApplet->settingsMgr()->displayValid();
 
     mObjectToolBox->setItemEnabled( 1, true );
-    mObjectToolBox->setItemText( 1, tr("Key Common") );
+    mObjectToolBox->setItemText( 1, tr("Common Key Attributes") );
     mObjectToolBox->setItemIcon( 1, QIcon( ":/images/pubkey.png" ));
 
     for( int i = 0; i < kCommonKeyAttList.size(); i++ )
@@ -818,7 +818,7 @@ void ObjectViewDlg::setPublicKey( long hObject )
     }
     else if( uKeyType == CKK_EC_EDWARDS )
     {
-        mObjectToolBox->setItemText( 3, tr("EC_EDWARDS Public Key") );
+        mObjectToolBox->setItemText( 3, tr("EdDSA (Edwards) Public Key") );
 
         for( int i = 0; i < kECCKeyAttList.size(); i++ )
         {

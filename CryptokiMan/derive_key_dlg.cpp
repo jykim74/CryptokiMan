@@ -187,7 +187,7 @@ void DeriveKeyDlg::initUI()
     mClassCombo->addItems( sKeyClassList );
     mTypeCombo->addItems( sSecKeyTypeList );
 
-    mSrcLabelText->setPlaceholderText( tr( "Select a key from HSM Man" ));
+    mSrcLabelText->setPlaceholderText( tr( "Select a key from HSM Manager" ));
     mSrcObjectText->setPlaceholderText( tr("ObjectID") );
     mLabelText->setPlaceholderText( tr( "String value" ));
     setLineEditHexOnly( mIDText, tr("Hex value" ));

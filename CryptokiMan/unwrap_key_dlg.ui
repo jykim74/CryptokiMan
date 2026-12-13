@@ -61,7 +61,7 @@
    <item>
     <widget class="QTabWidget" name="tabWidget">
      <property name="currentIndex">
-      <number>1</number>
+      <number>0</number>
      </property>
      <widget class="QWidget" name="mFirstTab">
       <attribute name="title">
@@ -163,7 +163,7 @@
          <item row="0" column="2">
           <widget class="QPushButton" name="mInputClearBtn">
            <property name="text">
-            <string>Input Clear</string>
+            <string>Clear Input</string>
            </property>
           </widget>
          </item>
@@ -283,7 +283,7 @@
          <item row="0" column="0">
           <widget class="QLabel" name="label_5">
            <property name="text">
-            <string>Unwrap Key properties ( Decryption Key )</string>
+            <string>Unwrapping Key Properties (Decryption Key)</string>
            </property>
           </widget>
          </item>

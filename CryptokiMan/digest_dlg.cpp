@@ -120,7 +120,7 @@ void DigestDlg::initUI()
     connect( mOutputClearBtn, SIGNAL(clicked()), this, SLOT(clickOutputClear()));
     connect( mFindSrcFileBtn, SIGNAL(clicked()), this, SLOT(clickFindSrcFile()));
 
-    mKeyLabelText->setPlaceholderText( tr( "Select a key from HSM Man" ));
+    mKeyLabelText->setPlaceholderText( tr( "Select a key from HSM Manager" ));
     mParamText->setPlaceholderText( tr( "Hex value" ));
 
 #if defined(Q_OS_MAC)
@@ -404,7 +404,7 @@ void DigestDlg::clickUpdate()
     QString strInput = mInputText->toPlainText();
     if( strInput.isEmpty() )
     {
-        manApplet->warningBox(tr("Enter input value."), this );
+        manApplet->warningBox(tr("Enter an input value."), this );
         mInputText->setFocus();
 
         return;
@@ -510,7 +510,7 @@ void DigestDlg::runDataDigest()
 
     if( strInput.isEmpty() )
     {
-        manApplet->warningBox( tr("Enter input value"), this );
+        manApplet->warningBox( tr("Enter an input value"), this );
         mInputText->setFocus();
         return;
     }

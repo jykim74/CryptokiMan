@@ -111,7 +111,7 @@ void AboutDlg::showCopyright()
 {
     QString strCopyRight;
 
-    strCopyRight = tr("Third party software that may be contained in this application.");
+    strCopyRight = tr("Third-party software included in this application:");
 
     strCopyRight += QString( "<br><br><b>%1</b>" ).arg( JS_GEN_openSSLVersion());
     strCopyRight += "<br>- https://www.openssl.org";

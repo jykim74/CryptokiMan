@@ -34,7 +34,7 @@
        <item>
         <widget class="QCheckBox" name="mUseLogTabCheck">
          <property name="text">
-          <string>Use log tab at startup</string>
+          <string>Show log tab at startup</string>
          </property>
         </widget>
        </item>
@@ -84,14 +84,14 @@
             </size>
            </property>
            <property name="text">
-            <string>Find Max Objects</string>
+            <string>Max objects to find</string>
            </property>
           </widget>
          </item>
          <item row="0" column="2">
           <widget class="QLabel" name="label_8">
            <property name="text">
-            <string>Counts</string>
+            <string>objects</string>
            </property>
           </widget>
          </item>
@@ -159,7 +159,7 @@
        <item>
         <widget class="QCheckBox" name="mDisplayValidCheck">
          <property name="text">
-          <string>Display object valid values</string>
+          <string>Show only valid object values</string>
          </property>
         </widget>
        </item>
@@ -356,14 +356,14 @@
             <item row="0" column="2">
              <widget class="QLabel" name="label_4">
               <property name="text">
-               <string>The size of the file to be read at one time</string>
+               <string>Size of each file read (chunk size)</string>
               </property>
              </widget>
             </item>
             <item row="0" column="0">
              <widget class="QLabel" name="label_3">
               <property name="text">
-               <string>File Read Size</string>
+               <string>File Read Chunk Size</string>
               </property>
              </widget>
             </item>

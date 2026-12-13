@@ -68,7 +68,7 @@ void CreateECPriKeyDlg::initialize()
 
     if( is_ed_ )
     {
-        strTitle = tr( "Create EDDSA private key" );
+        strTitle = tr( "Create EdDSA private key" );
         mECBtn->setIcon( QIcon( ":/images/ed_pr.png" ));
     }
     else

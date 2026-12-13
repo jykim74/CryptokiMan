@@ -83,7 +83,7 @@ void RandDlg::clickGenRand()
 
     if( strLen.isEmpty() )
     {
-        manApplet->warningBox( tr("Please enter length"), this );
+        manApplet->warningBox( tr("Please enter a length"), this );
         mLengthText->setFocus();
         return;
     }

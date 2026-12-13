@@ -25,7 +25,7 @@ void CAVPDlg::clickSymRun()
 
     if( mSymReqPathText->text().length() < 1 )
     {
-        manApplet->warningBox( tr("Select requested file"), this );
+        manApplet->warningBox( tr("Select a request file"), this );
         mSymReqPathText->setFocus();
         return;
     }
@@ -127,7 +127,7 @@ void CAVPDlg::clickSymRun()
         nPos++;
     }
 
-    manApplet->messageBox( tr("CAVP completed[Rsp: %1]").arg(strRspName), this );
+    manApplet->messageBox( tr("CAVP completed[Response: %1]").arg(strRspName), this );
 }
 
 void CAVPDlg::clickAERun()
@@ -137,7 +137,7 @@ void CAVPDlg::clickAERun()
 
     if( mAEReqPathText->text().length() < 1 )
     {
-        manApplet->warningBox( tr("Select requested file"), this );
+        manApplet->warningBox( tr("Select a request file"), this );
         mAEReqPathText->setFocus();
         return;
     }
@@ -295,7 +295,7 @@ void CAVPDlg::clickAERun()
     }
 
 end :
-    manApplet->messageBox( tr("CAVP completed[Rsp: %1]").arg(strRspName), this );
+    manApplet->messageBox( tr("CAVP completed[Response: %1]").arg(strRspName), this );
     JS_BIN_reset( &binKey );
     JS_BIN_reset( &binIV );
     JS_BIN_reset( &binAAD );
@@ -312,7 +312,7 @@ void CAVPDlg::clickHashRun()
 
     if( mHashReqPathText->text().length() < 1 )
     {
-        manApplet->warningBox( tr("Select requested file"), this );
+        manApplet->warningBox( tr("Select a request file"), this );
         mHashReqPathText->setFocus();
         return;
     }
@@ -410,7 +410,7 @@ void CAVPDlg::clickHashRun()
         nPos++;
     }
 
-    manApplet->messageBox( tr("CAVP completed[Rsp: %1]").arg(strRspName), this );
+    manApplet->messageBox( tr("CAVP completed[Response: %1]").arg(strRspName), this );
 }
 
 void CAVPDlg::clickMACRun()
@@ -420,7 +420,7 @@ void CAVPDlg::clickMACRun()
 
     if( mMACReqPathText->text().length() < 1 )
     {
-        manApplet->warningBox( tr("Select requested file"), this );
+        manApplet->warningBox( tr("Select a request file"), this );
         mMACReqPathText->setFocus();
         return;
     }
@@ -520,7 +520,7 @@ void CAVPDlg::clickMACRun()
         nPos++;
     }
 
-    manApplet->messageBox( tr("CAVP completed[Rsp: %1]").arg(strRspName), this );
+    manApplet->messageBox( tr("CAVP completed[Response: %1]").arg(strRspName), this );
 }
 
 void CAVPDlg::clickECCRun()
@@ -531,7 +531,7 @@ void CAVPDlg::clickECCRun()
 
     if( mECCReqPathText->text().length() < 1 )
     {
-        manApplet->warningBox( tr("Select requested file"), this );
+        manApplet->warningBox( tr("Select a request file"), this );
         mECCReqPathText->setFocus();
         return;
     }
@@ -629,7 +629,7 @@ void CAVPDlg::clickECCRun()
                 ret = makeECDSA_KPG( strParam, 10 );
                 if( ret != 0 )
                 {
-                    manApplet->warningBox( tr( "ECC execution fail [%1]").arg(ret), this );
+                    manApplet->warningBox( tr( "ECC execution failed [%1]").arg(ret), this );
                     return;
                 }
             }
@@ -647,7 +647,7 @@ void CAVPDlg::clickECCRun()
                     ret = makeECDSA_PKV( strParam, strYX, strYY );
                     if( ret != 0 )
                     {
-                        manApplet->warningBox( tr( "ECC execution fail [%1]").arg(ret), this);
+                        manApplet->warningBox( tr( "ECC execution failed [%1]").arg(ret), this);
                         return;
                     }
                 }
@@ -666,7 +666,7 @@ void CAVPDlg::clickECCRun()
                     ret = makeECDSA_SGT( strParam, strHash, strM );
                     if( ret != 0 )
                     {
-                        manApplet->warningBox( tr( "ECC execution fail [%1]").arg(ret), this);
+                        manApplet->warningBox( tr( "ECC execution failed [%1]").arg(ret), this);
                         return;
                     }
                 }
@@ -685,7 +685,7 @@ void CAVPDlg::clickECCRun()
                     ret = makeECDSA_SVT( strParam, strHash, strM, strYX, strYY, strR, strS );
                     if( ret != 0 )
                     {
-                        manApplet->warningBox( tr( "ECC execution fail [%1]").arg(ret), this );
+                        manApplet->warningBox( tr( "ECC execution failed [%1]").arg(ret), this );
                         return;
                     }
                 }
@@ -702,7 +702,7 @@ void CAVPDlg::clickECCRun()
                 ret = makeECDH_KPG( strParam, 15 );
                 if( ret != 0 )
                 {
-                    manApplet->warningBox( tr( "ECC execution fail [%1]").arg(ret), this );
+                    manApplet->warningBox( tr( "ECC execution failed [%1]").arg(ret), this );
                     return;
                 }
             }
@@ -721,7 +721,7 @@ void CAVPDlg::clickECCRun()
 
                     if( ret != 0 )
                     {
-                        manApplet->warningBox( tr( "ECC execution fail [%1]").arg(ret), this );
+                        manApplet->warningBox( tr( "ECC execution failed [%1]").arg(ret), this );
                         return;
                     }
                 }
@@ -741,7 +741,7 @@ void CAVPDlg::clickECCRun()
 
                     if( ret != 0 )
                     {
-                        manApplet->warningBox( tr( "ECC execution fail [%1]").arg(ret), this );
+                        manApplet->warningBox( tr( "ECC execution failed [%1]").arg(ret), this );
                         return;
                     }
                 }
@@ -766,7 +766,7 @@ void CAVPDlg::clickECCRun()
     }
 
 
-    manApplet->messageBox( tr("CAVP completed[Rsp: %1]").arg(strRspName), this );
+    manApplet->messageBox( tr("CAVP completed[Response: %1]").arg(strRspName), this );
 }
 
 void CAVPDlg::clickRSARun()
@@ -777,7 +777,7 @@ void CAVPDlg::clickRSARun()
 
     if( mRSAReqPathText->text().length() < 1 )
     {
-        manApplet->warningBox( tr( "Select requested file" ), this );
+        manApplet->warningBox( tr( "Select a request file" ), this );
         mRSAReqPathText->setFocus();
         return;
     }
@@ -933,7 +933,7 @@ void CAVPDlg::clickRSARun()
                     QString strPriPath = mRSA_DETPriKeyPathText->text();
                     if( strPriPath.length() < 1 )
                     {
-                        manApplet->warningBox( tr( "Select RSA private key for DET" ), this );
+                        manApplet->warningBox( tr( "Select an RSA private key for DET" ), this );
                         return;
                     }
 
@@ -1012,7 +1012,7 @@ void CAVPDlg::clickRSARun()
     JS_BIN_reset( &binPri );
     JS_BIN_reset( &binPub );
 
-    manApplet->messageBox( tr("CAVP completed[Rsp: %1]").arg(strRspName), this );
+    manApplet->messageBox( tr("CAVP completed[Response: %1]").arg(strRspName), this );
 }
 
 void CAVPDlg::clickSymFind()

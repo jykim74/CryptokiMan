@@ -66,7 +66,7 @@ void InitPinDlg::accept()
     QString strPinConf = mPinConfText->text();
     if( strPinConf.length() < 1 )
     {
-        manApplet->warningBox( tr( "Enter a confirm PIN" ), this );
+        manApplet->warningBox( tr( "Confirm the PIN" ), this );
         mPinConfText->setFocus();
 
         return;

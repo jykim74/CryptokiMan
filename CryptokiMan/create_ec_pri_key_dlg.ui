@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>Create ec private key</string>
+   <string>Create EC private key</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>
@@ -61,7 +61,7 @@
    <item>
     <widget class="QTabWidget" name="tabWidget">
      <property name="currentIndex">
-      <number>0</number>
+      <number>1</number>
      </property>
      <widget class="QWidget" name="mFirstTab">
       <attribute name="title">
@@ -279,7 +279,7 @@
          <item row="0" column="4">
           <widget class="QPushButton" name="mGenKeyBtn">
            <property name="text">
-            <string>Gen Key</string>
+            <string>Generate Key</string>
            </property>
           </widget>
          </item>

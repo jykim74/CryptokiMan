@@ -832,7 +832,7 @@
          <item row="0" column="2">
           <widget class="QLabel" name="label_17">
            <property name="text">
-            <string>KeySize</string>
+            <string>Key Size</string>
            </property>
           </widget>
          </item>

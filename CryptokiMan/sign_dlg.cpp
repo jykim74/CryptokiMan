@@ -148,7 +148,7 @@ void SignDlg::initUI()
     initialize();
     keyTypeChanged(0);
 
-    mLabelText->setPlaceholderText( tr( "Select a key from HSM Man" ));
+    mLabelText->setPlaceholderText( tr( "Select a key from HSM Manager" ));
     mObjectText->setPlaceholderText( tr("ObjectID") );
     mParamText->setPlaceholderText( tr( "Hex value" ));
 
@@ -444,7 +444,7 @@ int SignDlg::clickInit()
     if( rv != CKR_OK )
     {
         mOutputText->setPlainText( "" );
-        manApplet->warningBox( tr("failed to run SignInit(%1)").arg(JS_PKCS11_GetErrorMsg(rv)), this );
+        manApplet->warningBox( tr("SignInit execution failure [%1]").arg(JS_PKCS11_GetErrorMsg(rv)), this );
     }
     else
     {
@@ -699,7 +699,7 @@ void SignDlg::runFileSign()
         if( rv != CKR_OK )
         {
             setStatusUpdate( rv, update_cnt_ );
-            manApplet->warningBox( tr("SignUpdate execution failure: %1").arg( P11ERR(rv)), this );
+            manApplet->warningBox( tr("SignUpdate execution failure [%1]").arg( P11ERR(rv)), this );
             goto end;
         }
 

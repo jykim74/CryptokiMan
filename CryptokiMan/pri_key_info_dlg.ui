@@ -133,7 +133,7 @@
       </size>
      </property>
      <property name="currentIndex">
-      <number>2</number>
+      <number>3</number>
      </property>
      <widget class="QWidget" name="tabRSA">
       <attribute name="title">
@@ -834,7 +834,7 @@
          <item row="0" column="0">
           <widget class="QLabel" name="mRSA_NLabel">
            <property name="text">
-            <string>Modules(N)</string>
+            <string>Modulus(N)</string>
            </property>
           </widget>
          </item>
@@ -2495,7 +2495,7 @@
          <item row="0" column="0">
           <widget class="QLabel" name="mRawPrivateLabel">
            <property name="text">
-            <string>Raw PrivateKey</string>
+            <string>Raw Private Key</string>
            </property>
           </widget>
          </item>
@@ -2629,7 +2629,7 @@
          <item row="0" column="0">
           <widget class="QLabel" name="mRawPublicLabel">
            <property name="text">
-            <string>Raw PublicKey</string>
+            <string>Raw Public Key</string>
            </property>
           </widget>
          </item>
@@ -2711,7 +2711,7 @@
      <item row="0" column="1">
       <widget class="QPushButton" name="mCheckPubKeyBtn">
        <property name="text">
-        <string>Check PublicKey</string>
+        <string>Check Public Key</string>
        </property>
       </widget>
      </item>

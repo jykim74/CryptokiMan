@@ -153,7 +153,7 @@ void MainWindow::initialize()
 
     text_tab_ = new QTabWidget;
     text_tab_->setTabPosition( QTabWidget::South );
-    text_tab_->addTab( info_text_, tr("information") );
+    text_tab_->addTab( info_text_, tr("Information") );
     text_tab_->addTab( log_text_, tr( "Log" ));
 
     if( manApplet->isLicense() == false )
@@ -175,7 +175,7 @@ void MainWindow::initialize()
     right_table_->setContextMenuPolicy(Qt::CustomContextMenu);
     connect( right_table_, SIGNAL(customContextMenuRequested(QPoint)), this, SLOT(showRightMenu(QPoint)));
 
-    dock_ = new QDockWidget( tr( "Information And Log Window" ), this );
+    dock_ = new QDockWidget( tr( "Information and Log" ), this );
     addDockWidget(Qt::BottomDockWidgetArea, dock_ );
     dock_->setWidget( text_tab_ );
 
@@ -217,7 +217,7 @@ void MainWindow::createFileActions()
     const QIcon openIcon = QIcon::fromTheme("document-open", QIcon(":/images/open.png"));
     open_act_ = new QAction( openIcon, tr("&Open..."), this );
     open_act_->setShortcut(QKeySequence::Open);
-    open_act_->setStatusTip(tr("Open cryptoki library"));
+    open_act_->setStatusTip(tr("Open Cryptoki library"));
     connect( open_act_, &QAction::triggered, this, &MainWindow::open);
     fileMenu->addAction(open_act_);
     if( isView( ACT_FILE_OPEN ) ) file_tool_->addAction(open_act_);
@@ -226,7 +226,7 @@ void MainWindow::createFileActions()
     const QIcon unloadIcon = QIcon::fromTheme("document-unload", QIcon(":/images/unload.png"));
     unload_act_ = new QAction( unloadIcon, tr("Unload"), this );
     unload_act_->setShortcut(QKeySequence::Close);
-    unload_act_->setStatusTip(tr("Unload cryptoki library"));
+    unload_act_->setStatusTip(tr("Unload Cryptoki library"));
     connect( unload_act_, &QAction::triggered, this, &MainWindow::unload );
     fileMenu->addAction(unload_act_);
     if( isView( ACT_FILE_UNLOAD ) ) file_tool_->addAction( unload_act_ );
@@ -401,7 +401,7 @@ void MainWindow::createObjectActions()
     if( isView( ACT_OBJECT_CREATE_EC_PRI_KEY ) ) object_tool_->addAction( create_ec_pri_key_act_ );
 
     const QIcon ed1Icon = QIcon::fromTheme("ED-Public", QIcon(":/images/ed_pu.png"));
-    create_ed_pub_key_act_ = new QAction( ed1Icon, tr("Creating an EDDSA Public key"), this);
+    create_ed_pub_key_act_ = new QAction( ed1Icon, tr("Creating an EdDSA public key"), this);
     create_ed_pub_key_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::ALT | Qt::Key_P));
     connect( create_ed_pub_key_act_, &QAction::triggered, this, &MainWindow::createEDPublicKey);
     create_ed_pub_key_act_->setStatusTip(tr("PKCS11 Create EDDSA Public key"));
@@ -409,7 +409,7 @@ void MainWindow::createObjectActions()
     if( isView( ACT_OBJECT_CREATE_ED_PUB_KEY ) ) object_tool_->addAction( create_ed_pub_key_act_ );
 
     const QIcon ed2Icon = QIcon::fromTheme("ED-Public", QIcon(":/images/ed_pr.png"));
-    create_ed_pri_key_act_ = new QAction( ed2Icon, tr("Creating an EDDSA Private key"), this);
+    create_ed_pri_key_act_ = new QAction( ed2Icon, tr("Creating an EdDSA private key"), this);
     create_ed_pri_key_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::ALT | Qt::Key_Q));
     connect( create_ed_pri_key_act_, &QAction::triggered, this, &MainWindow::createEDPrivateKey);
     create_ed_pri_key_act_->setStatusTip(tr("PKCS11 Create EDDSA Private key"));
@@ -452,7 +452,7 @@ void MainWindow::createObjectActions()
     create_key_act_ = new QAction( keyGenIcon, tr("Create Key"), this);
     create_key_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::ALT | Qt::Key_J));
     connect( create_key_act_, &QAction::triggered, this, &MainWindow::createKey);
-    create_key_act_->setStatusTip(tr("PKCS11 C_CreateKey"));
+    create_key_act_->setStatusTip(tr("PKCS11 C_CreateObject"));
     objectsMenu->addAction( create_key_act_ );
     if( isView( ACT_OBJECT_CREATE_KEY ) ) object_tool_->addAction( create_key_act_ );
 
@@ -578,7 +578,7 @@ void MainWindow::createCryptActions()
     hsm_man_act_ = new QAction( hsmIcon, tr("HSM Manager"), this);
     hsm_man_act_->setShortcut(QKeySequence(Qt::SHIFT | Qt::Key_H));
     connect( hsm_man_act_, &QAction::triggered, this, &MainWindow::hsmMan);
-    hsm_man_act_->setStatusTip(tr("HSM Management"));
+    hsm_man_act_->setStatusTip(tr("HSM Manager"));
     cryptMenu->addAction( hsm_man_act_ );
     if( isView( ACT_CRYPT_HSM_MAN ) ) crypt_tool_->addAction( hsm_man_act_ );
 
@@ -645,7 +645,7 @@ void MainWindow::createToolActions()
     init_token_act_ = new QAction( tokenIcon, tr("Initialize Token"), this);
     init_token_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::SHIFT | Qt::Key_I));
     connect( init_token_act_, &QAction::triggered, this, &MainWindow::initToken);
-    init_token_act_->setStatusTip(tr("Initialize token"));
+    init_token_act_->setStatusTip(tr("Initialize Token"));
     toolsMenu->addAction( init_token_act_ );
     if( isView( ACT_TOOL_INIT_TOKEN ) ) toolsMenu->addAction( init_token_act_ );
 
@@ -701,7 +701,7 @@ void MainWindow::createToolActions()
     type_name_act_ = new QAction( typeIcon, tr("Type Name"), this);
     type_name_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::SHIFT | Qt::Key_T));
     connect( type_name_act_, &QAction::triggered, this, &MainWindow::typeName);
-    type_name_act_->setStatusTip(tr("Type name information"));
+    type_name_act_->setStatusTip(tr("Look up PKCS#11 type names"));
     toolsMenu->addAction( type_name_act_ );
     if( isView( ACT_TOOL_TYPE_NAME ) ) tool_tool_->addAction( type_name_act_ );
 
@@ -717,7 +717,7 @@ void MainWindow::createToolActions()
     cavp_act_ = new QAction( cavpIcon, tr( "CAVP" ), this );
     cavp_act_->setShortcut(QKeySequence(Qt::CTRL | Qt::SHIFT | Qt::Key_C));
     connect( cavp_act_, &QAction::triggered, this, &MainWindow::CAVP );
-    cavp_act_->setStatusTip( tr( "Cryptography Algorithm Validation Program" ) );
+    cavp_act_->setStatusTip( tr( "Cryptographic Algorithm Validation Program" ) );
     toolsMenu->addAction( cavp_act_ );
     if( isView( ACT_TOOL_CAVP )) tool_tool_->addAction( cavp_act_ );
 
@@ -763,7 +763,7 @@ void MainWindow::createHelpActions()
         halt_log_act_ = new QAction( logIcon, tr( "&Log" ), this );
         connect( halt_log_act_, &QAction::triggered, this, &MainWindow::logToggle );
         halt_log_act_->setShortcut( QKeySequence(Qt::Key_F10));
-        halt_log_act_->setStatusTip( tr( "Halt log" ));
+        halt_log_act_->setStatusTip( tr( "Pause log" ));
         helpMenu->addAction( halt_log_act_ );
         if( isView( ACT_HELP_HALT_LOG ) ) help_tool_->addAction( halt_log_act_ );
     }
@@ -792,16 +792,16 @@ void MainWindow::createHelpActions()
 
     const QIcon cryptokiStudioIcon = QIcon::fromTheme("cryptokistudio", QIcon(":/images/logo/CryptokiStudio_64.png"));
 
-    bug_issue_act_ = new QAction( cryptokiStudioIcon, tr("Bug or Issue Report"), this);
+    bug_issue_act_ = new QAction( cryptokiStudioIcon, tr("Report a Bug or Issue"), this);
     connect( bug_issue_act_, &QAction::triggered, this, &MainWindow::bugIssueReport);
     helpMenu->addAction( bug_issue_act_ );
     bug_issue_act_->setStatusTip(tr("Bug or Issue Report"));
     if( isView( ACT_HELP_BUG_ISSUE ) ) help_tool_->addAction( bug_issue_act_ );
 
-    qna_act_ = new QAction( cryptokiStudioIcon, tr("Q and A"), this);
+    qna_act_ = new QAction( cryptokiStudioIcon, tr("Q&A"), this);
     connect( qna_act_, &QAction::triggered, this, &MainWindow::qnaDiscussion);
     helpMenu->addAction( qna_act_ );
-    qna_act_->setStatusTip(tr("Question and Answer"));
+    qna_act_->setStatusTip(tr("Questions and Answers"));
     if( isView( ACT_HELP_QNA ) ) help_tool_->addAction( qna_act_ );
 
     about_act_ = new QAction( cryptokiStudioIcon, tr("About CryptokiStudio"), this );
@@ -2759,7 +2759,7 @@ void MainWindow::showRightMenu(QPoint point )
 
     viewAct = menu.addAction( tr( "View Object" ), this, &MainWindow::viewObject );
     editAttAct = menu.addAction( tr("Edit Attribute"), this, &MainWindow::editAttribute );
-    editAttListAct = menu.addAction( tr("Edit AttributeList"), this, &MainWindow::editAttributeList );
+    editAttListAct = menu.addAction( tr("Edit Attribute List"), this, &MainWindow::editAttributeList );
     delAct = menu.addAction( tr( "Delete Object" ), this, &MainWindow::deleteObject );
 
     switch ( right_type_ ) {
@@ -2773,16 +2773,16 @@ void MainWindow::showRightMenu(QPoint point )
         verifyAct = menu.addAction( tr( "Verify" ), this, &MainWindow::verifyEach );
         encAct = menu.addAction( tr( "Encrypt"), this, &MainWindow::encryptEach );
         copyObjectAct = menu.addAction( tr( "Copy Object" ), this, &MainWindow::copyTableObject );
-        exportPubKeyAct = menu.addAction( tr( "Export PublicKey" ), this, &MainWindow::exportPubKey );
-        viewPubKeyAct = menu.addAction( tr( "View PublicKey" ), this, &MainWindow::viewPubKkey );
+        exportPubKeyAct = menu.addAction( tr( "Export Public Key" ), this, &MainWindow::exportPubKey );
+        viewPubKeyAct = menu.addAction( tr( "View Public Key" ), this, &MainWindow::viewPubKkey );
         break;
 
     case HM_ITEM_TYPE_PRIVATEKEY:
         signAct = menu.addAction( tr( "Sign" ), this, &MainWindow::signEach );
         decAct = menu.addAction( tr( "Decrypt" ), this, &MainWindow::decryptEach );
         copyObjectAct = menu.addAction( tr( "Copy Object" ), this, &MainWindow::copyTableObject );
-        exportPriKeyAct = menu.addAction( tr( "Export PrivateKey" ), this, &MainWindow::exportPriKey );
-        viewPriKeyAct = menu.addAction( tr( "View PrivateKey" ), this, &MainWindow::viewPriKey );
+        exportPriKeyAct = menu.addAction( tr( "Export Private Key" ), this, &MainWindow::exportPriKey );
+        viewPriKeyAct = menu.addAction( tr( "View Private Key" ), this, &MainWindow::viewPriKey );
         makeCSRAct = menu.addAction( tr( "Make CSR" ), this, &MainWindow::makeCSREach );
         break;
 

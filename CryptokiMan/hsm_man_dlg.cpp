@@ -928,7 +928,7 @@ void HsmManDlg::clickCertDelete()
     int rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hObj );
     if( rv == CKR_OK )
     {
-        manApplet->messageBox( tr("The certificate is deleted"), this );
+        manApplet->messageBox( tr("The certificate has been deleted"), this );
         loadCertList();
     }
 }
@@ -993,7 +993,7 @@ void HsmManDlg::clickCertDeleteKeyPair()
     long hPri = -1;
     long hPub = -1;
 
-    bool bVal = manApplet->yesOrCancelBox( tr( "Do you want to delete a certificate and key pair with the same CKA_ID?" ), this, false );
+    bool bVal = manApplet->yesOrCancelBox( tr( "Do you want to delete the certificate and the key pair that share the same CKA_ID?" ), this, false );
     if( bVal == false ) return;
 
     JS_BIN_decodeHex( strID.toStdString().c_str(), &binID );
@@ -1002,14 +1002,14 @@ void HsmManDlg::clickCertDeleteKeyPair()
         hPri = manApplet->cryptokiAPI()->getHandle( slot_info_.getSessionHandle(), CKO_PRIVATE_KEY, &binID );
         if( hPri < 0 )
         {
-            manApplet->warningBox( tr( "failed to get private handle: %1").arg( hPri ), this );
+            manApplet->warningBox( tr( "failed to get private key handle: %1").arg( hPri ), this );
             goto end;
         }
 
         hPub = manApplet->cryptokiAPI()->getHandle( slot_info_.getSessionHandle(), CKO_PUBLIC_KEY, &binID );
         if( hPub < 0 )
         {
-            manApplet->warningBox( tr( "failed to get public handle: %1").arg( hPri ), this );
+            manApplet->warningBox( tr( "failed to get public key handle: %1").arg( hPri ), this );
             goto end;
         }
     }
@@ -1029,7 +1029,7 @@ void HsmManDlg::clickCertDeleteKeyPair()
     rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hObj );
     if( rv == CKR_OK )
     {
-        manApplet->messageBox( tr("The certificate is deleted"), this );
+        manApplet->messageBox( tr("The certificate has been deleted"), this );
         loadCertList();
     }
 
@@ -1111,7 +1111,7 @@ void HsmManDlg::clickPublicDelete()
     int rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hObj );
     if( rv == CKR_OK )
     {
-        manApplet->messageBox( tr("The public key is deleted"), this );
+        manApplet->messageBox( tr("The public key has been deleted"), this );
         loadPublicList();
     }
 }
@@ -1283,7 +1283,7 @@ void HsmManDlg::clickPrivateDelete()
     int rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hObj );
     if( rv == CKR_OK )
     {
-        manApplet->messageBox( tr("The private key is deleted"), this );
+        manApplet->messageBox( tr("The private key has been deleted"), this );
         loadPrivateList();
     }
 }
@@ -1453,7 +1453,7 @@ void HsmManDlg::clickSecretDelete()
     int rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hObj );
     if( rv == CKR_OK )
     {
-        manApplet->messageBox( tr("The secret key is deleted"), this );
+        manApplet->messageBox( tr("The secret key has been deleted"), this );
         loadSecretList();
     }
 }

@@ -277,7 +277,7 @@ int ImportPriKeyDlg::readPrivateKey( BIN *pPriKey )
     QString strPriPath = mPathText->text();
     if( strPriPath.length() < 1 )
     {
-        manApplet->warningBox( tr( "find a private key" ), this );
+        manApplet->warningBox( tr( "Find a private key" ), this );
         mPathText->setFocus();
         return -1;
     }

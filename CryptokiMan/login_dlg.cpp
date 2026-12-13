@@ -70,7 +70,7 @@ void LoginDlg::clickLogin()
 
     if( (long)hSession == -1 )
     {
-        manApplet->warningBox( tr( "OpenSession is required" ), this );
+        manApplet->warningBox( tr( "Open a session first" ), this );
         return;
     }
 

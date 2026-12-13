@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>650</width>
-    <height>390</height>
+    <height>501</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -34,7 +34,7 @@
         <string/>
        </property>
        <property name="icon">
-        <iconset>
+        <iconset resource="cryptokistudio.qrc">
          <normaloff>:/images/key_add.png</normaloff>:/images/key_add.png</iconset>
        </property>
        <property name="flat">
@@ -61,7 +61,7 @@
    <item>
     <widget class="QTabWidget" name="tabWidget">
      <property name="currentIndex">
-      <number>1</number>
+      <number>0</number>
      </property>
      <widget class="QWidget" name="mFirstTab">
       <attribute name="title">
@@ -141,7 +141,7 @@
             <string/>
            </property>
            <property name="icon">
-            <iconset>
+            <iconset resource="cryptokistudio.qrc">
              <normaloff>:/images/slot.png</normaloff>:/images/slot.png</iconset>
            </property>
            <property name="flat">
@@ -692,7 +692,9 @@
   <tabstop>mEndDateCheck</tabstop>
   <tabstop>mEndDateEdit</tabstop>
  </tabstops>
- <resources/>
+ <resources>
+  <include location="cryptokistudio.qrc"/>
+ </resources>
  <connections>
   <connection>
    <sender>buttonBox</sender>

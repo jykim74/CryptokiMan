@@ -154,7 +154,7 @@ void DecryptDlg::initUI()
     initialize();
     keyTypeChanged(0);
 
-    mLabelText->setPlaceholderText( tr( "Select a key from HSM Man" ));
+    mLabelText->setPlaceholderText( tr( "Select a key from HSM Manager" ));
     mObjectText->setPlaceholderText( tr("ObjectID") );
     mParamText->setPlaceholderText( tr( "Hex value" ));
 
@@ -837,7 +837,7 @@ void DecryptDlg::runDataDecrypt()
     {
         status_type_ = STATUS_NONE;
         mOutputText->setPlainText( "" );
-        manApplet->warningBox( tr("Decrypt execution failure [%1]").arg(JS_PKCS11_GetErrorMsg(rv)), this );
+        manApplet->warningBox( tr("Decrypt execution failure: %1").arg(JS_PKCS11_GetErrorMsg(rv)), this );
         setStatusDecrypt(rv);
         return;
     }
@@ -851,7 +851,7 @@ void DecryptDlg::runDataDecrypt()
         status_type_ = STATUS_NONE;
         if( pDecData ) JS_free( pDecData );
         mOutputText->setPlainText( "" );
-        manApplet->warningBox( tr("Decrypt execution failure2 [%1]").arg(JS_PKCS11_GetErrorMsg(rv)), this );
+        manApplet->warningBox( tr("Decrypt execution failure(output): %1").arg(JS_PKCS11_GetErrorMsg(rv)), this );
         setStatusDecrypt(rv);
         return;
     }

@@ -153,7 +153,7 @@ void VerifyDlg::initUI()
     keyTypeChanged(0);
     mVerifyBtn->setDefault(true);
 
-    mLabelText->setPlaceholderText( tr( "Select a key from HSM Man" ));
+    mLabelText->setPlaceholderText( tr( "Select a key from HSM Manager" ));
     mObjectText->setPlaceholderText( tr("ObjectID") );
     mParamText->setPlaceholderText( tr( "Hex value" ));
 
@@ -488,7 +488,7 @@ void VerifyDlg::clickFinal()
     QString strSign = mSignText->toPlainText();
     if( strSign.isEmpty() )
     {
-        manApplet->warningBox( tr( "Enter signature"), this );
+        manApplet->warningBox( tr( "Please enter a signature."), this );
         mSignText->setFocus();
         return;
     }

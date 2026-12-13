@@ -454,7 +454,7 @@ static const QString _getFileFilter( int nType, QString& strFileType )
 
     if( nType == JS_FILE_TYPE_CERT )
     {
-        strFileType = QObject::tr("Cert Files");
+        strFileType = QObject::tr("Certificate Files");
         strFilter = QString("%1 (*.crt *.der *.cer *.pem)").arg( strFileType );
     }
     else if( nType == JS_FILE_TYPE_CRL )
@@ -469,7 +469,7 @@ static const QString _getFileFilter( int nType, QString& strFileType )
     }
     else if( nType == JS_FILE_TYPE_PRIKEY )
     {
-        strFileType = QObject::tr("PrivateKey Files");
+        strFileType = QObject::tr("Private Key Files");
         strFilter = QString("%1 (*.key *.der *.pem)").arg( strFileType );
     }
     else if( nType == JS_FILE_TYPE_DLL )

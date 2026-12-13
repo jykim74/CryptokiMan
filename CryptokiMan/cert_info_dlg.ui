@@ -292,7 +292,7 @@
      <item row="0" column="1">
       <widget class="QPushButton" name="mViewPubKeyBtn">
        <property name="text">
-        <string>View PubKey</string>
+        <string>View Public Key</string>
        </property>
       </widget>
      </item>

@@ -109,7 +109,7 @@ void UnwrapKeyDlg::initUI()
 
     setLineEditHexOnly( mUnwrapParamText, tr("Hex value") );
 
-    mUnwrapLabelText->setPlaceholderText( tr( "Select a key from HSM Man" ));
+    mUnwrapLabelText->setPlaceholderText( tr( "Select a key from HSM Manager" ));
     mUnwrapObjectText->setPlaceholderText( tr("ObjectID" ));
     mLabelText->setPlaceholderText( tr("String value" ));
     setLineEditHexOnly( mIDText, tr("Hex value" ));
@@ -264,7 +264,7 @@ void UnwrapKeyDlg::accept()
 
     if( strInput.length() < 1 )
     {
-        QMessageBox::warning( this, "UnwrapKey", tr("Enter wrapped key value") );
+        QMessageBox::warning( this, "UnwrapKey", tr("Enter the wrapped key value") );
         mInputText->setFocus();
         return;
     }
@@ -291,7 +291,7 @@ void UnwrapKeyDlg::accept()
 
         if( mUnwrapObjectText->text().length() < 1 )
         {
-            manApplet->warningBox( tr( "Select unwrap key" ), this );
+            manApplet->warningBox( tr( "Select an unwrapping key" ), this );
             return;
         }
     }

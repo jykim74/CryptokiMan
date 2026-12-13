@@ -822,7 +822,7 @@ void CAVPDlg::clickACVP_Run()
     {
         if( mACVP_SetTGIDText->text().length() < 1 )
         {
-            manApplet->warningBox( tr( "Enter a tgId" ), this );
+            manApplet->warningBox( tr( "Enter a tgId value" ), this );
             mACVP_SetTGIDText->setFocus();
             return;
         }
@@ -832,7 +832,7 @@ void CAVPDlg::clickACVP_Run()
     {
         if( mACVP_SetTCIDText->text().length() < 1 )
         {
-            manApplet->warningBox( tr( "Enter a tcId" ), this );
+            manApplet->warningBox( tr( "Enter a tcId value" ), this );
             mACVP_SetTCIDText->setFocus();
             return;
         }
@@ -922,7 +922,7 @@ void CAVPDlg::clickACVP_LDTRun()
 
     if( strFullLength.length() < 1 )
     {
-        manApplet->warningBox( tr( "Enter a full length" ), this );
+        manApplet->warningBox( tr( "Enter the full length" ), this );
         mACVP_LDTFullLengthBitsText->setFocus();
         return;
     }
@@ -930,7 +930,7 @@ void CAVPDlg::clickACVP_LDTRun()
     QString strContent = mACVP_LDTContentText->text();
     if( strContent.length() < 1 )
     {
-        manApplet->warningBox( tr( "Enter a content" ), this );
+        manApplet->warningBox( tr( "Enter the content" ), this );
         mACVP_LDTContentText->setFocus();
         return;
     }
@@ -3990,7 +3990,7 @@ int CAVPDlg::makeHash_MCT( const QString strAlg, const BIN *pSeed, QJsonArray& j
         sMech.mechanism = CKM_SHA512;
     else
     {
-        manApplet->warningBox( QString("Invalid algorithm: %1").arg( strAlg ), this );
+        manApplet->warningBox( tr("Invalid algorithm: %1").arg( strAlg ), this );
         return -1;
     }
 
@@ -4102,7 +4102,7 @@ int CAVPDlg::makeHash_AlternateMCT( const QString strAlg, const BIN *pSeed, QJso
         sMech.mechanism = CKM_SHA512;
     else
     {
-        manApplet->warningBox( QString("Invalid algorithm: %1").arg( strAlg ), this );
+        manApplet->warningBox( tr("Invalid algorithm: %1").arg( strAlg ), this );
         return -1;
     }
 
@@ -4225,7 +4225,7 @@ void CAVPDlg::saveJsonRsp( const QJsonDocument& pJsonDoc )
     saveFile.write( pJsonDoc.toJson() );
     saveFile.close();
 
-    manApplet->messageBox( tr( "%1 file saved successfully").arg( strSaveName ), this );
+    manApplet->messageBox( tr( "File %1 saved successfully").arg( strSaveName ), this );
 
 }
 
@@ -4299,7 +4299,7 @@ int CAVPDlg::makeUnitJsonWork( const QString strAlg, const QString strMode, cons
 */
     default:
         ret = -1;
-        manApplet->warnLog( QString( "Invalid Algorithm: %1" ).arg( strAlg ), this );
+        manApplet->warnLog( tr( "Invalid Algorithm: %1" ).arg( strAlg ), this );
         break;
     }
 
@@ -4340,7 +4340,7 @@ int CAVPDlg::hashJsonWork( const QString strAlg, const QJsonObject jObject, QJso
 
     if( strHash.length() < 1 )
     {
-        manApplet->warningBox( QString("Invalid algorithm: %1").arg( strAlg ), this );
+        manApplet->warningBox( tr("Invalid algorithm: %1").arg( strAlg ), this );
         return -1;
     }
 
@@ -4732,7 +4732,7 @@ int CAVPDlg::ecdsaJsonWork( const QString strMode, const QJsonObject jObject, QJ
             }
             else
             {
-                manApplet->warnLog( tr("Invalid Mode: %1").arg( strMode ), this );
+                manApplet->warnLog( tr("Invalid mode: %1").arg( strMode ), this );
                 ret = -1;
                 goto end;
             }

@@ -92,7 +92,7 @@
       </size>
      </property>
      <property name="currentIndex">
-      <number>1</number>
+      <number>0</number>
      </property>
      <widget class="QWidget" name="mLicenseTab">
       <attribute name="title">
@@ -155,7 +155,7 @@
           <item row="1" column="0">
            <widget class="QLabel" name="label_5">
             <property name="text">
-             <string>Issued Date</string>
+             <string>Issue Date</string>
             </property>
            </widget>
           </item>
@@ -269,7 +269,7 @@
           <item row="2" column="0">
            <widget class="QLabel" name="label_6">
             <property name="text">
-             <string>Expire Date</string>
+             <string>Expiration Date</string>
             </property>
            </widget>
           </item>
@@ -314,7 +314,7 @@
          <item row="0" column="1">
           <widget class="QLabel" name="mMessageLabel">
            <property name="text">
-            <string>CryptokiMan</string>
+            <string>CryptokiStudio</string>
            </property>
           </widget>
          </item>

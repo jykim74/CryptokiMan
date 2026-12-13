@@ -72,7 +72,7 @@ void SettingsDlg::updateSettings()
     QString strFont = mFontFamilyCombo->currentText();
     if( strFont == "Lantinghei TC" )
     {
-        manApplet->warningBox( tr( "This font(%1) is not available" ).arg(strFont), this );
+        manApplet->warningBox( tr( "This font (%1) is not available" ).arg(strFont), this );
     }
     else
     {

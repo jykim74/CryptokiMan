@@ -302,7 +302,7 @@ void EditAttributeDlg::clickGetAttribute()
 
     if( hObject <= 0 )
     {
-        manApplet->warningBox( tr("Enter the handle value of the source"), this );
+        manApplet->warningBox( tr("Enter the source object handle"), this );
         return;
     }
 
@@ -318,7 +318,7 @@ void EditAttributeDlg::clickGetAttribute()
 
     if( rv != CKR_OK )
     {
-        manApplet->warningBox( tr("GetAttributeValue2 execution failure [%1]").arg(JS_PKCS11_GetErrorMsg(rv)), this );
+        manApplet->warningBox( tr("GetAttributeValue2 execution failure: %1").arg(JS_PKCS11_GetErrorMsg(rv)), this );
         return;
     }
 
@@ -337,7 +337,7 @@ void EditAttributeDlg::clickSetAttribute()
 
     if( hObject <= 0 )
     {
-        manApplet->warningBox( tr("Enter the handle value of the source"), this );
+        manApplet->warningBox( tr("Enter the source object handle"), this );
         return;
     }
 
@@ -361,7 +361,7 @@ void EditAttributeDlg::clickSetAttribute()
 
     if( rv != CKR_OK )
     {
-        manApplet->warningBox( tr("SetAttributeValue2 execution failure [%1]").arg(JS_PKCS11_GetErrorMsg(rv)), this );
+        manApplet->warningBox( tr("SetAttributeValue2 execution failure: %1").arg(JS_PKCS11_GetErrorMsg(rv)), this );
         return;
     }
 

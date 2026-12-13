@@ -39,9 +39,9 @@ static const QString getFormatName( int nFormatType )
     case ExportP8InfoDER:
         return QObject::tr( "DER PKCS8 Info (*.der)" );
     case ExportP8EncPEM:
-        return QObject::tr( "PEM PKCS8 Encrypt (*.key)" );
+        return QObject::tr( "PEM PKCS8 Encrypted (*.key)" );
     case ExportP8EncDER:
-        return QObject::tr( "DER PKCS8 Encrypt (*.der)" );
+        return QObject::tr( "DER PKCS8 Encrypted (*.der)" );
     case ExportCSR_PEM:
         return QObject::tr( "PEM CSR (*.csr)" );
     case ExportCSR_DER:

@@ -41,7 +41,7 @@ void NewPasswdDlg::clickOK()
 
     if( strConfirm.length() < 1 )
     {
-        manApplet->warningBox( tr("Enter a confirm password" ), this );
+        manApplet->warningBox( tr("Confirm the password" ), this );
         return;
     }
 

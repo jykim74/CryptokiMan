@@ -22,7 +22,7 @@
      <item row="0" column="1">
       <widget class="QLabel" name="label_2">
        <property name="text">
-        <string>Cryptography Algorithm Validation Program</string>
+        <string>Cryptographic Algorithm Validation Program</string>
        </property>
       </widget>
      </item>

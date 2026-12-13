@@ -975,9 +975,9 @@ void PriKeyInfoDlg::clickCheckPubKey()
     }
 
     if( ret == JSR_VALID )
-        manApplet->messageBox( tr( "PublicKey is valid" ), this );
+        manApplet->messageBox( tr( "The public key is valid" ), this );
     else
-        manApplet->warningBox( tr( "PublicKey is invalid" ), this );
+        manApplet->warningBox( tr( "The public key is invalid" ), this );
 }
 
 void PriKeyInfoDlg::clickExport()
@@ -1143,7 +1143,7 @@ void PriKeyInfoDlg::setPrivateKey( const BIN *pPriKey )
     }
     else
     {
-        manApplet->warningBox( tr("Private key algorithm(%1) not supported").arg( key_type_ ), this);
+        manApplet->warningBox( tr("Private key algorithm(%1) is not supported").arg( key_type_ ), this);
     }
 
     JS_BIN_reset( &binPub );

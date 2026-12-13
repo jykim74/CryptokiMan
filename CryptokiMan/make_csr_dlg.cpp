@@ -457,7 +457,7 @@ void MakeCSRDlg::clickOK()
 
     if( strDN.length() < 1 )
     {
-        manApplet->warningBox( tr( "Enter DN"), this );
+        manApplet->warningBox( tr( "Enter a DN"), this );
         mCNText->setFocus();
         return;
     }

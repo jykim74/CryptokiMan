@@ -163,7 +163,7 @@ void CopyObjectDlg::accept()
 
     if( strSrcObject.toInt() <= 0  )
     {
-        QMessageBox::warning( this, "Copy Object", tr("No handle found for the source.") );
+        QMessageBox::warning( this, "Copy Object", tr("The source object handle was not found.") );
         return;
     }
 
@@ -231,7 +231,7 @@ void CopyObjectDlg::accept()
         nDataType = HM_ITEM_TYPE_DATA;
 
     manApplet->clickTreeMenu( slot_index_, nDataType );
-    manApplet->messageBox( tr("CopyObject successful [New Object Handle: %1]").arg( strNewObject), this );
+    manApplet->messageBox( tr("CopyObject execution successful [New object handle: %1]").arg( strNewObject), this );
 
 
     QDialog::accept();

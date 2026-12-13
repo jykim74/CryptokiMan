@@ -72,7 +72,7 @@ void OperStateDlg::clickGetFunctionStatus()
     ret = manApplet->cryptokiAPI()->GetFunctionStatus( hSession );
     if( ret != CKR_OK )
     {
-        manApplet->warningBox( QString( "GetFunctionStatus: %1").arg(P11ERR(ret)), this);
+        manApplet->warningBox( tr( "GetFunctionStatus: %1").arg(P11ERR(ret)), this);
         return;
     }
     else
@@ -90,7 +90,7 @@ void OperStateDlg::clickCancelFunction()
     ret = manApplet->cryptokiAPI()->CancelFunction( hSession );
     if( ret != CKR_OK )
     {
-        manApplet->warningBox( QString( "CancelFunction: %1").arg(P11ERR(ret)), this);
+        manApplet->warningBox( tr( "CancelFunction: %1").arg(P11ERR(ret)), this);
         return;
     }
     else
@@ -115,7 +115,7 @@ void OperStateDlg::clickGetOperationState()
     if( ret != CKR_OK )
     {
         mOperationStateText->clear();
-        manApplet->warningBox( QString( "GetOperationState: %1").arg(P11ERR(ret)), this);
+        manApplet->warningBox( tr( "GetOperationState: %1").arg(P11ERR(ret)), this);
         return;
     }
 
@@ -153,7 +153,7 @@ void OperStateDlg::clickSetOperationState()
     if( ret != CKR_OK )
     {
         mOperationStateText->clear();
-        manApplet->warningBox( QString( "SetOperationState: %1").arg(P11ERR(ret)), this);
+        manApplet->warningBox( tr( "SetOperationState: %1").arg(P11ERR(ret)), this);
     }
     else
     {

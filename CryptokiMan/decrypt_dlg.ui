@@ -294,7 +294,7 @@
            </size>
           </property>
           <property name="text">
-           <string>Param(IV)</string>
+           <string>Param (IV)</string>
           </property>
          </widget>
         </item>
@@ -558,7 +558,7 @@
         <item row="0" column="4">
          <widget class="QLabel" name="mReqTagLenLabel">
           <property name="text">
-           <string>ReqTag Len</string>
+           <string>Tag Length</string>
           </property>
          </widget>
         </item>
@@ -1073,7 +1073,7 @@
           <widget class="QLabel" name="label_12">
            <property name="minimumSize">
             <size>
-             <width>100</width>
+             <width>120</width>
              <height>0</height>
             </size>
            </property>
@@ -1084,7 +1084,7 @@
             </size>
            </property>
            <property name="text">
-            <string>Src File Path</string>
+            <string>Source Path</string>
            </property>
           </widget>
          </item>
@@ -1122,7 +1122,7 @@
           <widget class="QLabel" name="label_13">
            <property name="minimumSize">
             <size>
-             <width>100</width>
+             <width>120</width>
              <height>0</height>
             </size>
            </property>
@@ -1257,7 +1257,7 @@
           <widget class="QLabel" name="label_14">
            <property name="minimumSize">
             <size>
-             <width>100</width>
+             <width>120</width>
              <height>0</height>
             </size>
            </property>
@@ -1424,7 +1424,7 @@
           <widget class="QLabel" name="label_15">
            <property name="minimumSize">
             <size>
-             <width>100</width>
+             <width>120</width>
              <height>0</height>
             </size>
            </property>
@@ -1449,7 +1449,7 @@
          <item row="0" column="2">
           <widget class="QCheckBox" name="mRunThreadCheck">
            <property name="text">
-            <string>RunThread</string>
+            <string>Run in Thread</string>
            </property>
           </widget>
          </item>
@@ -1461,7 +1461,7 @@
           <widget class="QLabel" name="label_16">
            <property name="minimumSize">
             <size>
-             <width>100</width>
+             <width>120</width>
              <height>0</height>
             </size>
            </property>
@@ -1472,7 +1472,7 @@
             </size>
            </property>
            <property name="text">
-            <string>Dst File Path</string>
+            <string>Destination Path</string>
            </property>
           </widget>
          </item>
@@ -1510,7 +1510,7 @@
           <widget class="QLabel" name="label_17">
            <property name="minimumSize">
             <size>
-             <width>100</width>
+             <width>120</width>
              <height>0</height>
             </size>
            </property>
@@ -1521,7 +1521,7 @@
             </size>
            </property>
            <property name="text">
-            <string>Dst Information</string>
+            <string>Destination Information</string>
            </property>
           </widget>
          </item>

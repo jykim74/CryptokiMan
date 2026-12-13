@@ -15,15 +15,15 @@ void MainWindow::createViewActions()
     bool bVal = false;
     QMenu *viewMenu = menuBar()->addMenu( tr("&View" ));
 
-    QMenu *fileMenu = viewMenu->addMenu( tr("File ToolBar") );
+    QMenu *fileMenu = viewMenu->addMenu( tr("File Toolbar") );
     viewMenu->addSeparator();
 
-    QMenu *moduleMenu = viewMenu->addMenu( tr("Module ToolBar") );
-    QMenu *objectMenu = viewMenu->addMenu( tr("Object ToolBar") );
-    QMenu *cryptMenu = viewMenu->addMenu( tr("Cryptogram ToolBar") );
-    QMenu *importMenu = viewMenu->addMenu( tr("Import ToolBar") );
-    QMenu *toolMenu = viewMenu->addMenu( tr("Tools ToolBar") );
-    QMenu *helpMenu = viewMenu->addMenu( tr("Help ToolBar") );
+    QMenu *moduleMenu = viewMenu->addMenu( tr("Module Toolbar") );
+    QMenu *objectMenu = viewMenu->addMenu( tr("Object Toolbar") );
+    QMenu *cryptMenu = viewMenu->addMenu( tr("Cryptography Toolbar") );
+    QMenu *importMenu = viewMenu->addMenu( tr("Import Toolbar") );
+    QMenu *toolMenu = viewMenu->addMenu( tr("Tools Toolbar") );
+    QMenu *helpMenu = viewMenu->addMenu( tr("Help Toolbar") );
 
     QAction *fileNewAct = new QAction( tr( "New"), this );
     bVal = isView( ACT_FILE_NEW );
@@ -151,14 +151,14 @@ void MainWindow::createViewActions()
     connect( objectCreateECPriKeyAct, &QAction::triggered, this, &MainWindow::viewObjectCreateECPriKey );
     objectMenu->addAction( objectCreateECPriKeyAct );
 
-    QAction *objectCreateEDPubKey = new QAction( tr("Create EDDSA Public Key"), this );
+    QAction *objectCreateEDPubKey = new QAction( tr("Create EdDSA Public Key"), this );
     bVal = isView( ACT_OBJECT_CREATE_ED_PUB_KEY );
     objectCreateEDPubKey->setCheckable(true);
     objectCreateEDPubKey->setChecked(bVal);
     connect( objectCreateEDPubKey, &QAction::triggered, this, &MainWindow::viewObjectCreateEDPubKey );
     objectMenu->addAction( objectCreateEDPubKey );
 
-    QAction *objectCreateEDPriKeyAct = new QAction( tr("Create EDDSA Private Key"), this );
+    QAction *objectCreateEDPriKeyAct = new QAction( tr("Create EdDSA Private Key"), this );
     bVal = isView( ACT_OBJECT_CREATE_ED_PRI_KEY );
     objectCreateEDPriKeyAct->setCheckable(true);
     objectCreateEDPriKeyAct->setChecked(bVal);
@@ -277,7 +277,7 @@ void MainWindow::createViewActions()
     connect( cryptDecAct, &QAction::triggered, this, &MainWindow::viewCryptDec );
     cryptMenu->addAction( cryptDecAct );
 
-    QAction *cryptHsmManAct = new QAction( tr("HSM Manage"), this );
+    QAction *cryptHsmManAct = new QAction( tr("HSM Manager"), this );
     bVal = isView( ACT_CRYPT_HSM_MAN );
     cryptHsmManAct->setCheckable(true);
     cryptHsmManAct->setChecked(bVal);
@@ -305,7 +305,7 @@ void MainWindow::createViewActions()
     connect( importPriKeyAct, &QAction::triggered, this, &MainWindow::viewImportPriKey );
     importMenu->addAction( importPriKeyAct );
 
-    QAction *toolInitTokenAct = new QAction( tr("Init Token"), this );
+    QAction *toolInitTokenAct = new QAction( tr("Initialize Token"), this );
     bVal = isView( ACT_TOOL_INIT_TOKEN );
     toolInitTokenAct->setCheckable(true);
     toolInitTokenAct->setChecked(bVal);
@@ -1226,7 +1226,7 @@ void MainWindow::viewHelpAbout( bool bChecked )
 
 void MainWindow::viewSetDefault()
 {
-    bool bVal = manApplet->yesOrCancelBox( tr( "Would you like to change to the initial toolbar view?"), this, true );
+    bool bVal = manApplet->yesOrCancelBox( tr( "Reset the toolbar to its default layout?"), this, true );
     if( bVal == false ) return;
 
     manApplet->settingsMgr()->clearViewValue(VIEW_FILE);

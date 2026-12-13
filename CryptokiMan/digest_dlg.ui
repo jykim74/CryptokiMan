@@ -1459,7 +1459,7 @@
      <item>
       <widget class="QCheckBox" name="mInitAutoCheck">
        <property name="text">
-        <string>Initialize automatically</string>
+        <string>Init automatically</string>
        </property>
       </widget>
      </item>

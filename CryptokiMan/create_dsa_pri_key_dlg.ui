@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>Create dsa private key</string>
+   <string>Create DSA private key</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>
@@ -293,7 +293,7 @@
          <item row="0" column="4">
           <widget class="QPushButton" name="mGenKeyBtn">
            <property name="text">
-            <string>Gen Key</string>
+            <string>Generate Key</string>
            </property>
           </widget>
          </item>
@@ -331,7 +331,7 @@
          <item row="1" column="0">
           <widget class="QLabel" name="label_13">
            <property name="text">
-            <string>Subprime(Q)</string>
+            <string>Subprime (Q)</string>
            </property>
           </widget>
          </item>
@@ -397,7 +397,7 @@
          <item row="2" column="0">
           <widget class="QLabel" name="label_10">
            <property name="text">
-            <string>Base(G)</string>
+            <string>Base (G)</string>
            </property>
           </widget>
          </item>
@@ -416,7 +416,7 @@
             </size>
            </property>
            <property name="text">
-            <string>Prime(P)</string>
+            <string>Prime (P)</string>
            </property>
           </widget>
          </item>

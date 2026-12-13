@@ -77,7 +77,7 @@ void InitTokenDlg::accept()
     QString strPINConf = mPinConfText->text();
     if( strPIN != strPINConf )
     {
-        manApplet->warningBox( tr( "PIN and PIN confirm values are different" ), this );
+        manApplet->warningBox( tr( "PINs do not match" ), this );
         mPinConfText->setFocus();
 
         return;

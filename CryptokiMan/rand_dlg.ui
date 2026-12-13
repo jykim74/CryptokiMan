@@ -269,7 +269,7 @@
      <item row="0" column="0">
       <widget class="QPushButton" name="mSeedClearBtn">
        <property name="text">
-        <string>Seed Clear</string>
+        <string>Clear Seed</string>
        </property>
       </widget>
      </item>
@@ -339,7 +339,7 @@
         </size>
        </property>
        <property name="text">
-        <string>Random length</string>
+        <string>Random Length</string>
        </property>
       </widget>
      </item>
@@ -456,7 +456,7 @@
      <item row="0" column="0">
       <widget class="QPushButton" name="mRandClearBtn">
        <property name="text">
-        <string>Random Clear</string>
+        <string>Clear Random</string>
        </property>
       </widget>
      </item>

@@ -14,7 +14,7 @@ CloseSessionDlg::CloseSessionDlg(QWidget *parent) :
 {
     all_ = false;
     setupUi(this);
-    setWindowTitle( "CloseSession Dialog" );
+    setWindowTitle( "Close Session" );
 
     initialize();
 

@@ -151,7 +151,7 @@ void EncryptDlg::initUI()
     initialize();
     keyTypeChanged(0);
 
-    mLabelText->setPlaceholderText( tr( "Select a key from HSM Man" ));
+    mLabelText->setPlaceholderText( tr( "Select a key from HSM Manager" ));
     mObjectText->setPlaceholderText( tr("ObjectID") );
     mParamText->setPlaceholderText( tr( "Hex value" ));
 
@@ -788,7 +788,7 @@ void EncryptDlg::runDataEncrypt()
     {
         status_type_ = STATUS_NONE;
         mOutputText->setPlainText( "" );
-        manApplet->warningBox( tr("Encrypt execution failure [%1]").arg(JS_PKCS11_GetErrorMsg(rv)), this );
+        manApplet->warningBox( tr("Encrypt execution failure: %1").arg(JS_PKCS11_GetErrorMsg(rv)), this );
         return;
     }
 
@@ -803,7 +803,7 @@ void EncryptDlg::runDataEncrypt()
         status_type_ = STATUS_NONE;
         mOutputText->setPlainText( "" );
         if( pEncData ) JS_free( pEncData );
-        manApplet->warningBox( tr("Encrypt execution failure2 [%1]").arg(JS_PKCS11_GetErrorMsg(rv)), this );
+        manApplet->warningBox( tr("Encrypt execution failure(output): %1").arg(JS_PKCS11_GetErrorMsg(rv)), this );
         return;
     }
 

@@ -58,7 +58,7 @@ void SetPinDlg::accept()
 
     if( strOldPin.isEmpty() )
     {
-        manApplet->warningBox( tr( "Please enter old PIN"), this );
+        manApplet->warningBox( tr( "Please enter the current PIN"), this );
         mOldPinText->setFocus();;
         return;
     }
@@ -66,7 +66,7 @@ void SetPinDlg::accept()
     QString strNewPin = mNewPinText->text();
     if( strNewPin.isEmpty() )
     {
-        manApplet->warningBox( tr("Please enter new PIN"), this );
+        manApplet->warningBox( tr("Please enter a new PIN"), this );
         mNewPinText->setFocus();;
         return;
     }

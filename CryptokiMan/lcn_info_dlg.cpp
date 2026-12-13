@@ -96,6 +96,10 @@ void LCNInfoDlg::initialize()
         mCurIssueDateText->setText( issueTime.toString( "yyyy-MM-dd HH:mm:ss") );
         mCurExpireDateText->setText( expireTime.toString( "yyyy-MM-dd HH:mm:ss") );
     }
+    else
+    {
+        mRemoveBtn->hide();
+    }
 
     if( manApplet->isLicense() )
     {
@@ -114,12 +118,12 @@ void LCNInfoDlg::initialize()
             mUpdateBtn->hide();
         }
 
-        mMessageLabel->setText( tr("This is %1 version").arg( manApplet->getBrandMode()) );
+        mMessageLabel->setText( tr("This is %1 edition").arg( manApplet->getBrandMode()) );
         mStopMessageCheck->hide();
     }
     else
     {
-        QString strMsg = tr( "This is %1 version" ).arg( manApplet->getBrandMode() );
+        QString strMsg = tr( "This is %1 edition" ).arg( manApplet->getBrandMode() );
         QString strAppend;
 
         if( sLicenseInfo.nVersion > 0 )
@@ -564,7 +568,7 @@ void LCNInfoDlg::clickGet()
         ret = getLCN( strEmail, strKey, &binLCN, strErr );
         if( ret != 0 )
         {
-            strErr = tr( "failed to get license %1 : %2").arg( ret ).arg( strErr );
+            strErr = tr( "Failed to get license %1: %2").arg( ret ).arg( strErr );
             manApplet->elog( strErr );
             manApplet->warningBox( strErr, this );
             goto end;
@@ -585,7 +589,7 @@ void LCNInfoDlg::clickGet()
     ret = JS_LCN_IsValid( &sInfo, sInfo.sUser, JS_APP_NAME_CRYPTOKI_STUDIO, sInfo.sSID, time(NULL) );
     if( ret != JSR_VALID )
     {
-        strErr = tr("license is not valid [%1]").arg(ret);
+        strErr = tr("The license is invalid [%1]").arg(ret);
 
         manApplet->elog( strErr );
         manApplet->warningBox( strErr, this );
@@ -650,7 +654,7 @@ void LCNInfoDlg::clickFree()
     ret = getFreeLCN( strEmail, &binLCN, strErr );
     if( ret != 0 )
     {
-        strErr = tr( "failed to get free license %1 : %2").arg( ret ).arg( strErr );
+        strErr = tr( "Failed to get free license %1: %2").arg( ret ).arg( strErr );
         manApplet->warnLog( strErr, this );
         goto end;
     }
@@ -686,7 +690,7 @@ void LCNInfoDlg::clickUpdate()
 
     if( strLicense.length() <= 0 )
     {
-        manApplet->warningBox( tr( "There is currently no license" ), this );
+        manApplet->warningBox( tr( "No license is currently installed." ), this );
         return;
     }
 
@@ -698,7 +702,7 @@ void LCNInfoDlg::clickUpdate()
         ret = updateLCN( sInfo.sUser, sInfo.sAuthKey, &binNewLCN, strErr );
         if( ret != 0 )
         {
-            strErr = tr( "failed to renew license %1 : %2").arg( ret ).arg( strErr );
+            strErr = tr( "Failed to renew license %1: %2").arg( ret ).arg( strErr );
             manApplet->warnLog( strErr, this );
             goto end;
         }
@@ -722,7 +726,7 @@ void LCNInfoDlg::clickUpdate()
     else
     {
         ret = JSR_LCN_ERR_INVALID_INPUT;
-        manApplet->warnLog( tr( "License is invalid : %1" ).arg(ret), this );
+        manApplet->warnLog( tr( "The license is invalid : %1" ).arg(ret), this );
         goto end;
     }
 
@@ -741,14 +745,14 @@ end :
 
 void LCNInfoDlg::clickRemove()
 {
-    QString strMsg = tr( "Are you sure you want to remove invalid license information?");
+    QString strMsg = tr( "Do you want to remove invalid license information?");
 
     bool bVal = manApplet->yesOrNoBox( strMsg, this );
     if( bVal == false ) return;
 
     manApplet->settingsMgr()->removeSet( kEnvMiscGroup, "email" );
     manApplet->settingsMgr()->removeSet( kEnvMiscGroup, "license" );
-    manApplet->messageBox( tr( "Remove invalid license settings" ), this );
+    manApplet->messageBox( tr( "Invalid license settings have been removed." ), this );
 }
 
 void LCNInfoDlg::checkUseFile()

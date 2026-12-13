@@ -98,7 +98,7 @@ void ImportPFXDlg::setSlotIndex(int index)
 
 void ImportPFXDlg::initialize()
 {
-    mPFXPathText->setPlaceholderText( tr( "Find a PFX" ));
+    mPFXPathText->setPlaceholderText( tr( "Find a PFX file" ));
 
     mCertLabelText->setPlaceholderText( tr( "String value" ));
     setLineEditHexOnly(mCertIDText, tr("Hex value" ));
@@ -325,7 +325,7 @@ void ImportPFXDlg::accept()
 
     if( strPFXPath.isEmpty() )
     {
-        manApplet->warningBox( tr("Select a pfx file"), this );
+        manApplet->warningBox( tr("Select a PFX file"), this );
         mPFXPathText->setFocus();
         return;
     }
@@ -1376,7 +1376,7 @@ int ImportPFXDlg::createRSAPublicKey( JRSAKeyVal *pRsaKeyVal )
 
     if( rv != CKR_OK )
     {
-        manApplet->warningBox( tr("failed to create RSA public key(%1)").arg(JS_PKCS11_GetErrorMsg(rv)), this );
+        manApplet->warningBox( tr("failed to create RSA public key: %1").arg(JS_PKCS11_GetErrorMsg(rv)), this );
         return rv;
     }
 
