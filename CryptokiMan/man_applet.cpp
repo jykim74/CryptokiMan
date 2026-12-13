@@ -109,7 +109,6 @@ void ManApplet::start()
     }
     else
     {
-        info( "CryptokiStudio is not licensed" );
         time_t tLastTime = manApplet->settings_mgr_->getStopMessage();
         if( tLastTime > 0 )
         {
@@ -132,7 +131,7 @@ void ManApplet::start()
 
     QString strVersion = STRINGIZE(CRYPTOKI_STUDIO_VERSION);
     log( "======================================================");
-    log( QString( "== Start CryptokiStudio Version: %1" ).arg( strVersion ));
+    log( QString( "== Start %1 Version: %2" ).arg( getBrandMode() ).arg( strVersion ));
     log( "======================================================");
 
     main_win_->activateWindow();
@@ -319,6 +318,18 @@ void ManApplet::formatWarn( int rv, QWidget *parent )
 QString ManApplet::getBrand()
 {
     return QString::fromUtf8( "CryptokiStudio" );
+}
+
+QString ManApplet::getBrandMode()
+{
+    QString strBrand = getBrand();
+
+    if( isLicense() == true )
+        strBrand += " Pro";
+    else
+        strBrand += " Lite";
+
+    return strBrand;
 }
 
 QString ManApplet::getLibPath()

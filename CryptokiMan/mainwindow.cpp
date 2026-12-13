@@ -3003,10 +3003,7 @@ void MainWindow::write( const QString strLog, QColor cr )
 
 void MainWindow::setTitle(const QString strName)
 {
-    QString strTitle = manApplet->getBrand();
-
-    if( manApplet->isLicense() == false )
-        strTitle += " (Unlicensed version)";
+    QString strTitle = manApplet->getBrandMode();
 
     if( strName.length() >= 1 )
         strTitle += QString( " - %1" ).arg( strName );

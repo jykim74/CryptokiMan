@@ -52,6 +52,7 @@ public:
     bool yesOrCancelBox(const QString& msg, QWidget *parent, bool default_ok);
 
     static QString getBrand();
+    QString getBrandMode();
     QString getLibPath();
     void setLibPath( const QString strPath );
 

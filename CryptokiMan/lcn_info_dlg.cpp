@@ -114,12 +114,12 @@ void LCNInfoDlg::initialize()
             mUpdateBtn->hide();
         }
 
-        mMessageLabel->setText( tr("This is a licensed version of CryptokiStudio") );
+        mMessageLabel->setText( tr("This is %1 version").arg( manApplet->getBrandMode()) );
         mStopMessageCheck->hide();
     }
     else
     {
-        QString strMsg = tr( "This is an unlicensed version of CryptokiStudio" );
+        QString strMsg = tr( "This is %1 version" ).arg( manApplet->getBrandMode() );
         QString strAppend;
 
         if( sLicenseInfo.nVersion > 0 )
@@ -133,10 +133,6 @@ void LCNInfoDlg::initialize()
             mCurEmailText->setStyleSheet( "color: grey;" );
             mCurIssueDateText->setStyleSheet( "color: grey;" );
             mCurExpireDateText->setStyleSheet( "color: grey;" );
-        }
-        else
-        {
-            strAppend = tr( "[No license]" );
         }
 
         strMsg += "\n";
