@@ -33,11 +33,11 @@ namespace  {
 
 
 QString getAppcastURI() {
-    QString url_from_env = qgetenv("CRYPTOKI_MAN_APPCAST_URI");
+    QString url_from_env = qgetenv("CRYPTOKI_STUDIO_APPCAST_URI");
 
     if( !url_from_env.isEmpty() )
     {
-        qWarning( "winsparkle: using app cast url from CRYPTOKI_MAN_APPCAST_URI: "
+        qWarning( "winsparkle: using app cast url from CRYPTOKI_STUDIO_APPCAST_URI: "
                   "%s", url_from_env.toUtf8().data() );
 
         return url_from_env;
