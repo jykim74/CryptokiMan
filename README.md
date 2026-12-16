@@ -1,22 +1,22 @@
-# CryptokiMan
+# CryptokiStudio
 
-**CryptokiMan** is a graphical manager and test utility for PKCS #11 (Cryptoki) libraries. It connects to a Cryptoki module supplied by a token or HSM vendor and provides a visual way to inspect slots, tokens, mechanisms, sessions, and cryptographic objects, then invoke supported PKCS #11 operations.
+**CryptokiStudio** is a graphical manager and test utility for PKCS #11 (Cryptoki) libraries. It connects to a Cryptoki module supplied by a token or HSM vendor and provides a visual way to inspect slots, tokens, mechanisms, sessions, and cryptographic objects, then invoke supported PKCS #11 operations.
 
-The information and download links in this guide are based on the supplied project index. The screenshots and feature descriptions reflect the CryptokiMan source and its user interface. Availability of an operation depends on the module, token, permissions, and license.
+The information and download links in this guide are based on the supplied project index. The screenshots and feature descriptions reflect the CryptokiStudio source and its user interface. Availability of an operation depends on the module, token, permissions, and license.
 
-![CryptokiMan main window](https://jykim74.github.io/cryptokiman_manual/images/mainwindow.png)
+![CryptokiStudio main window](https://jykim74.github.io/cryptokiman_manual/images/mainwindow.png)
 
 ## Download
 
 Executable files are available for download for Windows 64-bit, macOS (Intel), and Linux 64-bit.
 
-[CryptokiMan Download](https://jykim74.github.io/wiki/cryptokiman/download/)
+[CryptokiStudio Download](https://jykim74.github.io/wiki/cryptokiman/download/)
 
 ## What you can do
 
 ### Inspect a Cryptoki module and token
 
-Load a vendor-provided PKCS #11 library and browse its module information, slots, tokens, mechanisms, and sessions. CryptokiMan presents properties in a field-and-value table and shows contextual information in the Information and Log panels.
+Load a vendor-provided PKCS #11 library and browse its module information, slots, tokens, mechanisms, and sessions. CryptokiStudio presents properties in a field-and-value table and shows contextual information in the Information and Log panels.
 
 ### Manage sessions and authentication
 
@@ -30,7 +30,7 @@ Objects are held and governed by the selected token. Whether an attribute can be
 
 ### Run cryptographic operations
 
-CryptokiMan provides interfaces for random-number generation, message digests, signing, signature verification, encryption, and decryption. Operation dialogs allow a user to select a mechanism and key, enter parameters, and provide data directly or from files. Some operations support multi-part processing.
+CryptokiStudio provides interfaces for random-number generation, message digests, signing, signature verification, encryption, and decryption. Operation dialogs allow a user to select a mechanism and key, enter parameters, and provide data directly or from files. Some operations support multi-part processing.
 
 Additional tools include key wrapping and unwrapping, key derivation, operation-state handling, CSR creation, CAVP utilities, and an HSM management interface.
 
@@ -41,7 +41,7 @@ Import workflows are available for certificates, PKCS #12/PFX bundles, and suppo
 ## Typical workflow
 
 1. Install or locate the PKCS #11 library for the token or HSM you intend to use.
-2. Start CryptokiMan and choose **File > Open...** to load that library. A library file can also be dragged into the main window.
+2. Start CryptokiStudio and choose **File > Open...** to load that library. A library file can also be dragged into the main window.
 3. Browse the navigation tree and select a slot or token to inspect its information and supported mechanisms.
 4. Choose **Module > Open Session**. Select read/write access only when the operation requires it and the token allows it.
 5. Log in when the operation requires authentication. Select the correct role and use the PIN assigned for that role.
@@ -60,7 +60,7 @@ Only one Cryptoki library can be loaded at a time. **Initialize Token** can eras
 
 ## Compatibility and testing
 
-CryptokiMan operates through the PKCS #11 library that you load. It does not replace that library or the token's policy. Mechanisms and operations shown by the application may be unsupported or restricted by a particular token.
+CryptokiStudio operates through the PKCS #11 library that you load. It does not replace that library or the token's policy. Mechanisms and operations shown by the application may be unsupported or restricted by a particular token.
 
 The supplied project index says the application was tested with a library downloaded from [SoftHSM](https://www.opendnssec.org/softhsm/). SoftHSM provides a software token useful for development and testing; a vendor module may behave differently.
 
