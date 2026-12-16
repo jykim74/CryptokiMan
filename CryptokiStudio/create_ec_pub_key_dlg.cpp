@@ -73,9 +73,13 @@ void CreateECPubKeyDlg::initialize()
     {
         strTitle = tr( "Create EdDSA public key" );
         mECBtn->setIcon( QIcon( ":/images/ed_pu.png" ));
+        mHeadLabel->setText( strTitle );
     }
     else
+    {
         strTitle = tr( "Create ECDSA public key" );
+        mHeadLabel->setText( strTitle );
+    }
 
     setWindowTitle( strTitle );
 
@@ -431,12 +435,12 @@ void CreateECPubKeyDlg::clickGenKey()
         if( strParam == "ED25519" )
         {
             nKeyType = JS_EDDSA_PARAM_25519;
-            strECParam = getHexString( kCurveNameX25519, sizeof(kCurveNameX25519));
+            strECParam = getHexString( kOID_ED25519, sizeof(kOID_ED25519));
         }
         else
         {
             nKeyType = JS_EDDSA_PARAM_448;
-            strECParam = getHexString( kCurveNameX448, sizeof(kCurveNameX448));
+            strECParam = getHexString( kOID_ED448, sizeof(kOID_ED448));
         }
 
         ret = JS_PKI_EdDSA_GenKeyPair( nKeyType, &binPub, &binPri );
