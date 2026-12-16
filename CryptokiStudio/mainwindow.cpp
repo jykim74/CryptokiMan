@@ -798,7 +798,7 @@ void MainWindow::createHelpActions()
     bug_issue_act_->setStatusTip(tr("Bug or Issue Report"));
     if( isView( ACT_HELP_BUG_ISSUE ) ) help_tool_->addAction( bug_issue_act_ );
 
-    qna_act_ = new QAction( cryptokiStudioIcon, tr("Q&A"), this);
+    qna_act_ = new QAction( cryptokiStudioIcon, tr("Q and A"), this);
     connect( qna_act_, &QAction::triggered, this, &MainWindow::qnaDiscussion);
     helpMenu->addAction( qna_act_ );
     qna_act_->setStatusTip(tr("Questions and Answers"));

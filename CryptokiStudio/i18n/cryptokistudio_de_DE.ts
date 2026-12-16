@@ -1887,40 +1887,40 @@
         <translation>Privaten EdDSA-Schlüssel erstellen</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="75"/>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="77"/>
         <source>Create ECDSA private key</source>
         <translation>Privaten EDDSA-Schlüssel erstellen</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="79"/>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="83"/>
         <source>String value</source>
         <translation>Zeichenwert</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="80"/>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="84"/>
         <source>DN value</source>
         <translation>DN-Wert</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="82"/>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="83"/>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="84"/>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="85"/>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="86"/>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="87"/>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="88"/>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="89"/>
         <source>Hex value</source>
         <translation>Hexadezimalwert</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="433"/>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="437"/>
         <source>EC private key creation failure [%1]</source>
         <translation>Erstellen des privaten EC-Schlüssels fehlgeschlagen(%1)</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="438"/>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="442"/>
         <source>EC private key creation successful [Handle: %1]</source>
         <translation>Privater ECC-Schlüssel erfolgreich erstellt[Handle:%1]</translation>
     </message>
     <message>
-        <location filename="../create_ec_pri_key_dlg.cpp" line="574"/>
+        <location filename="../create_ec_pri_key_dlg.cpp" line="578"/>
         <source>failed to get key value [%1]</source>
         <translation>Abrufen eines gültigen Schlüssels fehlgeschlagen: [%1]</translation>
     </message>
@@ -2090,39 +2090,39 @@
         <translation>Öffentlichen EdDSA-Schlüssel erstellen</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.cpp" line="78"/>
+        <location filename="../create_ec_pub_key_dlg.cpp" line="80"/>
         <source>Create ECDSA public key</source>
         <translation>Öffentlichen ECDSA-Schlüssel erstellen</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.cpp" line="82"/>
+        <location filename="../create_ec_pub_key_dlg.cpp" line="86"/>
         <source>String value</source>
         <translation>Zeichenwert</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.cpp" line="83"/>
+        <location filename="../create_ec_pub_key_dlg.cpp" line="87"/>
         <source>DN value</source>
         <translation>DN-Wert</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.cpp" line="85"/>
-        <location filename="../create_ec_pub_key_dlg.cpp" line="86"/>
-        <location filename="../create_ec_pub_key_dlg.cpp" line="87"/>
+        <location filename="../create_ec_pub_key_dlg.cpp" line="89"/>
+        <location filename="../create_ec_pub_key_dlg.cpp" line="90"/>
+        <location filename="../create_ec_pub_key_dlg.cpp" line="91"/>
         <source>Hex value</source>
         <translation>Hexadezimalwert</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.cpp" line="400"/>
+        <location filename="../create_ec_pub_key_dlg.cpp" line="404"/>
         <source>EC public key creation failure [%1]</source>
         <translation>Erstellen des öffentlichen EC-Schlüssels fehlgeschlagen [%1]</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.cpp" line="405"/>
+        <location filename="../create_ec_pub_key_dlg.cpp" line="409"/>
         <source>EC public key creation successful [Handle: %1]</source>
         <translation>Öffentlicher ECC-Schlüssel erfolgreich erstellt[Handle:%1]</translation>
     </message>
     <message>
-        <location filename="../create_ec_pub_key_dlg.cpp" line="600"/>
+        <location filename="../create_ec_pub_key_dlg.cpp" line="604"/>
         <source>failed to get key value [%1]</source>
         <translation>Abrufen eines gültigen Schlüssels fehlgeschlagen: [%1]</translation>
     </message>
@@ -7733,9 +7733,8 @@ Do you want to delete the file and continue?</source>
         <translation>Fehler oder Problem melden</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="801"/>
         <source>Q&amp;A</source>
-        <translation>Q&amp;A</translation>
+        <translation type="vanished">Q&amp;A</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="804"/>
@@ -8791,8 +8790,9 @@ Do you want to delete the file and continue?</source>
         <translation>Fehler oder Problem melden</translation>
     </message>
     <message>
+        <location filename="../mainwindow.cpp" line="801"/>
         <source>Q and A</source>
-        <translation type="vanished">Frage stellen</translation>
+        <translation>Frage stellen</translation>
     </message>
     <message>
         <source>Question and Answer</source>
