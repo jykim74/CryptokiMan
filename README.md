@@ -4,13 +4,13 @@
 
 The information and download links in this guide are based on the supplied project index. The screenshots and feature descriptions reflect the CryptokiStudio source and its user interface. Availability of an operation depends on the module, token, permissions, and license.
 
-![CryptokiStudio main window](https://jykim74.github.io/cryptokiman_manual/images/mainwindow.png)
+![CryptokiStudio main window](https://jykim74.github.io/cryptokistudio_man/images/mainwindow.png)
 
 ## Download
 
 Executable files are available for download for Windows 64-bit, macOS (Intel), and Linux 64-bit.
 
-[CryptokiStudio Download](https://jykim74.github.io/wiki/cryptokiman/download/)
+[CryptokiStudio Download](https://jykim74.github.io/jklab/cryptokistudio/download/)
 
 ## What you can do
 
