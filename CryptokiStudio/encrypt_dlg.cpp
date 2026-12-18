@@ -622,12 +622,12 @@ void EncryptDlg::clickUpdate()
 
     BIN binInput = {0,0};
 
-    if( mInputCombo->currentIndex() == 0 )
-        JS_BIN_set( &binInput, (unsigned char *)strInput.toStdString().c_str(), strInput.length());
-    else if( mInputCombo->currentIndex() == 1 )
-        JS_BIN_decodeHex( strInput.toStdString().c_str(), &binInput );
-    else if( mInputCombo->currentIndex() == 2 )
-        JS_BIN_decodeBase64( strInput.toStdString().c_str(), &binInput );
+    rv = getBINFromString( &binInput, mInputCombo->currentText(), strInput );
+    if( rv < 0 )
+    {
+        manApplet->formatWarn( rv, this );
+        return;
+    }
 
     unsigned char *pEncPart = NULL;
     long uEncPartLen = binInput.nLen + 64;
@@ -770,12 +770,12 @@ void EncryptDlg::runDataEncrypt()
 
     BIN binInput = {0,0};
 
-    if( mInputCombo->currentIndex() == 0 )
-        JS_BIN_set( &binInput, (unsigned char *)strInput.toStdString().c_str(), strInput.length());
-    else if( mInputCombo->currentIndex() == 1 )
-        JS_BIN_decodeHex( strInput.toStdString().c_str(), &binInput );
-    else if( mInputCombo->currentIndex() == 2 )
-        JS_BIN_decodeBase64( strInput.toStdString().c_str(), &binInput );
+    rv = getBINFromString( &binInput, mInputCombo->currentText(), strInput );
+    if( rv < 0 )
+    {
+        manApplet->formatWarn( rv, this );
+        return;
+    }
 
     unsigned char *pEncData = NULL;
     long uEncDataLen = 0;

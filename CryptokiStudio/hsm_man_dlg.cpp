@@ -466,7 +466,7 @@ void HsmManDlg::loadCertList()
 
     CryptokiAPI *pP11 = manApplet->cryptokiAPI();
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     long uCount = 0;
 
     CK_OBJECT_CLASS objClass = CKO_CERTIFICATE;
@@ -486,9 +486,6 @@ void HsmManDlg::loadCertList()
     if( rv != CKR_OK ) goto end;
 
     rv = pP11->FindObjects( slot_info_.getSessionHandle(), hObjects, uMaxObjCnt, &uObjCnt );
-    if( rv != CKR_OK ) goto end;
-
-    rv = pP11->FindObjectsFinal( slot_info_.getSessionHandle() );
     if( rv != CKR_OK ) goto end;
 
 
@@ -542,6 +539,7 @@ void HsmManDlg::loadCertList()
     }
 
 end :
+    rv = pP11->FindObjectsFinal( slot_info_.getSessionHandle() );
     JS_BIN_reset( &binID );
     JS_BIN_reset( &binLabel );
     JS_BIN_reset( &binDN );
@@ -563,7 +561,7 @@ void HsmManDlg::loadPublicList()
     CryptokiAPI *pP11 = manApplet->cryptokiAPI();
 
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     long uCount = 0;
 
     CK_OBJECT_CLASS objClass = CKO_PUBLIC_KEY;
@@ -597,9 +595,6 @@ void HsmManDlg::loadPublicList()
     if( rv != CKR_OK ) goto end;
 
     rv = pP11->FindObjects( slot_info_.getSessionHandle(), hObjects, uMaxObjCnt, &uObjCnt );
-    if( rv != CKR_OK ) goto end;
-
-    rv = pP11->FindObjectsFinal( slot_info_.getSessionHandle() );
     if( rv != CKR_OK ) goto end;
 
 
@@ -643,6 +638,8 @@ void HsmManDlg::loadPublicList()
     }
 
 end :
+    rv = pP11->FindObjectsFinal( slot_info_.getSessionHandle() );
+
     JS_BIN_reset( &binID );
     JS_BIN_reset( &binLabel );
     JS_BIN_reset( &binKeyType );
@@ -661,7 +658,7 @@ void HsmManDlg::loadPrivateList()
 
     CryptokiAPI *pP11 = manApplet->cryptokiAPI();
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     long uCount = 0;
 
     CK_OBJECT_CLASS objClass = CKO_PRIVATE_KEY;
@@ -695,8 +692,7 @@ void HsmManDlg::loadPrivateList()
     rv = pP11->FindObjects( slot_info_.getSessionHandle(), hObjects, uMaxObjCnt, &uObjCnt );
     if( rv != CKR_OK ) goto end;
 
-    rv = pP11->FindObjectsFinal( slot_info_.getSessionHandle() );
-    if( rv != CKR_OK ) goto end;
+
 
 
     for( int i = 0; i < uObjCnt; i++ )
@@ -739,6 +735,8 @@ void HsmManDlg::loadPrivateList()
     }
 
 end :
+    rv = pP11->FindObjectsFinal( slot_info_.getSessionHandle() );
+
     JS_BIN_reset( &binID );
     JS_BIN_reset( &binLabel );
     JS_BIN_reset( &binKeyType );
@@ -757,7 +755,7 @@ void HsmManDlg::loadSecretList()
 
     CryptokiAPI *pP11 = manApplet->cryptokiAPI();
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     long uCount = 0;
 
     CK_OBJECT_CLASS objClass = CKO_SECRET_KEY;
@@ -789,9 +787,6 @@ void HsmManDlg::loadSecretList()
     if( rv != CKR_OK ) goto end;
 
     rv = pP11->FindObjects( slot_info_.getSessionHandle(), hObjects, uMaxObjCnt, &uObjCnt );
-    if( rv != CKR_OK ) goto end;
-
-    rv = pP11->FindObjectsFinal( slot_info_.getSessionHandle() );
     if( rv != CKR_OK ) goto end;
 
 
@@ -835,6 +830,8 @@ void HsmManDlg::loadSecretList()
     }
 
 end :
+    rv = pP11->FindObjectsFinal( slot_info_.getSessionHandle() );
+
     JS_BIN_reset( &binID );
     JS_BIN_reset( &binLabel );
     JS_BIN_reset( &binKeyType );

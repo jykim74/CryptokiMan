@@ -871,7 +871,7 @@ int ImportPriKeyDlg::createRSAPublicKey( JRSAKeyVal *pRsaKeyVal )
     int rv = -1;
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = -1;
     CK_BBOOL bTrue = CK_TRUE;
@@ -1081,7 +1081,7 @@ int ImportPriKeyDlg::createRSAPrivateKey( JRSAKeyVal *pRsaKeyVal )
     int rv = -1;
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = -1;
     CK_BBOOL bTrue = CK_TRUE;
@@ -1400,7 +1400,7 @@ int ImportPriKeyDlg::createECPublicKey( JECKeyVal *pEcKeyVal )
     int rv = -1;
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = -1;
     CK_BBOOL bTrue = CK_TRUE;
@@ -1628,7 +1628,7 @@ int ImportPriKeyDlg::createECPrivateKey( JECKeyVal *pEcKeyVal )
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = -1;
     CK_BBOOL bTrue = CK_TRUE;
@@ -1875,7 +1875,7 @@ int ImportPriKeyDlg::createEDPublicKey( JRawKeyVal *pRawKeyVal )
     int rv = -1;
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = -1;
 
@@ -1943,15 +1943,15 @@ int ImportPriKeyDlg::createEDPublicKey( JRawKeyVal *pRawKeyVal )
     if( strcasecmp( pRawKeyVal->pParam, JS_EDDSA_PARAM_NAME_25519 ) == 0 )
     {
         sTemplate[uCount].type = CKA_EC_PARAMS;
-        sTemplate[uCount].pValue = kCurveNameX25519;
-        sTemplate[uCount].ulValueLen = sizeof(kCurveNameX25519);
+        sTemplate[uCount].pValue = kOID_ED25519;
+        sTemplate[uCount].ulValueLen = sizeof(kOID_ED25519);
         uCount++;
     }
     else
     {
         sTemplate[uCount].type = CKA_EC_PARAMS;
-        sTemplate[uCount].pValue = kCurveNameX448;
-        sTemplate[uCount].ulValueLen = sizeof(kCurveNameX448);
+        sTemplate[uCount].pValue = kOID_ED448;
+        sTemplate[uCount].ulValueLen = sizeof(kOID_ED448);
         uCount++;
     }
 
@@ -1984,7 +1984,7 @@ int ImportPriKeyDlg::createEDPrivateKey( JRawKeyVal *pRawKeyVal )
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = -1;
 
@@ -2073,15 +2073,15 @@ int ImportPriKeyDlg::createEDPrivateKey( JRawKeyVal *pRawKeyVal )
     if( strcasecmp( pRawKeyVal->pParam, JS_EDDSA_PARAM_NAME_25519 ) == 0 )
     {
         sTemplate[uCount].type = CKA_EC_PARAMS;
-        sTemplate[uCount].pValue = kCurveNameX25519;
-        sTemplate[uCount].ulValueLen = sizeof(kCurveNameX25519);
+        sTemplate[uCount].pValue = kOID_ED25519;
+        sTemplate[uCount].ulValueLen = sizeof(kOID_ED25519);
         uCount++;
     }
     else
     {
         sTemplate[uCount].type = CKA_EC_PARAMS;
-        sTemplate[uCount].pValue = kCurveNameX448;
-        sTemplate[uCount].ulValueLen = sizeof(kCurveNameX448);
+        sTemplate[uCount].pValue = kOID_ED448;
+        sTemplate[uCount].ulValueLen = sizeof(kOID_ED448);
         uCount++;
     }
 
@@ -2108,7 +2108,7 @@ int ImportPriKeyDlg::createDSAPublicKey( JDSAKeyVal *pDSAKeyVal )
     int rv = -1;
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = -1;
     CK_BBOOL bTrue = CK_TRUE;
@@ -2335,7 +2335,7 @@ int ImportPriKeyDlg::createDSAPrivateKey( JDSAKeyVal *pDSAKeyVal )
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = -1;
     CK_BBOOL bTrue = CK_TRUE;
@@ -2601,7 +2601,7 @@ int ImportPriKeyDlg::createPQCPublicKey( JRawKeyVal *pRawKeyVal )
     int rv = -1;
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = -1;
 
@@ -2690,38 +2690,18 @@ int ImportPriKeyDlg::createPQCPublicKey( JRawKeyVal *pRawKeyVal )
         uCount++;
     }
 
-    if( strcasecmp( pRawKeyVal->pParam, JS_EDDSA_PARAM_NAME_25519 ) == 0 )
-    {
-        sTemplate[uCount].type = CKA_EC_PARAMS;
-        sTemplate[uCount].pValue = kCurveNameX25519;
-        sTemplate[uCount].ulValueLen = sizeof(kCurveNameX25519);
-        uCount++;
-    }
-    else
-    {
-        sTemplate[uCount].type = CKA_EC_PARAMS;
-        sTemplate[uCount].pValue = kCurveNameX448;
-        sTemplate[uCount].ulValueLen = sizeof(kCurveNameX448);
-        uCount++;
-    }
+    BIN binValue={0,0};
 
-    QString strECPoint;
-    BIN binECPoint={0,0};
+    JS_BIN_decodeHex( pRawKeyVal->pPub, &binValue );
 
-    strECPoint = "04";
-    strECPoint += QString( "%1" ).arg( strlen( pRawKeyVal->pPub )/2, 2, 16, QLatin1Char('0'));
-    strECPoint += pRawKeyVal->pPub;
-
-    JS_BIN_decodeHex( strECPoint.toStdString().c_str(), &binECPoint );
-
-    sTemplate[uCount].type = CKA_EC_POINT;
-    sTemplate[uCount].pValue = binECPoint.pVal;
-    sTemplate[uCount].ulValueLen = binECPoint.nLen;
+    sTemplate[uCount].type = CKA_VALUE;
+    sTemplate[uCount].pValue = binValue.pVal;
+    sTemplate[uCount].ulValueLen = binValue.nLen;
     uCount++;
 
     setPubBoolTemplate( sTemplate, uCount );
 
-    JS_BIN_reset( &binECPoint );
+    JS_BIN_reset( &binValue );
     JS_BIN_reset( &binSubject );
     JS_BIN_reset( &binID );
 
@@ -2734,7 +2714,7 @@ int ImportPriKeyDlg::createPQCPrivateKey( JRawKeyVal *pRawKeyVal )
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = -1;
 
@@ -2841,21 +2821,6 @@ int ImportPriKeyDlg::createPQCPrivateKey( JRawKeyVal *pRawKeyVal )
         sTemplate[uCount].type = CKA_SUBJECT;
         sTemplate[uCount].pValue = binSubject.pVal;
         sTemplate[uCount].ulValueLen = binSubject.nLen;
-        uCount++;
-    }
-
-    if( strcasecmp( pRawKeyVal->pParam, JS_EDDSA_PARAM_NAME_25519 ) == 0 )
-    {
-        sTemplate[uCount].type = CKA_EC_PARAMS;
-        sTemplate[uCount].pValue = kCurveNameX25519;
-        sTemplate[uCount].ulValueLen = sizeof(kCurveNameX25519);
-        uCount++;
-    }
-    else
-    {
-        sTemplate[uCount].type = CKA_EC_PARAMS;
-        sTemplate[uCount].pValue = kCurveNameX448;
-        sTemplate[uCount].ulValueLen = sizeof(kCurveNameX448);
         uCount++;
     }
 

@@ -45,6 +45,8 @@
 #define TOOL_BAR_WIDTH      24
 #define TOOL_BAR_HEIGHT     24
 
+#define MAX_TEMP_COUNT      64
+
 const QStringList kRSAOptionList = { "1024", "2048", "3072", "4096", "8192", "16384" };
 
 const QStringList kECDSAOptionList = { "prime256v1",

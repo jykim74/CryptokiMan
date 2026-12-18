@@ -65,6 +65,14 @@ void InitTokenDlg::accept()
         return;
     }
 
+    if( strLabel.toUtf8().length() > 32 )
+    {
+        manApplet->warningBox( tr( "The maximum length for a label is 32 bytes." ), this );
+        mLabelText->setFocus();
+
+        return;
+    }
+
     QString strPIN = mPinText->text();
     if( strPIN.isEmpty() )
     {

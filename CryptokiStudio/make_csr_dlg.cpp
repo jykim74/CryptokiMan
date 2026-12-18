@@ -507,7 +507,7 @@ int MakeCSRDlg::getPriCombo()
 {
     int rv = -1;
 
-    CK_ATTRIBUTE sTemplate[10];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCnt = 0;
 
     CK_ULONG uMaxObjCnt = manApplet->settingsMgr()->findMaxObjectsCount();
@@ -570,7 +570,7 @@ int MakeCSRDlg::getPubCombo()
 
     CK_OBJECT_HANDLE hPriObj = -1;
 
-    CK_ATTRIBUTE sTemplate[10];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCnt = 0;
 
     CK_ULONG uMaxObjCnt = manApplet->settingsMgr()->findMaxObjectsCount();

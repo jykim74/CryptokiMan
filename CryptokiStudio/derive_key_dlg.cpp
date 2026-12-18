@@ -208,7 +208,7 @@ void DeriveKeyDlg::accept()
     int rv = -1;
 
     CK_MECHANISM sMech;
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE uObj = -1;
     CK_BBOOL bTrue = CK_TRUE;

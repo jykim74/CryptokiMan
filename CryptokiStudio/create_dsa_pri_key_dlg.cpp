@@ -177,7 +177,7 @@ void CreateDSAPriKeyDlg::accept()
 
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     long uCount = 0;
     CK_BBOOL bTrue = CK_TRUE;
     CK_BBOOL bFalse = CK_FALSE;

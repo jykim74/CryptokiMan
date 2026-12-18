@@ -222,6 +222,8 @@ void DecryptDlg::setMechanism( void *pMech )
         }
 
         CK_CCM_PARAMS_PTR ccmParam;
+        ccmParam = (CK_CCM_PARAMS *)JS_calloc( 1, sizeof(CK_CCM_PARAMS));
+
         ccmParam->ulDataLen = nSrcLen;
         ccmParam->pNonce = binIV.pVal;
         ccmParam->ulNonceLen = binIV.nLen;

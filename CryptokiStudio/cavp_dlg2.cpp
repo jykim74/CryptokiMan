@@ -1429,7 +1429,7 @@ int CAVPDlg::makeRSA_PSS_SVT( int nE, const QString strN, const QString strHash,
     logRsp( QString( "M = %1").arg( getHexString(binM.pVal, binM.nLen)));
     logRsp( QString( "S = %1").arg(getHexString(binS.pVal, binS.nLen)));
 
-    if( ret == 1 )
+    if( ret == CKR_OK )
         logRsp( "Result = P" );
     else
         logRsp( "Result = F" );

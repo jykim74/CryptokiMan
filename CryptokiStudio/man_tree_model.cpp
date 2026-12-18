@@ -49,6 +49,7 @@ void ManTreeModel::initialize()
 void ManTreeModel::Reset()
 {
     initialize();
+    manApplet->mainWindow()->slotClear();
 }
 
 void ManTreeModel::clickTreeMenu( int nSlotIndex, int nType )
@@ -74,9 +75,12 @@ void ManTreeModel::makeTree()
     ManTreeItem *parent_item = getRootItem();
     QList<SlotInfo>& slotInfos = manApplet->mainWindow()->getSlotInfos();
 
-    ret = manApplet->cryptokiAPI()->GetSlotList2( CK_FALSE, sSlotList, &uSlotCnt );
+    manApplet->mainWindow()->slotClear();
 
-    if( ret == 0 )
+    ret = manApplet->cryptokiAPI()->GetSlotList2( CK_FALSE, sSlotList, &uSlotCnt );
+    if( ret != CKR_OK ) return;
+
+    if( ret == CKR_OK )
     {
         for( int i=0; i < uSlotCnt; i++ )
         {
@@ -209,6 +213,8 @@ void ManTreeModel::clearTree()
     {
         manApplet->mechMgr()->clearList();
     }
+
+    manApplet->mainWindow()->slotClear();
 }
 
 void ManTreeModel::openSlot( int index )

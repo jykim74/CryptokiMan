@@ -178,7 +178,7 @@ int CryptokiAPI::GetSlotList( CK_BBOOL bVal, CK_SLOT_ID_PTR pSlotList, CK_ULONG_
         }
     }
 
-    return 0;
+    return rv;
 }
 
 int CryptokiAPI::GetSlotList2( CK_BBOOL bVal, CK_SLOT_ID_PTR pSlotList, CK_ULONG_PTR pSlotCnt )
@@ -2051,10 +2051,8 @@ long CryptokiAPI::getHandle( CK_SESSION_HANDLE hSession, CK_OBJECT_CLASS objClas
     rv = FindObjects( hSession, &hObjects, 1, &uObjCnt );
     if( rv != CKR_OK ) goto end;
 
-    rv = FindObjectsFinal( hSession );
-    if( rv != CKR_OK ) goto end;
-
 end :
+    rv = FindObjectsFinal( hSession );
 
     return hObjects;
 }

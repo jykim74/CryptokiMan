@@ -305,9 +305,9 @@ void GenKeyPairDlg::accept()
 
     CK_MECHANISM stMech;
     CK_ULONG uPubCount = 0;
-    CK_ATTRIBUTE sPubTemplate[20];
+    CK_ATTRIBUTE sPubTemplate[MAX_TEMP_COUNT];
     CK_ULONG uPriCount = 0;
-    CK_ATTRIBUTE sPriTemplate[20];
+    CK_ATTRIBUTE sPriTemplate[MAX_TEMP_COUNT];
 
     CK_OBJECT_CLASS pubClass = CKO_PUBLIC_KEY;
     CK_OBJECT_CLASS priClass = CKO_PRIVATE_KEY;
@@ -320,6 +320,8 @@ void GenKeyPairDlg::accept()
     CK_DATE sPriEnd;
     CK_DATE sPubStart;
     CK_DATE sPubEnd;
+
+    CK_ULONG parameterSet;
 
     CK_OBJECT_HANDLE uPubHandle = -1;
     CK_OBJECT_HANDLE uPriHandle = -1;
@@ -424,11 +426,11 @@ void GenKeyPairDlg::accept()
     else if( strMech == "CKM_EC_KEY_PAIR_GEN" || strMech == "CKM_ECDSA_KEY_PAIR_GEN" )
     {
         char sPararmHex[256];
-        const char *pCurveName = kECDSAOptionList.at(nSelOption).toStdString().c_str();
+        QString strCurveName = kECDSAOptionList.at(nSelOption).toStdString().c_str();
         memset( sPararmHex, 0x00, sizeof(sPararmHex));
 
         // 아래 함수 시 실행이 안되지? 파악 해야 함
-        JS_PKI_getHexOIDFromSN( pCurveName, sPararmHex );
+        JS_PKI_getHexOIDFromSN( strCurveName.toStdString().c_str(), sPararmHex );
         JS_BIN_decodeHex( sPararmHex, &binECParam );
 
         sPubTemplate[uPubCount].type = CKA_EC_PARAMS;
@@ -503,7 +505,7 @@ void GenKeyPairDlg::accept()
     else if( strMech == "CKM_ML_DSA_KEY_PAIR_GEN" )
     {
         QString strCurveName = mOptionCombo->currentText();
-        CK_ML_DSA_PARAMETER_SET_TYPE parameterSet;
+//        CK_ML_DSA_PARAMETER_SET_TYPE parameterSet;
         parameterSet = getML_DSAParamType( strCurveName );
 
         sPubTemplate[uPubCount].type = CKA_PARAMETER_SET;
@@ -514,7 +516,7 @@ void GenKeyPairDlg::accept()
     else if( strMech == "CKM_SLH_DSA_KEY_PAIR_GEN" )
     {
         QString strCurveName = mOptionCombo->currentText();
-        CK_SLH_DSA_PARAMETER_SET_TYPE parameterSet;
+//        CK_SLH_DSA_PARAMETER_SET_TYPE parameterSet;
         parameterSet = getSLH_DSAParamType( strCurveName );
 
         sPubTemplate[uPubCount].type = CKA_PARAMETER_SET;
@@ -525,7 +527,7 @@ void GenKeyPairDlg::accept()
     else if( strMech == "CKM_ML_KEM_KEY_PAIR_GEN" )
     {
         QString strCurveName = mOptionCombo->currentText();
-        CK_ML_KEM_PARAMETER_SET_TYPE parameterSet;
+//        CK_ML_KEM_PARAMETER_SET_TYPE parameterSet;
         parameterSet = getML_KEMParamType( strCurveName );
 
         sPubTemplate[uPubCount].type = CKA_PARAMETER_SET;

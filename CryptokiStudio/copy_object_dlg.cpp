@@ -167,7 +167,7 @@ void CopyObjectDlg::accept()
         return;
     }
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE uNewObj = -1;
     CK_BBOOL bTrue = CK_TRUE;
@@ -264,7 +264,7 @@ void CopyObjectDlg::readSrcLabels( CK_OBJECT_CLASS objClass )
 {
     int rv = -1;
 
-    CK_ATTRIBUTE sTemplate[10];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCnt = 0;
     CK_ULONG uMaxObjCnt = manApplet->settingsMgr()->findMaxObjectsCount();
     CK_OBJECT_HANDLE sObjects[uMaxObjCnt];

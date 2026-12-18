@@ -859,6 +859,12 @@ int MainWindow::openLibrary(const QString libPath)
 {
     int ret = 0;
 
+    if( manApplet->cryptokiAPI()->getCTX() != NULL )
+    {
+        manApplet->warningBox( tr("The Cryptoki library is already loaded"), this );
+        return JSR_ERR;
+    }
+
     ret = manApplet->cryptokiAPI()->openLibrary( libPath );
 
     if( ret == 0 )
@@ -945,6 +951,9 @@ void MainWindow::unload()
     if( bVal == false ) return;
 
     manApplet->cryptokiAPI()->Finalize( NULL );
+
+    manApplet->mainWindow()->hsmClear();
+    manApplet->mechMgr()->clearList();
 
     ret = manApplet->cryptokiAPI()->unloadLibrary();
     if( ret == 0 )
@@ -2835,6 +2844,20 @@ void MainWindow::infoClear()
     info_text_->clear();
 }
 
+void MainWindow::slotClear()
+{
+    slot_infos_.clear();
+}
+
+void MainWindow::hsmClear()
+{
+    if( hsm_man_dlg_ )
+    {
+        delete hsm_man_dlg_;
+        hsm_man_dlg_ = nullptr;
+    }
+}
+
 void MainWindow::clickTreeMenu( int nSlotIndex, int nType )
 {
     left_model_->clickTreeMenu( nSlotIndex, nType );
@@ -3536,7 +3559,11 @@ void MainWindow::showObjectsInfoList(int index)
     if( ret != CKR_OK ) return;
 
     ret = manApplet->cryptokiAPI()->FindObjects( hSession, hObjects, uMaxObjCnt, &uObjCnt );
-    if( ret != CKR_OK ) return;
+    if( ret != CKR_OK )
+    {
+        ret = manApplet->cryptokiAPI()->FindObjectsFinal( hSession );
+        return;
+    }
 
     ret = manApplet->cryptokiAPI()->FindObjectsFinal( hSession );
     if( ret != CKR_OK ) return;
@@ -3798,7 +3825,11 @@ void MainWindow::showCertificateInfoList( int index, long hObject )
         if( rv != CKR_OK ) return;
 
         rv = manApplet->cryptokiAPI()->FindObjects( hSession, hObjects, uMaxObjCnt, &uObjCnt );
-        if( rv != CKR_OK ) return;
+        if( rv != CKR_OK )
+        {
+            rv = manApplet->cryptokiAPI()->FindObjectsFinal( hSession );
+            return;
+        }
 
         rv = manApplet->cryptokiAPI()->FindObjectsFinal( hSession );
         if( rv != CKR_OK ) return;
@@ -3912,7 +3943,11 @@ void MainWindow::showPublicKeyInfoList( int index, long hObject )
         if( rv != CKR_OK ) return;
 
         rv = manApplet->cryptokiAPI()->FindObjects( hSession, hObjects, uMaxObjCnt, &uObjCnt );
-        if( rv != CKR_OK ) return;
+        if( rv != CKR_OK )
+        {
+            rv = manApplet->cryptokiAPI()->FindObjectsFinal( hSession );
+            return;
+        }
 
         rv = manApplet->cryptokiAPI()->FindObjectsFinal( hSession );
         if( rv != CKR_OK ) return;

@@ -109,7 +109,7 @@ void CreateDataDlg::accept()
 
     CK_OBJECT_HANDLE hObject = 0;
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     long        uCount = 0;
 
     CK_OBJECT_CLASS dataClass = CKO_DATA;

@@ -195,7 +195,7 @@ void ImportCertDlg::accept()
         JS_BIN_decodeHex( strSubject.toStdString().c_str(), &binSubject );
     }
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = 0;
     CK_OBJECT_CLASS objClass = CKO_CERTIFICATE;

@@ -203,7 +203,7 @@ void GenKeyDlg::connectAttributes()
 void GenKeyDlg::accept()
 {
     int rv = -1;
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     CK_ULONG uCount = 0;
     CK_OBJECT_HANDLE hObject = 0;
     CK_MECHANISM    sMech;

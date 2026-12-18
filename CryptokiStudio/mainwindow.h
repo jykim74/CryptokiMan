@@ -40,6 +40,9 @@ public:
     void showWindow();
 
     void infoClear();
+    void slotClear();
+
+    void hsmClear();
 
     QList<SlotInfo>& getSlotInfos() { return slot_infos_; };
 

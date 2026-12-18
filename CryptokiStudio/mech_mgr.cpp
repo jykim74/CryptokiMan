@@ -47,7 +47,10 @@ int MechMgr::loadMechList()
     CK_MECHANISM_TYPE_PTR   pMechType = NULL;
     CK_ULONG ulMechCnt = 0;
 
-    if( slot_id_ < 0 ) return -1;
+    if( slot_id_ < 0 ) return JSR_ERR;
+
+    if( manApplet->cryptokiAPI() == nullptr )
+        return JSR_ERR2;
 
     mech_list_.clear();
 

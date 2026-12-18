@@ -189,7 +189,7 @@ void CreateECPriKeyDlg::accept()
 
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
-    CK_ATTRIBUTE sTemplate[20];
+    CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];
     long uCount = 0;
     CK_BBOOL bTrue = CK_TRUE;
     CK_BBOOL bFalse = CK_FALSE;
@@ -541,11 +541,11 @@ void CreateECPriKeyDlg::clickFindKey()
 
         if( nParam == JS_EDDSA_PARAM_25519 )
         {
-            strECParam = getHexString( kCurveNameX25519, sizeof(kCurveNameX25519));
+            strECParam = getHexString( kOID_ED25519, sizeof(kOID_ED25519));
         }
         else
         {
-            strECParam = getHexString( kCurveNameX448, sizeof(kCurveNameX448));
+            strECParam = getHexString( kOID_ED448, sizeof(kOID_ED448));
         }
 
         ret = JS_PKI_getRawKeyVal( &binPri, &sRawKey );
