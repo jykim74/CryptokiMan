@@ -74,7 +74,7 @@ void CopyObjectDlg::setTypeObject( int nType, const QString strLabel, long hObj 
     mSrcLabelCombo->clear();
     mSrcObjectText->clear();
 
-    QVariant objVal = QVariant( (int)hObj );
+    QVariant objVal = QVariant( (qulonglong)hObj );
 
     if( nType == HM_ITEM_TYPE_DATA )
         mSrcTypeCombo->addItem( kData );
@@ -299,7 +299,7 @@ void CopyObjectDlg::readSrcLabels( CK_OBJECT_CLASS objClass )
         char *pLabel = NULL;
 
         BIN binLabel = {0,0};
-        QVariant objVal = QVariant( (int)sObjects[i] );
+        QVariant objVal = QVariant( (qulonglong)sObjects[i] );
 
         rv = manApplet->cryptokiAPI()->GetAttributeValue2( slot_info_.getSessionHandle(), sObjects[i], CKA_LABEL, &binLabel );
 

@@ -93,15 +93,14 @@ ManApplet::~ManApplet()
 
 void ManApplet::start()
 {
-    checkLicense();
-
     cryptoki_api_ = new CryptokiAPI;
     mech_mgr_ = new MechMgr;
     settings_mgr_ = new SettingsMgr;
 
-
     main_win_ = new MainWindow;
     main_win_->show();
+
+    checkLicense();
 
     if( isLicense() )
     {

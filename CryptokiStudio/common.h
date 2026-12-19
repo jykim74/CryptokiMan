@@ -285,6 +285,7 @@ int writePubKeyPEM( const BIN *pPubKey, const QString strPath );
 
 void setFixedLineText( QLineEdit *pEdit, const QString strText );
 void setLineEditHexOnly( QLineEdit *pEdit, const QString strPlaceHolder = "" );
+void setLineEditDecimalOnly( QLineEdit *pEdit, const QString strPlaceHolder = "" );
 
 const QString getSlotInfo( SlotInfo& info );
 const QIcon getSlotIcon( SlotInfo& info );

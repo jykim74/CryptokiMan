@@ -264,7 +264,7 @@ void EditAttributeListDlg::clickClass()
 
 void EditAttributeListDlg::clickKeyType()
 {
-    mKeyTypeText->setEnabled( mKeyTypeCheck->isCheckable() );
+    mKeyTypeText->setEnabled( mKeyTypeCheck->isChecked() );
 }
 
 void EditAttributeListDlg::clickPrivate()
@@ -983,7 +983,7 @@ void EditAttributeListDlg::clickGetAttribute()
                 memcpy( &ckDate, sTemplate[i].pValue, sTemplate[i].ulValueLen );
                 getCKDateToQDate( &ckDate, &date );
 
-                mStartDateEdit->setDate( date );
+                mEndDateEdit->setDate( date );
             }
         }
 
@@ -1085,16 +1085,6 @@ void EditAttributeListDlg::clickSetAttribute()
         sTemplate[uCount].type = CKA_KEY_TYPE;
         sTemplate[uCount].pValue = binKeyType.pVal;
         sTemplate[uCount].ulValueLen = binKeyType.nLen;
-        uCount++;
-    }
-
-    if( mObjectIDCheck->isChecked() )
-    {
-        JS_BIN_decodeHex( strOID.toStdString().c_str(), &binOID );
-
-        sTemplate[uCount].type = CKA_OBJECT_ID;
-        sTemplate[uCount].pValue = binOID.pVal;
-        sTemplate[uCount].ulValueLen = binOID.nLen;
         uCount++;
     }
 

@@ -1131,7 +1131,7 @@ void GenKeyPairDlg::clickPubStartDate()
 
 void GenKeyPairDlg::clickPubEndDate()
 {
-    mPubEndDateEdit->setEnabled( mPubEncryptCheck->isChecked() );
+    mPubEndDateEdit->setEnabled( mPubEndDateCheck->isChecked() );
 }
 
 void GenKeyPairDlg::clickGenDHParam()

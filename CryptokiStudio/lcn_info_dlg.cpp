@@ -394,8 +394,6 @@ int LCNInfoDlg::getFreeLCN( const QString& strEmail, BIN *pLCN, QString& strErro
     manApplet->log( QString( "Body: %1" ).arg( strBody ));
 #endif
 
-    manApplet->log( QString( "Body: %1" ).arg( strBody ));
-
     ret = JS_HTTP_requestPost2(
         strURL.toStdString().c_str(),
         NULL,
@@ -586,7 +584,7 @@ void LCNInfoDlg::clickGet()
         goto end;
     }
 
-    ret = JS_LCN_IsValid( &sInfo, sInfo.sUser, JS_APP_NAME_CRYPTOKI_STUDIO, sInfo.sSID, time(NULL) );
+    ret = JS_LCN_IsValid( &sInfo, sInfo.sUser, JS_APP_NAME_CRYPTOKI_STUDIO, SID_.toStdString().c_str(), time(NULL) );
     if( ret != JSR_VALID )
     {
         strErr = tr("The license is invalid [%1]").arg(ret);
@@ -720,7 +718,7 @@ void LCNInfoDlg::clickUpdate()
             }
         }
 
-        settingsLCN( QString( sInfo.sSID ), &binLCN );
+        settingsLCN( QString( sInfo.sUser ), &binNewLCN );
         ret = 0;
     }
     else

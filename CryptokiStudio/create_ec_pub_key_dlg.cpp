@@ -525,7 +525,7 @@ void CreateECPubKeyDlg::clickFindKey()
                 goto end;
             }
 
-            ret = JS_PKI_getECKeyValFromPub( &binKey, &sECKey );
+            ret = JS_PKI_getRawKeyValFromPub( &binKey, &sRawKey );
             if( ret != 0 ) goto end;
         }
         else if( nKeyType != JS_PKI_KEY_TYPE_EDDSA )

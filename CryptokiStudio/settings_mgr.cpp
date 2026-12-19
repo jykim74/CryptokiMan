@@ -410,7 +410,7 @@ void SettingsMgr::clearViewValue( int nType )
 
 void SettingsMgr::setRunTime( time_t tRun )
 {
-    int nTime = tRun;
+    qulonglong nTime = tRun;
     QSettings sets;
     sets.beginGroup( kBehaviorGroup );
     sets.setValue( kRunTime, nTime );
@@ -423,7 +423,7 @@ time_t SettingsMgr::getRunTime()
     QSettings sets;
 
     sets.beginGroup( kBehaviorGroup );
-    tRun = sets.value( kRunTime, 0 ).toInt();
+    tRun = sets.value( kRunTime, 0 ).toLongLong();
     sets.endGroup();
 
     return tRun;

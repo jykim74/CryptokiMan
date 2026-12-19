@@ -36,7 +36,7 @@ void SignThread::run()
     int nRead = 0;
     int nPartSize = manApplet->settingsMgr()->fileReadSize();
     qint64 nReadSize = 0;
-    int nLeft = 0;
+    qint64 nLeft = 0;
     qint64 nOffset = 0;
 
     BIN binPart = {0,0};

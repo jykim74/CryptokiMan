@@ -197,7 +197,11 @@ void DelObjectDlg::deleteAllObj()
     if( rv != CKR_OK ) return;
 
     rv = manApplet->cryptokiAPI()->FindObjects( slot_info_.getSessionHandle(), sObjects, uMaxObjCnt, &uObjCnt );
-    if( rv != CKR_OK ) return;
+    if( rv != CKR_OK )
+    {
+        manApplet->cryptokiAPI()->FindObjectsFinal( slot_info_.getSessionHandle() );
+        return;
+    }
 
     rv = manApplet->cryptokiAPI()->FindObjectsFinal( slot_info_.getSessionHandle() );
     if( rv != CKR_OK ) return;
@@ -306,7 +310,7 @@ void DelObjectDlg::objectTypeChanged( int type )
 
         rv = manApplet->cryptokiAPI()->GetAttributeValue2( slot_info_.getSessionHandle(), sObjects[i], CKA_LABEL, &binLabel );
 
-        const QVariant objVal =  QVariant( (int)sObjects[i] );
+        const QVariant objVal =  QVariant( (qulonglong)sObjects[i] );
 
         JS_BIN_string( &binLabel, &pHex );
         mLabelCombo->addItem( pHex, objVal );

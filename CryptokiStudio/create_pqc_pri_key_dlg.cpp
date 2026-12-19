@@ -222,18 +222,6 @@ void CreatePQCPriKeyDlg::accept()
     sTemplate[uCount].ulValueLen = sizeof(keyType);
     uCount++;
 
-    QString strKeyValue = mKeyValueText->toPlainText();
-    BIN binKeyValue = {0,0};
-
-    if( !strKeyValue.isEmpty() )
-    {
-        JS_BIN_decodeHex( strKeyValue.toStdString().c_str(), &binKeyValue );
-        sTemplate[uCount].type = CKA_VALUE;
-        sTemplate[uCount].pValue = binKeyValue.pVal;
-        sTemplate[uCount].ulValueLen = binKeyValue.nLen;
-        uCount++;
-    }
-
     QString strParam = mParamCombo->currentText();
 
     if( !strParam.isEmpty() )
@@ -448,7 +436,6 @@ void CreatePQCPriKeyDlg::accept()
 
     rv = manApplet->cryptokiAPI()->CreateObject( hSession, sTemplate, uCount, &hObject );
 
-    JS_BIN_reset( &binKeyValue );
     JS_BIN_reset( &binValue );
     JS_BIN_reset( &binLabel );
     JS_BIN_reset( &binID );
@@ -533,7 +520,7 @@ void CreatePQCPriKeyDlg::clickFindKey()
     }
 
     JS_PKI_getPriKeyAlgParam( &binPri, &nKeyType, &nParam );
-    if( nKeyType != JS_PKI_KEY_TYPE_ML_DSA && nKeyType == JS_PKI_KEY_TYPE_ML_KEM && nKeyType != JS_PKI_KEY_TYPE_SLH_DSA )
+    if( nKeyType != JS_PKI_KEY_TYPE_ML_DSA && nKeyType != JS_PKI_KEY_TYPE_ML_KEM && nKeyType != JS_PKI_KEY_TYPE_SLH_DSA )
     {
         manApplet->warningBox( tr("This is not a supported PQC algorithm."), this );
         goto end;

@@ -794,8 +794,11 @@ void DeriveKeyDlg::setMechanism( void *pMech )
         CK_DES_CBC_ENCRYPT_DATA_PARAMS_PTR desParam;
         desParam = (CK_DES_CBC_ENCRYPT_DATA_PARAMS *)JS_calloc(1, sizeof(CK_DES_CBC_ENCRYPT_DATA_PARAMS));
 
-        JS_BIN_decodeHex( strIV.toStdString().c_str(), &binIV );
-        JS_BIN_decodeHex( strData.toStdString().c_str(), &binData );
+    //    JS_BIN_decodeHex( strIV.toStdString().c_str(), &binIV );
+    //    JS_BIN_decodeHex( strData.toStdString().c_str(), &binData );
+
+        getBINFromString( &binIV, DATA_HEX, strIV );
+        getBINFromString( &binData, DATA_HEX, strData );
 
         memcpy( desParam->iv, binIV.pVal, binIV.nLen < 8 ? binIV.nLen : 8 );
         desParam->pData = binData.pVal;
@@ -817,6 +820,9 @@ void DeriveKeyDlg::setMechanism( void *pMech )
 
         JS_BIN_decodeHex( strIV.toStdString().c_str(), &binIV );
         JS_BIN_decodeHex( strData.toStdString().c_str(), &binData );
+
+//        getBINFromString( &binIV, DATA_HEX, strIV );
+//        getBINFromString( &binData, DATA_HEX, strData );
 
         memcpy( aesParam->iv, binIV.pVal, binIV.nLen < 16 ? binIV.nLen : 16 );
         aesParam->pData = binData.pVal;

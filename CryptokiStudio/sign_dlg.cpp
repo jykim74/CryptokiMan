@@ -494,8 +494,8 @@ void SignDlg::clickFinal()
 {
     int rv = -1;
 
-    unsigned char sSign[1024];
-    long uSignLen = 1024;
+    unsigned char sSign[10240];
+    long uSignLen = sizeof(sSign);
 
     rv = manApplet->cryptokiAPI()->SignFinal( slot_info_.getSessionHandle(), sSign, (CK_ULONG_PTR)&uSignLen );
 
@@ -520,8 +520,8 @@ void SignDlg::resetFinal()
 {
     int rv = -1;
 
-    unsigned char sSign[1024];
-    long uSignLen = 1024;
+    unsigned char sSign[10240];
+    long uSignLen = sizeof(sSign);
 
     rv = manApplet->cryptokiAPI()->SignFinal( slot_info_.getSessionHandle(), sSign, (CK_ULONG_PTR)&uSignLen );
 
@@ -804,6 +804,7 @@ void SignDlg::clickSignRecoverInit()
     CK_MECHANISM sMech;
     BIN binParam = {0,0};
 
+    memset( &sMech, 0x00, sizeof(sMech));
     sMech.mechanism = JS_PKCS11_GetCKMType( mMechCombo->currentText().toStdString().c_str());
 
     QString strParam = mParamText->text();

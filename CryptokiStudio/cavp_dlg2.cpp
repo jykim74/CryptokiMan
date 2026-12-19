@@ -266,7 +266,11 @@ void CAVPDlg::clickAERun()
                     manApplet->log( QString( "COUNT = %1").arg( strCount ));
                     ret = makeADData( &binKey, &binIV, &binCT, &binAAD, &binTag, binCT.nLen );
 
-                    if( ret != 0 ) break;
+                    if( ret != 0 )
+                    {
+                        manApplet->warningBox( tr("failed to make ADData: %1").arg(ret), this );
+                        break;
+                    }
                 }
             }
             else
@@ -276,7 +280,11 @@ void CAVPDlg::clickAERun()
                     manApplet->log( QString( "COUNT = %1").arg( strCount ));
                     ret = makeAEData( &binKey, &binIV, &binPT, &binAAD, nTagLen/8, binPT.nLen );
 
-                    if( ret != 0 ) break;
+                    if( ret != 0 )
+                    {
+                        manApplet->warningBox( tr("failed to make AEData: %1").arg(ret), this );
+                        break;
+                    }
                 }
             }
 
@@ -1486,11 +1494,23 @@ int CAVPDlg::makeECDH_KPG( const QString strParam, int nCount )
         if( ret != 0 ) goto end;
 
         ret = pAPI->getECCKeyVal( hSession, uPri, &sPriVal );
-        if( ret != 0 ) goto end;
+        if( ret != 0 )
+        {
+            pAPI->DestroyObject( hSession, uPri );
+            pAPI->DestroyObject( hSession, uPub );
+            goto end;
+        }
 
         ret = pAPI->getECCKeyVal( hSession, uPub, &sPubVal );
-        if( ret != 0 ) goto end;
+        if( ret != 0 )
+        {
+            pAPI->DestroyObject( hSession, uPri );
+            pAPI->DestroyObject( hSession, uPub );
+            goto end;
+        }
 
+        pAPI->DestroyObject( hSession, uPri );
+        pAPI->DestroyObject( hSession, uPub );
 
         logRsp( QString( "d = %1").arg( sPriVal.pPrivate));
         logRsp( QString( "Qx = %1").arg( sPubVal.pPubX ));

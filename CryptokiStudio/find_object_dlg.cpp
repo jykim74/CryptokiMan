@@ -402,9 +402,11 @@ void FindObjectDlg::clickFindObjects()
     BIN binSubject = {0,0};
     BIN binPubKeyInfo = {0,0};
 
+    QString strKeyType;
+
     if( keyClass == CKO_SECRET_KEY || keyClass == CKO_PRIVATE_KEY || keyClass == CKO_PUBLIC_KEY )
     {
-        QString strKeyType = mKeyTypeCombo->currentText();
+        strKeyType = mKeyTypeCombo->currentText();
 
         if( strKeyType.length() > 1 )
         {
@@ -422,7 +424,7 @@ void FindObjectDlg::clickFindObjects()
 
         if( !strApplication.isEmpty() )
         {
-            JS_BIN_set( &binApplication, (unsigned char *)strApplication.toStdString().c_str(), strApplication.length() );
+            JS_BIN_set( &binApplication, (unsigned char *)strApplication.toStdString().c_str(), strApplication.toUtf8().length() );
             sTemplate[uCount].type = CKA_APPLICATION;
             sTemplate[uCount].pValue = binApplication.pVal;
             sTemplate[uCount].ulValueLen = binApplication.nLen;

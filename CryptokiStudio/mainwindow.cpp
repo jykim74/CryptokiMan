@@ -121,6 +121,7 @@ void MainWindow::dragEnterEvent(QDragEnterEvent *event)
 void MainWindow::closeEvent(QCloseEvent *event)
 {
     manApplet->log( "Close CryptokiStudio" );
+
     exit(0);
 }
 
@@ -923,7 +924,11 @@ void MainWindow::openRecent()
     if( action )
     {
         ret = openLibrary( action->data().toString() );
-        if( ret != 0 ) return;
+        if( ret != 0 )
+        {
+            manApplet->warningBox( tr("Could not open recent files"), this );
+            return;
+        }
 
         manApplet->setLibPath( action->data().toString() );
         manApplet->log( QString("Successfully opened Cryptoki library [%1]").arg( action->data().toString() ) );
@@ -5347,7 +5352,7 @@ void MainWindow::unsetView( int nAct )
     int nValue = manApplet->settingsMgr()->getViewValue( nType );
     if( nValue < 0 ) return;
 
-    if( nValue & nAct ) nValue -= nAct;
+    if( nValue & nAct ) nValue &= ~nAct;
 
     nValue |= nType;
 

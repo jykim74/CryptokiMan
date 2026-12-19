@@ -746,7 +746,7 @@ void MainWindow::viewObjectCreatePQCPubKey( bool bChecked )
     int nAct = ACT_OBJECT_CREATE_PQC_PUB_KEY;
     if( bChecked == true )
     {
-        object_tool_->insertAction( create_dsa_pri_key_act_, create_pqc_pub_key_act_ );
+        object_tool_->insertAction( create_pqc_pri_key_act_, create_pqc_pub_key_act_ );
         setView( nAct );
     }
     else
@@ -761,7 +761,7 @@ void MainWindow::viewObjectCreatePQCPriKey( bool bChecked )
     int nAct = ACT_OBJECT_CREATE_PQC_PRI_KEY;
     if( bChecked == true )
     {
-        object_tool_->insertAction( create_pqc_pub_key_act_, create_pqc_pri_key_act_ );
+        object_tool_->insertAction( create_key_act_, create_pqc_pri_key_act_ );
         setView( nAct );
     }
     else

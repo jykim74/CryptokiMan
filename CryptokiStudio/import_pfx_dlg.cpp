@@ -323,6 +323,10 @@ void ImportPFXDlg::accept()
     QString strPFXPath = mPFXPathText->text();
     BIN binPFX = {0,0};
 
+    bool bCert = false;
+    bool bPub = false;
+    bool bPri = false;
+
     if( strPFXPath.isEmpty() )
     {
         manApplet->warningBox( tr("Select a PFX file"), this );
@@ -387,6 +391,8 @@ void ImportPFXDlg::accept()
         goto end;
     }
 
+    bCert = true;
+
     if( key_type == JS_PKI_KEY_TYPE_RSA )
     {
         rv = JS_PKI_getRSAKeyVal( &binPri, &rsaKeyVal );
@@ -395,8 +401,12 @@ void ImportPFXDlg::accept()
             rv = createRSAPrivateKey( &rsaKeyVal );
             if( rv != 0 ) goto end;
 
+            bPri = true;
+
             rv = createRSAPublicKey( &rsaKeyVal );
             if( rv != 0 ) goto end;
+
+            bPub = true;
         }
     }
     else if( key_type == JS_PKI_KEY_TYPE_ECDSA )
@@ -407,8 +417,12 @@ void ImportPFXDlg::accept()
             rv = createECPrivateKey( &ecKeyVal );
             if( rv != 0 ) goto end;
 
+            bPri = true;
+
             rv = createECPublicKey( &ecKeyVal );
             if( rv != 0 ) goto end;
+
+            bPub = true;
         }
     }
     else if( key_type == JS_PKI_KEY_TYPE_DSA )
@@ -419,8 +433,12 @@ void ImportPFXDlg::accept()
             rv = createDSAPrivateKey( &dsaKeyVal );
             if( rv != 0 ) goto end;
 
+            bPri = true;
+
             rv = createDSAPublicKey( &dsaKeyVal );
             if( rv != 0 ) goto end;
+
+            bPub = true;
         }
     }
     else if( key_type == JS_PKI_KEY_TYPE_EDDSA )
@@ -431,8 +449,12 @@ void ImportPFXDlg::accept()
             rv = createEDPrivateKey( &rawKeyVal );
             if( rv != 0 ) goto end;
 
+            bPri = true;
+
             rv = createEDPublicKey( &rawKeyVal );
             if( rv != 0 ) goto end;
+
+            bPub = true;
         }
     }
     else if( key_type == JS_PKI_KEY_TYPE_ML_DSA || key_type == JS_PKI_KEY_TYPE_ML_KEM || key_type == JS_PKI_KEY_TYPE_SLH_DSA )
@@ -443,8 +465,12 @@ void ImportPFXDlg::accept()
             rv = createPQCPrivateKey( &rawKeyVal );
             if( rv != 0 ) goto end;
 
+            bPri = true;
+
             rv = createPQCPublicKey( &rawKeyVal );
             if( rv != 0 ) goto end;
+
+            bPub = true;
         }
     }
     else
@@ -470,7 +496,11 @@ end :
     }
     else
     {
-        manApplet->warningBox( tr("PFX import failed [%1]").arg(rv), this );
+        manApplet->warningBox( tr("PFX import failed( Cert:%1 PrivateKey:%2 PublicKey:%3 ) :%4")
+                                  .arg( bCert? "O" : "X" )
+                                  .arg( bPri ? "O" : "X" )
+                                  .arg( bPub ? "O" : "X" )
+                                  .arg( P11ERR(rv) ), this );
         QDialog::reject();
     }
 }

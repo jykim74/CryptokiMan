@@ -955,7 +955,7 @@ int CryptokiAPI::CopyObject( CK_SESSION_HANDLE hSession, CK_OBJECT_HANDLE hObjec
 
     logTemplate( pTemplate, ulCount );
 
-    logResult( "C_DeriveKey", rv, ms );
+    logResult( "C_CopyObject", rv, ms );
 
     if( rv == CKR_OK )
     {
@@ -1831,12 +1831,12 @@ int CryptokiAPI::SetOperationState( CK_SESSION_HANDLE hSession,
     rv = p11_ctx_->p11FuncList->C_SetOperationState( hSession, pOperationState, ulOperationStateLen, hEncryptionKey, hAuthenticationKey );
     ms = timer.elapsed();
 
-    strIn = QString( "C_GetOperationState( SESSION_HANDLE = %1, OperationState_ptr = @0x%2, OperationStateLen = %3, EncryptKeyHandle = %4, AuthenticationKeyHandle = %5 )")
+    strIn = QString( "C_SetOperationState( SESSION_HANDLE = %1, OperationState_ptr = @0x%2, OperationStateLen = %3, EncryptKeyHandle = %4, AuthenticationKeyHandle = %5 )")
                 .arg(hSession).arg((quintptr) pOperationState).arg( ulOperationStateLen ).arg( hEncryptionKey ).arg( hAuthenticationKey );
     manApplet->dlog( strIn );
 
 
-    logResult( "C_GetOperationState", rv, ms );
+    logResult( "C_SetOperationState", rv, ms );
 
     if( rv == CKR_OK )
     {

@@ -495,7 +495,7 @@ void CreatePQCPubKeyDlg::clickFindKey()
     }
 
     JS_PKI_getPriKeyAlgParam( &binPri, &nKeyType, &nParam );
-    if( nKeyType != JS_PKI_KEY_TYPE_ML_DSA && nKeyType == JS_PKI_KEY_TYPE_ML_KEM && nKeyType != JS_PKI_KEY_TYPE_SLH_DSA )
+    if( nKeyType != JS_PKI_KEY_TYPE_ML_DSA && nKeyType != JS_PKI_KEY_TYPE_ML_KEM && nKeyType != JS_PKI_KEY_TYPE_SLH_DSA )
     {
         manApplet->warningBox( tr("This is not a supported PQC algorithm."), this );
         goto end;

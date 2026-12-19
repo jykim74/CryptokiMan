@@ -95,8 +95,8 @@ void EncryptDlg::initUI()
     {
         if( manApplet->settingsMgr()->useDeviceMech() )
         {
-            sMechEncSymList = manApplet->mechMgr()->getDecList( MECH_TYPE_SYM );
-            sMechEncAsymList = manApplet->mechMgr()->getDecList( MECH_TYPE_ASYM );
+            sMechEncSymList = manApplet->mechMgr()->getEncList( MECH_TYPE_SYM );
+            sMechEncAsymList = manApplet->mechMgr()->getEncList( MECH_TYPE_ASYM );
         }
         else
         {
@@ -663,8 +663,8 @@ int EncryptDlg::clickFinal()
     int rv = -1;
 
     BIN binEncPart = {0,0};
-    unsigned char sEnc[1024];
-    long uEncLen = 1024;
+    unsigned char sEnc[10240];
+    long uEncLen = sizeof(sEnc);
 
     rv = manApplet->cryptokiAPI()->EncryptFinal( slot_info_.getSessionHandle(), sEnc, (CK_ULONG_PTR)&uEncLen );
     setStatusFinal(rv);

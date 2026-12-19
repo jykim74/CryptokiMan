@@ -948,6 +948,12 @@ void CAVPDlg::clickACVP_LDTRun()
     qint64 nCurLength = 0;
 
     JS_BIN_decodeHex( strContent.toStdString().c_str(), &binContent );
+    if( binContent.nLen <= 0 )
+    {
+        manApplet->warningBox( tr( "Invalid content" ), this );
+        mACVP_LDTContentText->setFocus();
+        return;
+    }
 
     ret = pAPI->DigestInit( hSession, &sMech );
     if( ret != 0 ) goto end;
@@ -986,10 +992,12 @@ void CAVPDlg::logRsp( QString strLog )
     if( rsp_name_.length() < 2 ) return;
 
     QFile file( rsp_name_ );
-    file.open(QFile::WriteOnly | QFile::Append| QFile::Text );
-    QTextStream SaveFile( &file );
-    SaveFile << strLog << "\n";
-    file.close();
+    if( file.open(QFile::WriteOnly | QFile::Append| QFile::Text ) == true )
+    {
+        QTextStream SaveFile( &file );
+        SaveFile << strLog << "\n";
+        file.close();
+    }
 }
 
 QString CAVPDlg::getRspFile(const QString &reqFileName, const QString strExt )
@@ -1866,6 +1874,7 @@ int CAVPDlg::makeSymData( const QString strAlgMode, const BIN *pKey, const BIN *
 end :
     if( pOut ) JS_free( pOut );
     JS_BIN_reset( &binEnc );
+    if( hKey > 0 ) pAPI->DestroyObject( hSession, hKey );
 
     return ret;
 }
@@ -1941,7 +1950,7 @@ int CAVPDlg::makeAEData( const BIN *pKey, const BIN *pIV, const BIN *pPT, const 
     else
     {
         unsigned char sTag[128];
-        int nTagLen = sizeof(sTag);
+        CK_ULONG nTagLen = sizeof(sTag);
 
         memset( sTag, 0x00, sizeof(sTag));
         ret = pAPI->EncryptFinal( hSession, sTag, (CK_ULONG_PTR)&nTagLen );
@@ -1965,6 +1974,7 @@ end :
     if( pOut ) JS_free( pOut );
     JS_BIN_reset( &binTag );
     JS_BIN_reset( &binEnc );
+    if( hKey > 0 ) pAPI->DestroyObject( hSession, hKey );
 
     return ret;
 }
@@ -2060,6 +2070,7 @@ err:
     if( pOut ) JS_free( pOut );
     JS_BIN_reset( &binPT );
     JS_BIN_reset( &binSrc );
+    if( hKey > 0 ) pAPI->DestroyObject( hSession, hKey );
 
     return ret;
 }
@@ -2075,7 +2086,7 @@ int CAVPDlg::makeHashData( int nLen, const BIN *pVal )
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
     memset( &sMech, 0x00, sizeof(sMech));
@@ -2113,13 +2124,13 @@ int CAVPDlg::makeHMACData( const QString strCount, const QString strKLen, const 
 {
     int ret = 0;
 
-    QString strAlg = mHashAlgCombo->currentText();
+    QString strAlg = mMACHashCombo->currentText();
 
     CryptokiAPI *pAPI = manApplet->cryptokiAPI();
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
     memset( &sMech, 0x00, sizeof(sMech));
@@ -2172,6 +2183,7 @@ int CAVPDlg::makeHMACData( const QString strCount, const QString strKLen, const 
 
 end :
     JS_BIN_reset( &binMAC );
+    if( uObj > 0 ) pAPI->DestroyObject( hSession, uObj );
 
     return ret;
 }
@@ -2269,7 +2281,7 @@ int CAVPDlg::makeSymECB_MCT( int nKeyAlg, const BIN *pKey, const BIN *pPT, QJson
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -2416,7 +2428,7 @@ int CAVPDlg::makeSymCBC_MCT( int nKeyAlg, const BIN *pKey, const BIN *pIV, const
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -2593,7 +2605,7 @@ int CAVPDlg::makeSymCTR_MCT( int nKeyAlg, const BIN *pKey, const BIN *pIV, const
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -2756,7 +2768,7 @@ int CAVPDlg::makeSymCFB_MCT( int nKeyAlg, const BIN *pKey, const BIN *pIV, const
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -2935,7 +2947,7 @@ int CAVPDlg::makeSymOFB_MCT( int nKeyAlg, const BIN *pKey, const BIN *pIV, const
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -3120,7 +3132,7 @@ int CAVPDlg::makeSymDecECB_MCT( int nKeyAlg, const BIN *pKey, const BIN *pCT, QJ
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -3266,7 +3278,7 @@ int CAVPDlg::makeSymDecCBC_MCT( int nKeyAlg, const BIN *pKey, const BIN *pIV, co
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -3441,7 +3453,7 @@ int CAVPDlg::makeSymDecCTR_MCT( int nKeyAlg, const BIN *pKey, const BIN *pIV, co
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -3604,7 +3616,7 @@ int CAVPDlg::makeSymDecCFB_MCT( int nKeyAlg, const BIN *pKey, const BIN *pIV, co
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -3783,7 +3795,7 @@ int CAVPDlg::makeSymDecOFB_MCT( int nKeyAlg, const BIN *pKey, const BIN *pIV, co
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -3967,7 +3979,7 @@ int CAVPDlg::makeHash_MCT( const QString strAlg, const BIN *pSeed, QJsonArray& j
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -4077,7 +4089,7 @@ int CAVPDlg::makeHash_AlternateMCT( const QString strAlg, const BIN *pSeed, QJso
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 0;
+    CK_ULONG nOutLen = 0;
 
     CK_MECHANISM sMech;
 
@@ -4221,12 +4233,17 @@ void CAVPDlg::saveJsonRsp( const QJsonDocument& pJsonDoc )
                       .arg( date.toString( "yyyy_MM_dd_HHmmss" ));
 
     QFile saveFile( strSaveName );
-    saveFile.open(QFile::WriteOnly | QFile::Append| QFile::Text );
-    saveFile.write( pJsonDoc.toJson() );
-    saveFile.close();
+    if( saveFile.open(QFile::WriteOnly | QFile::Append| QFile::Text ) == true )
+    {
+        saveFile.write( pJsonDoc.toJson() );
+        saveFile.close();
 
-    manApplet->messageBox( tr( "File %1 saved successfully").arg( strSaveName ), this );
-
+        manApplet->messageBox( tr( "File %1 saved successfully").arg( strSaveName ), this );
+    }
+    else
+    {
+        manApplet->warningBox( tr(" failed to save the file" ), this );
+    }
 }
 
 int CAVPDlg::readJsonReq( const QString strPath, QJsonDocument& pJsonDoc )
@@ -4309,7 +4326,7 @@ int CAVPDlg::makeUnitJsonWork( const QString strAlg, const QString strMode, cons
 bool CAVPDlg::isSkipTestType( const QString strTestType )
 {
     if( mACVP_SkipLDTCheck->isChecked() == true )
-        if( strTestType == "MCT" ) return true;
+        if( strTestType == "LDT" ) return true;
 
     return false;
 }
@@ -4333,7 +4350,7 @@ int CAVPDlg::hashJsonWork( const QString strAlg, const QJsonObject jObject, QJso
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 1024;
+    CK_ULONG nOutLen = 1024;
 
     CK_MECHANISM sMech;
     memset( &sMech, 0x00, sizeof(sMech));
@@ -4506,7 +4523,7 @@ int CAVPDlg::ecdsaJsonWork( const QString strMode, const QJsonObject jObject, QJ
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 1024;
+    CK_ULONG nOutLen = 1024;
 
     long uPri = -1;
     long uPub = -1;
@@ -4809,7 +4826,7 @@ int CAVPDlg::rsaJsonWork( const QString strMode, const QJsonObject jObject, QJso
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 1024;
+    CK_ULONG nOutLen = 1024;
 
     long uPri = -1;
     long uPub = -1;
@@ -5339,7 +5356,7 @@ int CAVPDlg::macJsonWork( const QString strAlg, const QJsonObject jObject, QJson
         {
             CK_MECHANISM sMech;
             unsigned char sOut[2048];
-            int nOutLen = 2048;
+            CK_ULONG nOutLen = 2048;
 
             memset( &sMech, 0x00, sizeof(sMech));
 
@@ -5582,7 +5599,7 @@ int CAVPDlg::blockCipherJsonWork( const QString strAlg, const QJsonObject jObjec
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[10240];
-    int nOutLen = 10240;
+    CK_ULONG nOutLen = 10240;
 
     long uObj = -1;
 
@@ -5632,7 +5649,7 @@ int CAVPDlg::blockCipherJsonWork( const QString strAlg, const QJsonObject jObjec
             QJsonArray jSymArr;
 
             unsigned char sOut[1024];
-            int nOutLen = 1024;
+            CK_ULONG nOutLen = 1024;
             int nKeyAlg = CKK_AES;
 
             if( strMode == "CCM" || strMode == "GCM" )
@@ -5716,7 +5733,7 @@ int CAVPDlg::blockCipherJsonWork( const QString strAlg, const QJsonObject jObjec
 
                     nOutLen = sizeof(sOut);
 
-                    ret = pAPI->Encrypt( hSession, binPart.pVal, binPart.nLen, sOut, (CK_ULONG_PTR)&nOutLen );
+                    ret = pAPI->EncryptUpdate( hSession, binPart.pVal, binPart.nLen, sOut, (CK_ULONG_PTR)&nOutLen );
                     if( ret != 0 ) return ret;
 
                     JS_BIN_set( &binRes, sOut, nOutLen );
@@ -5749,7 +5766,7 @@ int CAVPDlg::blockCipherJsonWork( const QString strAlg, const QJsonObject jObjec
 
                     nOutLen = sizeof(sOut);
 
-                    ret = pAPI->Decrypt( hSession, binPart.pVal, binPart.nLen, sOut, (CK_ULONG_PTR)&nOutLen );
+                    ret = pAPI->DecryptUpdate( hSession, binPart.pVal, binPart.nLen, sOut, (CK_ULONG_PTR)&nOutLen );
                     if( ret != 0 ) return ret;
 
                     JS_BIN_set( &binRes, sOut, nOutLen );
@@ -6089,7 +6106,7 @@ int CAVPDlg::kdaJsonWork( const QString strAlg, const QJsonObject jObject, QJson
     long hSession = slot_info_.getSessionHandle();
 
     unsigned char sOut[1024];
-    int nOutLen = 1024;
+    CK_ULONG nOutLen = 1024;
 
 
     CK_MECHANISM sMech;

@@ -143,7 +143,7 @@ void RandDlg::clickSeed()
         return;
     }
 
-    manApplet->warningBox( tr("SeedRandom execution successful"), this );
+    manApplet->messageBox( tr("SeedRandom execution successful"), this );
 }
 
 void RandDlg::clickSeedClear()

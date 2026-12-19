@@ -548,7 +548,7 @@ int MakeCSRDlg::getPriCombo()
 
         rv = manApplet->cryptokiAPI()->GetAttributeValue2( slot_info_.getSessionHandle(), sObjects[i], CKA_LABEL, &binLabel );
 
-        QVariant objVal = QVariant((int)sObjects[i]);
+        QVariant objVal = QVariant((qulonglong)sObjects[i]);
         JS_BIN_string( &binLabel, &pStr );
         mPriLabelCombo->addItem( pStr, objVal );
         if( pStr ) JS_free( pStr );
@@ -615,6 +615,7 @@ int MakeCSRDlg::getPubCombo()
     rv = manApplet->cryptokiAPI()->FindObjects( slot_info_.getSessionHandle(), sObjects, uMaxObjCnt, &uObjCnt );
     if( rv != CKR_OK )
     {
+        manApplet->cryptokiAPI()->FindObjectsFinal( slot_info_.getSessionHandle() );
         JS_BIN_reset( &binType );
         return rv;
     }

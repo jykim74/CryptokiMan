@@ -207,7 +207,7 @@ void EditAttributeDlg::objectTypeChanged( int type )
 
         manApplet->cryptokiAPI()->GetAttributeValue2( slot_info_.getSessionHandle(), sObjects[i], CKA_LABEL, &binLabel );
 
-        const QVariant objVal =  QVariant( (int)sObjects[i] );
+        const QVariant objVal =  QVariant( (qulonglong)sObjects[i] );
 
         JS_BIN_string( &binLabel, &pHex );
         mLabelCombo->addItem( pHex, objVal );
@@ -367,7 +367,6 @@ void EditAttributeDlg::clickSetAttribute()
 
     is_changed_ = true;
     manApplet->messageBox( tr("SetAttributeValue2 execution successful"), this );
-    QMessageBox::information( this ,"EditAttribute", "SetAttribute success" );
 }
 
 void EditAttributeDlg::changeValue()

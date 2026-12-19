@@ -36,8 +36,8 @@ void SecretInfoDlg::initialize()
     BIN binVal = {0,0};
     BIN binKeyType = {0,0};
     BIN binKeyLen = {0,0};
-    int nKeyType = -1;
-    int nKeyLen = -1;
+    CK_ULONG nKeyType = -1;
+    CK_ULONG nKeyLen = -1;
 
     char *pLabel = NULL;
     QString strVal;

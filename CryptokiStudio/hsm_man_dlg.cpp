@@ -501,7 +501,7 @@ void HsmManDlg::loadCertList()
         if( rv != CKR_OK ) goto end;
 
         rv = pP11->GetAttributeValue2( slot_info_.getSessionHandle(), hObjects[i], CKA_ID, &binID );
-        if( rv != CKR_OK ) goto end;
+        if( rv != CKR_OK ) continue;
 
         if( binID.nLen < 1 ) continue;
 
@@ -928,6 +928,10 @@ void HsmManDlg::clickCertDelete()
         manApplet->messageBox( tr("The certificate has been deleted"), this );
         loadCertList();
     }
+    else
+    {
+        manApplet->warningBox( tr( "failed to delete certificate[H:%1]").arg(hObj), this);
+    }
 }
 
 void HsmManDlg::clickCertExport()
@@ -1006,7 +1010,7 @@ void HsmManDlg::clickCertDeleteKeyPair()
         hPub = manApplet->cryptokiAPI()->getHandle( slot_info_.getSessionHandle(), CKO_PUBLIC_KEY, &binID );
         if( hPub < 0 )
         {
-            manApplet->warningBox( tr( "failed to get public key handle: %1").arg( hPri ), this );
+            manApplet->warningBox( tr( "failed to get public key handle: %1").arg( hPub ), this );
             goto end;
         }
     }
@@ -1014,19 +1018,24 @@ void HsmManDlg::clickCertDeleteKeyPair()
     rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hPri );
     if( rv != CKR_OK )
     {
-        manApplet->elog( QString( "failed to delete private key[H:%1]").arg(hPri));
+        manApplet->warningBox( tr( "failed to delete private key[H:%1]").arg(hPri), this );
     }
 
     rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hPub );
     if( rv != CKR_OK )
     {
-        manApplet->elog( QString( "failed to delete public key[H:%1]").arg(hPub));
+        manApplet->warningBox( tr( "failed to delete public key[H:%1]").arg(hPub), this);
     }
 
     rv = manApplet->cryptokiAPI()->DestroyObject( slot_info_.getSessionHandle(), hObj );
+    if( rv != CKR_OK )
+    {
+        manApplet->warningBox( tr( "failed to delete certificate[H:%1]").arg(hObj), this);
+    }
+
     if( rv == CKR_OK )
     {
-        manApplet->messageBox( tr("The certificate has been deleted"), this );
+        manApplet->messageBox( tr("Deletion is complete."), this );
         loadCertList();
     }
 
@@ -1110,6 +1119,10 @@ void HsmManDlg::clickPublicDelete()
     {
         manApplet->messageBox( tr("The public key has been deleted"), this );
         loadPublicList();
+    }
+    else
+    {
+        manApplet->warningBox( tr( "failed to delete public key[H:%1]").arg(hObj), this);
     }
 }
 
@@ -1283,6 +1296,10 @@ void HsmManDlg::clickPrivateDelete()
         manApplet->messageBox( tr("The private key has been deleted"), this );
         loadPrivateList();
     }
+    else
+    {
+        manApplet->warningBox( tr( "failed to delete private key[H:%1]").arg(hObj), this);
+    }
 }
 
 void HsmManDlg::clickPrivateExport()
@@ -1452,6 +1469,10 @@ void HsmManDlg::clickSecretDelete()
     {
         manApplet->messageBox( tr("The secret key has been deleted"), this );
         loadSecretList();
+    }
+    else
+    {
+        manApplet->warningBox( tr( "failed to delete secret key[H:%1]").arg(hObj), this);
     }
 }
 

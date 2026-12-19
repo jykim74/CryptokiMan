@@ -40,9 +40,9 @@ OperStateDlg::~OperStateDlg()
 
 void OperStateDlg::initUI()
 {
-    mOperationStateText->setPlaceholderText( tr("Hex value") );
-    setLineEditHexOnly( mEncKeyText, tr("Hex value"));
-    setLineEditHexOnly( mAuthKeyText, tr("Hex value") );
+    mOperationStateText->setPlaceholderText( tr("Decimal value") );
+    setLineEditDecimalOnly( mEncKeyText, tr("Decimal value"));
+    setLineEditDecimalOnly( mAuthKeyText, tr("Decimal value") );
 }
 
 void OperStateDlg::initialize()
@@ -106,8 +106,9 @@ void OperStateDlg::clickGetOperationState()
 
     CK_SESSION_HANDLE hSession = slot_info_.getSessionHandle();
 
-    CK_ULONG ulOperStateLen = 0;
     CK_BYTE sOperState[1024];
+    CK_ULONG ulOperStateLen = sizeof(sOperState);
+
 
     memset( sOperState, 0x00, sizeof(sOperState));
 

@@ -1462,6 +1462,17 @@ void setLineEditHexOnly( QLineEdit *pEdit, const QString strPlaceHolder )
     pEdit->setValidator( regVal );
 }
 
+void setLineEditDecimalOnly( QLineEdit *pEdit, const QString strPlaceHolder )
+{
+    if( pEdit == nullptr ) return;
+
+    if( strPlaceHolder.length() > 0 ) pEdit->setPlaceholderText( strPlaceHolder );
+
+    QRegExp regExp("^[0-9]*$");
+    QRegExpValidator* regVal = new QRegExpValidator( regExp );
+    pEdit->setValidator( regVal );
+}
+
 const QString getSlotInfo( SlotInfo& info )
 {
     QString strInfo;

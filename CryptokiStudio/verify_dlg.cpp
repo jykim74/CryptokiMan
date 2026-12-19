@@ -96,8 +96,8 @@ void VerifyDlg::initUI()
     {
         if( manApplet->settingsMgr()->useDeviceMech() )
         {
-            sMechSignSymList = manApplet->mechMgr()->getSignList( MECH_TYPE_SYM );
-            sMechSignAsymList = manApplet->mechMgr()->getSignList( MECH_TYPE_ASYM );
+            sMechSignSymList = manApplet->mechMgr()->getVerifyList( MECH_TYPE_SYM );
+            sMechSignAsymList = manApplet->mechMgr()->getVerifyList( MECH_TYPE_ASYM );
         }
         else
         {
@@ -642,7 +642,7 @@ void VerifyDlg::runFileVerify()
     int nRead = 0;
     int nPartSize = manApplet->settingsMgr()->fileReadSize();
     qint64 nReadSize = 0;
-    int nLeft = 0;
+    qint64 nLeft = 0;
     qint64 nOffset = 0;
     int nPercent = 0;
 
@@ -823,6 +823,8 @@ void VerifyDlg::clickVerifyRecoverInit()
     BIN binParam = {0,0};
     long uObject = mObjectText->text().toLong();
 
+    memset( &sMech, 0x00, sizeof(sMech));
+
     sMech.mechanism = JS_PKCS11_GetCKMType( mMechCombo->currentText().toStdString().c_str());
     QString strParam = mParamText->text();
 
@@ -847,7 +849,7 @@ void VerifyDlg::clickVerifyRecover()
     int rv = -1;
 
     unsigned char sData[1024];
-    long ulDataLen = 0;
+    long ulDataLen = sizeof(sData);
 
     QString strSign = mSignText->toPlainText();
     if( strSign.isEmpty() )

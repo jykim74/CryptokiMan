@@ -679,7 +679,7 @@ void DecryptDlg::clickUpdate()
     unsigned char *pDecPart = NULL;
     long uDecPartLen = binInput.nLen;
 
-    pDecPart = (unsigned char *)JS_malloc( binInput.nLen );
+    pDecPart = (unsigned char *)JS_malloc( binInput.nLen + 64);
     if( pDecPart == NULL ) return;
 
     BIN binDecPart = {0,0};

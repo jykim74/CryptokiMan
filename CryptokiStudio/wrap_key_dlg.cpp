@@ -252,7 +252,11 @@ void WrapKeyDlg::clickSaveFile()
         return;
     }
 
-    JS_BIN_fileWrite( &binOut, fileName.toLocal8Bit().toStdString().c_str() );
+    rv = JS_BIN_fileWrite( &binOut, fileName.toLocal8Bit().toStdString().c_str() );
+    if( rv < 0 )
+    {
+        manApplet->warningBox( tr( "Failed to save the file." ), this );
+    }
     JS_BIN_reset( &binOut );
 }
 

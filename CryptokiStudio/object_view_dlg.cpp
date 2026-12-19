@@ -462,7 +462,7 @@ QString ObjectViewDlg::stringAttribute( int nValType, CK_ATTRIBUTE_TYPE uAttribu
         }
         else if( nValType == ATTR_VAL_LEN || nValType == ATTR_VAL_LONG )
         {
-            long uLen = 0;
+            CK_ULONG uLen = 0;
             memcpy( &uLen, binVal.pVal, sizeof(uLen));
             strMsg = QString("%1").arg( uLen );
         }
