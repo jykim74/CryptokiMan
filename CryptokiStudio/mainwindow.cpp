@@ -3031,10 +3031,17 @@ void MainWindow::write( const QString strLog, QColor cr )
 
 void MainWindow::setTitle(const QString strName)
 {
-    QString strTitle = manApplet->getBrandMode();
+    QString strTitle;
 
     if( strName.length() >= 1 )
+    {
+        strTitle = manApplet->getBrand();
         strTitle += QString( " - %1" ).arg( strName );
+    }
+    else
+    {
+        strTitle = manApplet->getBrandMode();
+    }
 
     setWindowTitle( strTitle );
 }

@@ -97,10 +97,10 @@ void ManApplet::start()
     mech_mgr_ = new MechMgr;
     settings_mgr_ = new SettingsMgr;
 
+    checkLicense();
+
     main_win_ = new MainWindow;
     main_win_->show();
-
-    checkLicense();
 
     if( isLicense() )
     {
